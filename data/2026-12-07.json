@@ -1,0 +1,1257 @@
+{
+ "collected_at": "2026-12-07T10:33:52.537270+08:00",
+ "window_start": "2026-12-03T12:00:00+08:00",
+ "health": [
+  [
+   "https://www.cna.com.tw/list/aspt.aspx",
+   20,
+   ""
+  ],
+  [
+   "https://feeds.bbci.co.uk/sport/rss.xml",
+   54,
+   ""
+  ],
+  [
+   "https://feeds.bbci.co.uk/sport/football/rss.xml",
+   60,
+   ""
+  ],
+  [
+   "Google新聞：site:cna.com.tw 體育",
+   0,
+   "503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc"
+  ],
+  [
+   "Google新聞：中華職棒",
+   0,
+   "503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc"
+  ],
+  [
+   "Google新聞：TPBL OR 台灣職籃",
+   0,
+   "503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc"
+  ],
+  [
+   "Google新聞：中華台北 國際賽",
+   0,
+   "503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc"
+  ],
+  [
+   "Google新聞：台灣 羽球 OR 桌球 奪冠",
+   0,
+   "503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc"
+  ],
+  [
+   "Google新聞：台灣 選手 決賽",
+   0,
+   "503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc"
+  ],
+  [
+   "Google新聞：體育署",
+   0,
+   "503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc"
+  ],
+  [
+   "Google新聞：旅美 投手 OR 打者",
+   0,
+   "503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc"
+  ],
+  [
+   "Google新聞：旅日 台灣 球員",
+   0,
+   "503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc"
+  ],
+  [
+   "Google新聞：旅韓 台灣 球員",
+   0,
+   "503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc"
+  ],
+  [
+   "Google新聞：台灣 大聯盟 OR 小聯盟",
+   0,
+   "503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc"
+  ],
+  [
+   "Google新聞：site:cna.com.tw 國際 體育",
+   0,
+   "503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc"
+  ],
+  [
+   "Google新聞：site:espn.com",
+   0,
+   "503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc"
+  ],
+  [
+   "Google新聞：site:reuters.com sports",
+   0,
+   "503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc"
+  ],
+  [
+   "Google新聞：site:apnews.com sports",
+   0,
+   "503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc"
+  ]
+ ],
+ "items": [
+  {
+   "id": 0,
+   "title": "世界中學生運動會台灣累計9金 駐聖保羅處長加油打氣",
+   "link": "https://www.cna.com.tw/news/aspt/202612070033.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-07T00:00:00+08:00"
+  },
+  {
+   "id": 1,
+   "title": "射擊世界盃總決賽 楊昆弼表現倒吃甘蔗奪不定向飛靶銀牌",
+   "link": "https://www.cna.com.tw/news/aspt/202612060194.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-06T00:00:00+08:00"
+  },
+  {
+   "id": 2,
+   "title": "台灣海洋奪中職聯軍冬盟首冠 高國輝成台灣教頭第3人",
+   "link": "https://www.cna.com.tw/news/aspt/202612060185.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-06T00:00:00+08:00"
+  },
+  {
+   "id": 3,
+   "title": "CTPBA職業撞球巡迴賽高雄站 柯秉中連拿9局賽史2度奪冠",
+   "link": "https://www.cna.com.tw/news/aspt/202612060184.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-06T00:00:00+08:00"
+  },
+  {
+   "id": 4,
+   "title": "桌球混合團體世界盃 台灣扳倒香港獲第7名",
+   "link": "https://www.cna.com.tw/news/aspt/202612060177.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-06T00:00:00+08:00"
+  },
+  {
+   "id": 5,
+   "title": "室外拔河世錦賽慶功宴 協會發50萬元獎金",
+   "link": "https://www.cna.com.tw/news/aspt/202612060162.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-06T00:00:00+08:00"
+  },
+  {
+   "id": 6,
+   "title": "台彩威力盃少棒8強出爐 上屆冠軍南投複賽吞敗止步",
+   "link": "https://www.cna.com.tw/news/aspt/202612060161.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-06T00:00:00+08:00"
+  },
+  {
+   "id": 7,
+   "title": "威力盃宋元鎬關鍵撲接助桃園晉8強 親戚是宋家豪、目標拚旅外",
+   "link": "https://www.cna.com.tw/news/aspt/202612060156.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-06T00:00:00+08:00"
+  },
+  {
+   "id": 8,
+   "title": "TPBL蘇文儒致勝跳投突破僵局 海神擊退夢想家收4連勝",
+   "link": "https://www.cna.com.tw/news/aspt/202612060150.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-06T00:00:00+08:00"
+  },
+  {
+   "id": 9,
+   "title": "威力盃「怪投」溫承哲後援勝 桃園晉8強有感整體少棒水準升 2026/12/06 17:53",
+   "link": "https://www.cna.com.tw/news/aspt/202612060148.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-06T00:00:00+08:00"
+  },
+  {
+   "id": 10,
+   "title": "羅于晏國外訓練受「天賦怪」衝擊 準備旅美學語言盼盡快融入 2026/12/06 15:58",
+   "link": "https://www.cna.com.tw/news/aspt/202612060120.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-06T00:00:00+08:00"
+  },
+  {
+   "id": 11,
+   "title": "威力盃黃志堅協調性佳 投打俱佳率花蓮藍晉8強 2026/12/06 15:29",
+   "link": "https://www.cna.com.tw/news/aspt/202612060113.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-06T00:00:00+08:00"
+  },
+  {
+   "id": 12,
+   "title": "柔道東京大滿貫賽 楊勇緯不敵永山龍樹無緣銅牌 2026/12/06 15:27",
+   "link": "https://www.cna.com.tw/news/aspt/202612060110.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-06T00:00:00+08:00"
+  },
+  {
+   "id": 13,
+   "title": "洛杉磯奧運舉重卡達資格賽 郭婞淳領軍力拚佳績衝積分 2026/12/06 14:16",
+   "link": "https://www.cna.com.tw/news/aspt/202612060086.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-06T00:00:00+08:00"
+  },
+  {
+   "id": 14,
+   "title": "塔特姆轟27分領軍 塞爾蒂克逆轉淘汰活塞首闖NBA盃4強[影] 2026/12/06 14:07",
+   "link": "https://www.cna.com.tw/news/aspt/202612060083.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-06T00:00:00+08:00"
+  },
+  {
+   "id": 15,
+   "title": "楊勇緯4強不敵日本新秀福田大和 東京大滿貫賽力拚銅牌 2026/12/06 12:54",
+   "link": "https://www.cna.com.tw/news/aspt/202612060065.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-06T00:00:00+08:00"
+  },
+  {
+   "id": 16,
+   "title": "上海馬拉松 烏干達名將切普特格首度全馬奪冠 2026/12/06 12:48",
+   "link": "https://www.cna.com.tw/news/aspt/202612060064.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-06T00:00:00+08:00"
+  },
+  {
+   "id": 17,
+   "title": "池恩齊失誤被說重話 記取教訓找到提升專注度方式 2026/12/06 11:28",
+   "link": "https://www.cna.com.tw/news/aspt/202612060035.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-06T00:00:00+08:00"
+  },
+  {
+   "id": 18,
+   "title": "射擊世界盃總決賽 楊昆弼男子不定向飛靶壓線晉級決賽 2026/12/05 22:33",
+   "link": "https://www.cna.com.tw/news/aspt/202612050221.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-05T00:00:00+08:00"
+  },
+  {
+   "id": 19,
+   "title": "職業撞球巡迴賽高雄站 柯秉中返台參賽挺進16強 2026/12/05 21:01",
+   "link": "https://www.cna.com.tw/news/aspt/202612050211.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-05T00:00:00+08:00"
+  },
+  {
+   "id": 20,
+   "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T18:46:09+00:00"
+  },
+  {
+   "id": 21,
+   "title": "'We know what they're capable of now' - can Spurs push for Champions League?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T23:27:20+00:00"
+  },
+  {
+   "id": 22,
+   "title": "Trump defeats Wu to claim third UK title",
+   "link": "https://www.bbc.co.uk/sport/snooker/articles/cxlyld2g9d69o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T16:27:23+00:00"
+  },
+  {
+   "id": 23,
+   "title": "Extraordinary era is over - but Arsenal set pace in throwback season",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T21:31:26+00:00"
+  },
+  {
+   "id": 24,
+   "title": "Sweden or Serbia? England learn Euro 2028 qualifying opponents",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T18:56:29+00:00"
+  },
+  {
+   "id": 25,
+   "title": "Emotions overwhelm Verstappen as he makes major statement with one of his great drives",
+   "link": "https://www.bbc.co.uk/sport/formula1/articles/cm0qj9d40377o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T19:27:42+00:00"
+  },
+  {
+   "id": 26,
+   "title": "Who has made Troy's Premier League team of the week?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwq6ej2d6qmno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T22:06:07+00:00"
+  },
+  {
+   "id": 27,
+   "title": "Late Gabriel header rescues point for Arsenal against Spurs",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T20:00:11+00:00"
+  },
+  {
+   "id": 28,
+   "title": "'Brainless and unprofessional' - Dedic sorry for 154 seconds of chaos",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c94gndrd8dmzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T19:26:15+00:00"
+  },
+  {
+   "id": 29,
+   "title": "'It takes time' - Woods reflects after finishing last on return",
+   "link": "https://www.bbc.co.uk/sport/golf/articles/c6zjrw31nprgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T21:53:21+00:00"
+  },
+  {
+   "id": 30,
+   "title": "Kroupi on Arsenal's radar - Monday's gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ckq5v75pgl4po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T21:38:23+00:00"
+  },
+  {
+   "id": 31,
+   "title": "Tonali's all-action display but no Havertz threat - Tottenham v Arsenal ratings",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c893reykwez5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T18:29:57+00:00"
+  },
+  {
+   "id": 32,
+   "title": "Trump wins third UK Championship title",
+   "link": "https://www.bbc.co.uk/sport/snooker/videos/ck62p5z2yqyeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-07T00:17:33+00:00"
+  },
+  {
+   "id": 33,
+   "title": "Can anyone catch Arsenal in Premier League title race?",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cqx2edx53p8mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T23:45:07+00:00"
+  },
+  {
+   "id": 34,
+   "title": "Hulme penalty earns Sunderland Tyne-Wear derby victory",
+   "link": "https://www.bbc.co.uk/sport/football/videos/crp3ezew13xko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T20:00:18+00:00"
+  },
+  {
+   "id": 35,
+   "title": "Were Sunderland 'lucky' with penalty decisions?",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c539g3vmpxzzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-07T00:03:34+00:00"
+  },
+  {
+   "id": 36,
+   "title": "Trump hits two incredible flukes in snooker final",
+   "link": "https://www.bbc.co.uk/sport/snooker/videos/c862p46lk71zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T20:52:19+00:00"
+  },
+  {
+   "id": 37,
+   "title": "Who has qualified for 2027 Women's World Cup?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq39gwd2l202o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T09:32:50+00:00"
+  },
+  {
+   "id": 38,
+   "title": "Antonelli hugely impressive but who has been a revelation? - 2026 driver ratings",
+   "link": "https://www.bbc.co.uk/sport/formula1/articles/c6174zjyn15jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T16:58:02+00:00"
+  },
+  {
+   "id": 39,
+   "title": "McIlroy considers taking break after 2027 Ryder Cup",
+   "link": "https://www.bbc.co.uk/sport/golf/articles/cxyvd9zp5eqyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T10:51:28+00:00"
+  },
+  {
+   "id": 40,
+   "title": "Man City spent £420m on players after learning of charges verdict",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cxlyldv7dmj7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T19:23:54+00:00"
+  },
+  {
+   "id": 41,
+   "title": "Sale's second-half comeback earns draw with Exeter",
+   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cqwy01x3edpeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T18:07:32+00:00"
+  },
+  {
+   "id": 42,
+   "title": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T11:59:19+00:00"
+  },
+  {
+   "id": 43,
+   "title": "Australia prepared for boos and Bancroft misses out",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/c94gn0myxx21o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T09:22:24+00:00"
+  },
+  {
+   "id": 44,
+   "title": "Puig pips Rose to win Nedbank Golf Challenge",
+   "link": "https://www.bbc.co.uk/sport/golf/articles/cmy0x1rd2yr4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T16:56:54+00:00"
+  },
+  {
+   "id": 45,
+   "title": "Tongue ruled out of South Africa tour",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/c38x0yzykgnyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T10:00:36+00:00"
+  },
+  {
+   "id": 46,
+   "title": "Palmer criticism 'ridiculous' says team-mate Rogers",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cj62pd236rk9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T17:00:14+00:00"
+  },
+  {
+   "id": 47,
+   "title": "Fulham twice come from behind to draw with Everton",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c9m2j4j8exrmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T20:00:15+00:00"
+  },
+  {
+   "id": 48,
+   "title": "Trump takes opening session lead in UK Championship final",
+   "link": "https://www.bbc.co.uk/sport/snooker/videos/cmx20ed97kkjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T18:04:27+00:00"
+  },
+  {
+   "id": 49,
+   "title": "Crewe earn extra-time victory over nine-man Plymouth",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmvg2p673lg4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T19:55:59+00:00"
+  },
+  {
+   "id": 50,
+   "title": "Arsenal performance 'incredible' but team must 'improve' - Arteta",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c37021pv1eglo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T19:30:57+00:00"
+  },
+  {
+   "id": 51,
+   "title": "'There is a lot of anger' - Jaissle on 'unacceptable' penalty decision",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cv98xjz829neo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T17:13:21+00:00"
+  },
+  {
+   "id": 52,
+   "title": "How Republic of Ireland went from 'getting it wrong' to World Cup",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmvg25j4g0jwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T08:16:02+00:00"
+  },
+  {
+   "id": 53,
+   "title": "Ireland's Dunne makes history with Formula 2 title",
+   "link": "https://www.bbc.co.uk/sport/formula1/articles/c3rrgxykexv7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T10:31:55+00:00"
+  },
+  {
+   "id": 54,
+   "title": "What does missing World Cup mean for women's football in Scotland?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c8n506dnegd6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T11:31:32+00:00"
+  },
+  {
+   "id": 55,
+   "title": "Hibs & Rangers ready for dry run before Hampden final",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqx2x6k7n6d3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T20:19:00+00:00"
+  },
+  {
+   "id": 56,
+   "title": "Wales feel the pain at someone else's party",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq4gnjvmw2r2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T08:22:02+00:00"
+  },
+  {
+   "id": 57,
+   "title": "Brutal Benavidez takes WBC cruiserweight crown",
+   "link": "https://www.bbc.co.uk/sport/boxing/articles/cry86l307dx5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T08:16:35+00:00"
+  },
+  {
+   "id": 58,
+   "title": "Luton score four in FA Cup win over Fylde",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c3vg2nxv9djgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T18:26:09+00:00"
+  },
+  {
+   "id": 59,
+   "title": "Blackpool into round three with victory over Salisbury",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmrlgeyjj9dro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T14:35:30+00:00"
+  },
+  {
+   "id": 60,
+   "title": "Did protest delay help Man Utd 'play angry' against Coventry?",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cjp3v223ggwxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-05T23:55:17+00:00"
+  },
+  {
+   "id": 61,
+   "title": "Barrow through to FA Cup third round after dramatic penalty shoot-out",
+   "link": "https://www.bbc.co.uk/sport/football/videos/crkgvy7xvxxpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T00:41:29+00:00"
+  },
+  {
+   "id": 62,
+   "title": "Man Utd claim first win under Pochettino against Coventry",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c933g8x5jxmzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-05T22:31:04+00:00"
+  },
+  {
+   "id": 63,
+   "title": "Fury v Joshua - all you need to know",
+   "link": "https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T07:49:11+00:00"
+  },
+  {
+   "id": 64,
+   "title": "Plymouth Parkway - a Middle East takeover without the millions",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqj9m7zvpk2mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T08:35:58+00:00"
+  },
+  {
+   "id": 65,
+   "title": "Wiegman building England 2.0 as World Cup beckons",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-05T19:31:15+00:00"
+  },
+  {
+   "id": 66,
+   "title": "Man-management is harder without full control of your club - Pulis",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqly4m78er66o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-05T07:12:34+00:00"
+  },
+  {
+   "id": 67,
+   "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-05T06:47:58+00:00"
+  },
+  {
+   "id": 68,
+   "title": "Voting open for World Sport Star of the Year - meet the contenders",
+   "link": "https://www.bbc.co.uk/sport/articles/cr8680ne7pj8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-03T06:30:14+00:00"
+  },
+  {
+   "id": 69,
+   "title": "F1 quiz: How well do you remember the 2026 season?",
+   "link": "https://www.bbc.co.uk/sport/formula1/articles/c5rmg7dxklmjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-03T06:42:14+00:00"
+  },
+  {
+   "id": 70,
+   "title": "Co-hosts Scotland draw Denmark & Switzerland in Euro 2028 qualifying",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwg5r4728r92o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T18:06:02+00:00"
+  },
+  {
+   "id": 71,
+   "title": "Belgium or Germany await Wales in Euro 2028 qualifying",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6n4k3x9y5kjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T21:05:30+00:00"
+  },
+  {
+   "id": 72,
+   "title": "Who stands between Northern Ireland and Euro 2028?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq8e0jl5r6ejo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T22:48:49+00:00"
+  },
+  {
+   "id": 73,
+   "title": "Are we finally seeing the best of De Zerbi's Spurs?",
+   "link": "https://www.bbc.co.uk/sport/football/videos/crvg20e9pjnzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-07T00:03:40+00:00"
+  },
+  {
+   "id": 74,
+   "title": "O'Neill content with NI's Euro 2028 qualifying group",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqp864n998eko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T19:25:38+00:00"
+  },
+  {
+   "id": 75,
+   "title": "Barnet avoid upset with extra-time victory over Plymouth Parkway",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c67021pn72w8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-07T00:12:23+00:00"
+  },
+  {
+   "id": 76,
+   "title": "Players are 'disappointed' and 'frustrated' after Arsenal draw - De Zerbi",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cwy7rml7z65zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T19:46:28+00:00"
+  },
+  {
+   "id": 77,
+   "title": "Hulmes and Roefs made 'the difference' in 'crucial' derby - Le Bris",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cqx2ep92rvrko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T16:59:41+00:00"
+  },
+  {
+   "id": 78,
+   "title": "All you need to know about 2027 Women's World Cup",
+   "link": "https://www.bbc.co.uk/sport/football/articles/clyk6wpppxeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T14:08:57+00:00"
+  },
+  {
+   "id": 79,
+   "title": "Football Daily",
+   "link": "https://www.bbc.co.uk/sounds/play/p0prvbqn?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T23:34:00+00:00"
+  },
+  {
+   "id": 80,
+   "title": "Hallgrimsson pleased by four-team qualifying group",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmlye69xldl8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T20:16:47+00:00"
+  },
+  {
+   "id": 81,
+   "title": "Lincoln name ex-Swansea boss Sheehan as head coach",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwm2m91612y0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T21:16:34+00:00"
+  },
+  {
+   "id": 82,
+   "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+   "link": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T12:58:27+00:00"
+  },
+  {
+   "id": 83,
+   "title": "Chaos, confusion and a game that nearly didn't happen",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-05T22:58:35+00:00"
+  },
+  {
+   "id": 84,
+   "title": "Frank stunned as Palace suffer late heartbreak twice in four days",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm5y1gl3n5e4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-05T18:48:04+00:00"
+  },
+  {
+   "id": 85,
+   "title": "'I drove 4,000 miles to every club that signed me in football game'",
+   "link": "https://www.bbc.co.uk/news/articles/cwx2ep8l0ldro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-05T06:30:58+00:00"
+  },
+  {
+   "id": 86,
+   "title": "The lowest-quality title race in years? Man City and Co stumble again",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-05T23:50:16+00:00"
+  },
+  {
+   "id": 87,
+   "title": "'People wrote me off' - critics fuel Calvert-Lewin's Leeds revival",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-05T20:32:02+00:00"
+  },
+  {
+   "id": 88,
+   "title": "All done deals from September-December 2026",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-05T13:44:24+00:00"
+  },
+  {
+   "id": 89,
+   "title": "Which Premier League players are close to yellow-card suspensions?",
+   "link": "https://www.bbc.co.uk/sport/articles/cr3wj7wg35pxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-04T10:37:05+00:00"
+  },
+  {
+   "id": 90,
+   "title": "Stalwarts McGregor & Forrest 'massive' for Celtic - but where is Hassan?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6zjr1mw81rjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-05T20:17:11+00:00"
+  },
+  {
+   "id": 91,
+   "title": "Why latest Scotland heartache feels different for 'numb' Cuthbert",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-05T20:45:30+00:00"
+  },
+  {
+   "id": 92,
+   "title": "13 goals, stunning comeback & late drama - a Loco game in Highlands",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmn0de96w922o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-05T21:06:23+00:00"
+  },
+  {
+   "id": 93,
+   "title": "Premiership review, heartbreak for SWNT & a 13-goal thriller",
+   "link": "https://www.bbc.co.uk/sounds/play/p0prtgxy?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-06T17:29:00+00:00"
+  },
+  {
+   "id": 94,
+   "title": "'We've grafted for two years, we deserve this' - McCabe",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ckq6eq0een5ro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-05T20:51:25+00:00"
+  }
+ ],
+ "events": [
+  {
+   "item_ids": [
+    2
+   ],
+   "title": "台灣海洋奪中職聯軍冬盟首冠 高國輝成台灣教頭第3人",
+   "sport": "棒球",
+   "region": "taiwan",
+   "date": "2026-12-06",
+   "importance": 3,
+   "is_special": true,
+   "special_reason": "奪得冬季聯盟首冠",
+   "taiwan_link": false,
+   "why_matters": "",
+   "track": false,
+   "status": "final",
+   "key": "E0",
+   "summary": "亞洲冬季棒球聯盟冠軍戰，台灣海洋隊以3比2險勝日職聯隊，為中華職棒聯軍奪下冬盟首冠，高國輝也成為第3位率隊奪冠的台灣教頭。先發黃子豪投5局無失分，打線靠高聖恩2分打點安打與黃靖哲安打添分奠定勝基。",
+   "note": "單一中央社報導，細節完整無衝突。",
+   "key_numbers": [
+    "3比2｜台灣海洋險勝日職聯隊奪冬盟首冠",
+    "5局｜先發黃子豪投5局無失分"
+   ],
+   "support": "single",
+   "notable": false,
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aspt/202612060185.aspx",
+     "tier": 2
+    }
+   ],
+   "best_tier": 2,
+   "context": "【中央社】立刻加入 本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解 中央社隱私聲明 。 當您關閉此視窗，代表您同意上述規範。 Your browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan” ? こちらのページは繁体字版です。日本語版 「フォーカス台湾」 に移動しますか。 Focus Taiwan フォーカス台湾 Fokus Taiwan Enfoque en Taiwán 淨零碳排 媒體識讀 好生活 影像空間 客戶頻道 永續願景 支持中央社 Focus Taiwan フォーカス台湾 支持中央社 上一頁 支持中央社 本社簡介 直播 新聞專題 AI淨零 特派看世界 解釋性新聞 新聞圖表 中央社好POD 文化+ 淨零碳排 悅讀閱讀 影音新聞 影像空間 好生活Howlife 永續願景 中央社eBooks Focus Taiwan(英文) フォーカス台湾(日文) Fokus Taiwan(印尼文) Enfoque en Taiwán(西班牙文) 中央社之友 早安世界電子報 以色列政局重大轉折 艾森科特成功組閣尋求信任投票取代尼坦雅胡 美股23/5新制將起跑 台美市場全天候掛鉤 傳美司法部正調查黃樂 釐清是否違反外國代理人法 台股早盤重挫逾2000點摜破4萬點大關 台積電跌逾4% 諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現 首頁 / 運動 台灣海洋奪中職聯軍冬盟首冠 高國輝成台灣教頭第3人 2026/12/6 21:47 （12/6 21:56 更新） 請同意我們的隱私權規範，才能啟用聽新聞的功能。 亞洲冬季棒球聯盟6日進行冠軍戰，台灣海洋隊先發投手黃子豪（左）投5局無失分，幫助球隊擊敗日職聯隊。（中華職棒聯盟提供）中央社記者蘇志畬傳真 115年12月6日 （中央社記者 蘇志畬 台北6日電）亞洲冬季棒球聯盟今天舉行冠軍戰，台灣海洋隊以3比2險勝日職聯隊，這是中華職棒聯軍首次在冬盟奪冠，高國輝則成為冬盟第3位率隊奪冠的台灣總教練。 冬盟舉辦至今第11屆，中職球隊固定派出選手以不同名稱組隊參賽，2012年中職白隊、2018年中職聯隊都在冠軍戰落敗；台灣球隊過去則有2015年郭李建夫率領的國家培訓隊抱回金盃，以及2023年台鋼雄鷹隊獨自成軍、在總教練洪一中帶領下奪冠。 台灣海洋隊今天先發投手黃子豪投5局被敲3支安打、邱立璿中繼3局僅被敲1支安打，2人皆無失分；第9局雖出現亂流，但吳紹遠投0.1局、失2分，伍祐城投0.2局無失分，仍守住領先。 台灣海洋隊打線在2局上就由宋柏翰、林威漢陸續敲安，加上余羿賢靠不死三振上壘，2出局滿壘情況下，高聖恩敲出適時安打攻下2分；8局上則是劉承佑敲出三壘安打後，靠黃靖哲的安打跑回第3分。 中華職棒今年在冬盟派出台灣海洋、台灣山林2支隊伍，台灣山林隊在午場季軍戰以0比9不敵日本社會人隊，但晚場台灣海洋隊成功守成，將冠軍留在台灣。（編輯：張雅淨）1151206 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量 本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。",
+   "verdict": "單一可信來源"
+  },
+  {
+   "item_ids": [
+    1,
+    18
+   ],
+   "title": "射擊世界盃總決賽 楊昆弼不定向飛靶奪銀",
+   "sport": "射擊",
+   "region": "taiwan",
+   "date": "2026-12-06",
+   "importance": 3,
+   "is_special": true,
+   "special_reason": "世界盃總決賽奪牌",
+   "taiwan_link": false,
+   "why_matters": "",
+   "track": false,
+   "status": "final",
+   "key": "E1",
+   "summary": "在義大利羅馬舉行的ISSF射擊世界盃總決賽，男子不定向飛靶好手楊昆弼資格賽以114分壓線晉級，決賽連續命中20發泥盤闖入金牌戰，打完前25發與對手平手，最終以26比27惜敗義大利選手史卡洛尼，收下個人年終賽首面銀牌。",
+   "note": "中央社兩篇報導數據與歷程一致。",
+   "key_numbers": [
+    "26比27｜楊昆弼以1分差惜敗奪銀",
+    "114分｜資格賽第8名壓線晉級決賽"
+   ],
+   "support": "multi",
+   "notable": false,
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aspt/202612060194.aspx",
+     "tier": 2
+    },
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aspt/202612050221.aspx",
+     "tier": 2
+    }
+   ],
+   "best_tier": 2,
+   "context": "【中央社】立刻加入 本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解 中央社隱私聲明 。 當您關閉此視窗，代表您同意上述規範。 Your browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan” ? こちらのページは繁体字版です。日本語版 「フォーカス台湾」 に移動しますか。 Focus Taiwan フォーカス台湾 Fokus Taiwan Enfoque en Taiwán 淨零碳排 媒體識讀 好生活 影像空間 客戶頻道 永續願景 支持中央社 Focus Taiwan フォーカス台湾 支持中央社 上一頁 支持中央社 本社簡介 直播 新聞專題 AI淨零 特派看世界 解釋性新聞 新聞圖表 中央社好POD 文化+ 淨零碳排 悅讀閱讀 影音新聞 影像空間 好生活Howlife 永續願景 中央社eBooks Focus Taiwan(英文) フォーカス台湾(日文) Fokus Taiwan(印尼文) Enfoque en Taiwán(西班牙文) 中央社之友 早安世界電子報 以色列政局重大轉折 艾森科特成功組閣尋求信任投票取代尼坦雅胡 美股23/5新制將起跑 台美市場全天候掛鉤 傳美司法部正調查黃樂 釐清是否違反外國代理人法 台股早盤重挫逾2000點摜破4萬點大關 台積電跌逾4% 諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現 首頁 / 運動 射擊世界盃總決賽 楊昆弼表現倒吃甘蔗奪不定向飛靶銀牌 2026/12/6 23:30 （12/6 23:41 更新） 請同意我們的隱私權規範，才能啟用聽新聞的功能。 在義大利羅馬登場的ISSF射擊世界盃總決賽，壓線晉級決賽的台灣男子不定向飛靶好手楊昆弼（左）6日表現倒吃甘蔗，一路闖進最終輪才以26比27惜敗進帳銀牌。圖為世錦賽資料照。（中華民國射擊協會提供）中央社記者黎建忠傳真115年12月6日 （中央社記者 黎建忠 台北6日電）在義大利羅馬登場的ISSF射擊世界盃總決賽，壓線晉級決賽的台灣男子不定向飛靶好手楊昆弼今天表現倒吃甘蔗，一路闖進最終輪才以26比27惜敗進帳銀牌，這是他5度叩關年終賽首度拿牌。 台灣男子不定向飛靶好手楊昆弼，2026年有著豐收的一年，他先是在5月世界盃哈薩克站，和隊友劉宛渝合力拿下不定向飛靶混雙金牌還打破世界紀錄，接著9月的名古屋亞運又獲得男子不定向飛靶銀牌。 生涯第5度取得世界盃總決賽資格的楊昆弼，資格賽表現並不理想，首日賽事在11人中僅排在第9，第2天資格賽稍微回穩，才勉強以壓線的114分，成為晉級決賽8人中的最後1人。 到了今天的決賽場，楊昆弼下場後第一發又出現失誤，不過接下來他表現有如神助，連續命中20發泥盤，也順利一路晉級到最後一輪的金牌戰。 在打完前25發，楊昆弼與義大利的史卡洛尼（Angelo Scalzone）同為22分，金牌戰的最後5發楊昆弼發生一次失誤，而對手全部命中，最終只得以1分差屈居銀牌。 賽後楊昆弼接受轉播單位訪問時表示，「剛來到義大利時有些困難，因為這邊天氣很冷，但我的家鄉非常熱，所以資格賽有點掙扎，但我知道只要堅持下去，一定會有好的結果。」 楊昆弼強調，「今年參加了很多高強度的比賽，這次我老婆也來當我的教練，我們彼此的生活做了很多調整，很開心有年終賽的銀牌當作結尾，接下來也會為了2028洛杉磯奧運資格繼續打拚。」（編輯：陳正健）1151206 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量 本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。\n【中央社】立刻加入 本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解 中央社隱私聲明 。 當您關閉此視窗，代表您同意上述規範。 Your browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan” ? こちらのページは繁体字版です。日本語版 「フォーカス台湾」 に移動しますか。 Focus Taiwan フォーカス台湾 Fokus Taiwan Enfoque en Taiwán 淨零碳排 媒體識讀 好生活 影像空間 客戶頻道 永續願景 支持中央社 Focus Taiwan フォーカス台湾 支持中央社 上一頁 支持中央社 本社簡介 直播 新聞專題 AI淨零 特派看世界 解釋性新聞 新聞圖表 中央社好POD 文化+ 淨零碳排 悅讀閱讀 影音新聞 影像空間 好生活Howlife 永續願景 中央社eBooks Focus Taiwan(英文) フォーカス台湾(日文) Fokus Taiwan(印尼文) Enfoque en Taiwán(西班牙文) 中央社之友 早安世界電子報 以色列政局重大轉折 艾森科特成功組閣尋求信任投票取代尼坦雅胡 美股23/5新制將起跑 台美市場全天候掛鉤 傳美司法部正調查黃樂 釐清是否違反外國代理人法 台股早盤重挫逾2000點摜破4萬點大關 台積電跌逾4% 諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現 首頁 / 運動 射擊世界盃總決賽 楊昆弼男子不定向飛靶壓線晉級決賽 2026/12/5 22:33 請同意我們的隱私權規範，才能啟用聽新聞的功能。 （中央社記者 黎建忠 台北5日電）在義大利羅馬登場的ISSF射擊世界盃總決賽，台灣男子不定向飛靶好手楊昆弼，今天在資格賽第2天的後3輪稍微回穩，最終以總分114分，壓線排名第8晉級決賽。 2026年世界射擊總會（ISSF）世界盃總決賽參賽選手都是一流好手，參賽門票的取得包括在今年舉辦的4場世界盃單站冠軍，另外就是透過ISSF排名系統累積排名積分，以及去年總決賽的冠軍得主與主辦單位核發的外卡（最多2席）。 今年台灣只有謝翔宸取得男子10公尺空氣手槍、楊昆弼取得男子不定向飛靶的參賽資格；謝翔宸在先前的資格賽以570分排名墊底無緣晉級決賽。 今年在名古屋亞運獲得銀牌的楊昆弼，資格賽首日前2輪表現差強人意，分別射下23、22分，在所有11名參賽射手中排名暫居第9。 休息1晚後，楊昆弼在資格賽第2天的後3輪賽事重振旗鼓，依序射下24、23、22分，最終總分114分，有驚無險以第8名吊車尾晉級決賽。 根據世界射擊總會（ISSF）賽程安排，男子不定向飛靶決賽，將於台灣時間明晚10時登場。（編輯：龍柏安）1151205 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量 本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。",
+   "verdict": "多來源一致"
+  },
+  {
+   "item_ids": [
+    3,
+    19
+   ],
+   "title": "CTPBA職業撞球巡迴賽高雄站 柯秉中連拿9局賽史2度奪冠",
+   "sport": "撞球",
+   "region": "taiwan",
+   "date": "2026-12-06",
+   "importance": 2,
+   "is_special": true,
+   "special_reason": "賽史2度奪冠",
+   "taiwan_link": false,
+   "why_matters": "",
+   "track": false,
+   "status": "final",
+   "key": "E2",
+   "summary": "2026 CTPBA職業撞球巡迴賽高雄站落幕，頭號種子柯秉中在冠軍戰於1比2落後下連拿9局，最終以11比3擊敗許睿安，生涯第2度在該賽事奪冠，並獨得新台幣10萬元冠軍獎金，加上上週中式9號球冠軍，單週進帳獎金破千萬。",
+   "note": "中央社前後兩日報導數據與晉級過程一致。",
+   "key_numbers": [
+    "11比3｜柯秉中冠軍戰擊敗許睿安奪冠",
+    "連拿9局｜柯秉中決賽逆轉奠定勝基"
+   ],
+   "support": "multi",
+   "notable": false,
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aspt/202612060184.aspx",
+     "tier": 2
+    },
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aspt/202612050211.aspx",
+     "tier": 2
+    }
+   ],
+   "best_tier": 2,
+   "context": "【中央社】立刻加入 本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解 中央社隱私聲明 。 當您關閉此視窗，代表您同意上述規範。 Your browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan” ? こちらのページは繁体字版です。日本語版 「フォーカス台湾」 に移動しますか。 Focus Taiwan フォーカス台湾 Fokus Taiwan Enfoque en Taiwán 淨零碳排 媒體識讀 好生活 影像空間 客戶頻道 永續願景 支持中央社 Focus Taiwan フォーカス台湾 支持中央社 上一頁 支持中央社 本社簡介 直播 新聞專題 AI淨零 特派看世界 解釋性新聞 新聞圖表 中央社好POD 文化+ 淨零碳排 悅讀閱讀 影音新聞 影像空間 好生活Howlife 永續願景 中央社eBooks Focus Taiwan(英文) フォーカス台湾(日文) Fokus Taiwan(印尼文) Enfoque en Taiwán(西班牙文) 中央社之友 早安世界電子報 以色列政局重大轉折 艾森科特成功組閣尋求信任投票取代尼坦雅胡 美股23/5新制將起跑 台美市場全天候掛鉤 傳美司法部正調查黃樂 釐清是否違反外國代理人法 台股早盤重挫逾2000點摜破4萬點大關 台積電跌逾4% 諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現 首頁 / 運動 CTPBA職業撞球巡迴賽高雄站 柯秉中連拿9局賽史2度奪冠 2026/12/6 21:44 （12/6 22:51 更新） 請同意我們的隱私權規範，才能啟用聽新聞的功能。 2026 CTPBA職業撞球巡迴賽高雄站6日落幕，名列頭號種子的台灣名將「天王殺手」柯秉中（圖）在冠軍戰連拿9局，奠定勝基，最終以11比3奪得冠軍。（CTPBA提供）中央社記者黎建忠傳真 115年12月6日 （中央社記者 黎建忠 台北6日電）2026 CTPBA職業撞球巡迴賽高雄站今天落幕，名列頭號種子的台灣名將「天王殺手」柯秉中，在冠軍戰強勢出擊連拿9局，以11比3擊敗「科學怪人」許睿安，生涯第2度在賽事奪冠。 柯秉中從今天登場的16強就陷入苦戰，對上劉正雄纏鬥126分鐘，才靠著搶尾局以10比9過關，他說：「很多衝球都沒球進，打到搶尾局，我的9號球沒進，想說要輸了，沒想到對手也發生失誤，才讓我幸運過關。」 8強賽柯秉中同樣狀況百出，與劉建弘大戰超過2小時又5分鐘，才以10比6擺脫糾纏；柯秉中從4強回穩，先以10比3輕取對手，接著冠軍戰又在1比2落後時，連拿9局搶先聽牌，也奠定勝基。 賽後柯秉中受訪時表示：「改練中式9號球後，因為袋口較小，回到美式9號球，覺得袋口變大，所以對自己的準度有信心，也比較敢拼球，但是母球控制就變得不夠細膩，其實參加比賽，一下打美式，一下打中式，也不知道狀況會怎樣。」 上週柯秉中獲得中式9球的冠軍獎金200萬人民幣（約新台幣991萬元），加上今天的新台幣10萬元冠軍獎金，1週內收2冠，總獎金剛好破千萬。 今年國內職業賽落幕，但從明年1月起，將有2場大賽在台灣舉辦，先是1月6日至10日的「台北公開賽」，接著1月12日到14日「世界花式撞球大師賽」（World Pool Masters）在台北松山文創園區舉行。（編輯：管中維）1151206 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量 本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。\n【中央社】立刻加入 本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解 中央社隱私聲明 。 當您關閉此視窗，代表您同意上述規範。 Your browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan” ? こちらのページは繁体字版です。日本語版 「フォーカス台湾」 に移動しますか。 Focus Taiwan フォーカス台湾 Fokus Taiwan Enfoque en Taiwán 淨零碳排 媒體識讀 好生活 影像空間 客戶頻道 永續願景 支持中央社 Focus Taiwan フォーカス台湾 支持中央社 上一頁 支持中央社 本社簡介 直播 新聞專題 AI淨零 特派看世界 解釋性新聞 新聞圖表 中央社好POD 文化+ 淨零碳排 悅讀閱讀 影音新聞 影像空間 好生活Howlife 永續願景 中央社eBooks Focus Taiwan(英文) フォーカス台湾(日文) Fokus Taiwan(印尼文) Enfoque en Taiwán(西班牙文) 中央社之友 早安世界電子報 以色列政局重大轉折 艾森科特成功組閣尋求信任投票取代尼坦雅胡 美股23/5新制將起跑 台美市場全天候掛鉤 傳美司法部正調查黃樂 釐清是否違反外國代理人法 台股早盤重挫逾2000點摜破4萬點大關 台積電跌逾4% 諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現 首頁 / 運動 職業撞球巡迴賽高雄站 柯秉中返台參賽挺進16強 2026/12/5 21:01 （12/5 21:51 更新） 請同意我們的隱私權規範，才能啟用聽新聞的功能。 2026 CTPBA職業撞球巡迴賽高雄站5日點燃戰火，大會頭號種子柯秉中（圖）趕回台參賽，接連兩站搶勝，順利挺進16強淘汰賽。（CTPBA提供）中央社記者黎建忠傳真 115年12月5日 （中央社記者 黎建忠 台北5日電）2026 CTPBA職業撞球巡迴賽高雄站今起點燃戰火，大會頭號種子「天王殺手」柯秉中特意趕回台參賽，首戰以9比0完勝廖鴻雁，接著再以10比3力退業餘好手黃昭男，順利挺進16強淘汰賽。 柯秉中剛在中國奪下中式9號球冠軍、抱回人民幣200萬元（約新台幣990萬元）獎金，隨即趕回高雄參賽，首戰碰上自家撞球學院的學生廖鴻雁。 儘管比賽中，廖鴻雁獲得幾次上場出桿機會，但受限於現場觀眾眾多、比賽張力太強，廖鴻雁顯得相當緊張，最終遭到柯秉中壓制，以0比9慘敗；柯秉中表示，比賽中自己也沒辦法指導他，賽後簡單聊了幾句，提醒學員放輕鬆一點。 談到球具與球台感覺，柯秉中指出，平時在大陸打中式9號球，雖然使用的是同一款球，但這次在台灣打起來感覺球比較重，另外球台布摩擦力不同，顆星反彈感也有差異，比賽中花了一點時間適應。 第2戰柯秉中對上業餘好手黃昭男，雖然一度以2比3落後，但找回節奏的柯秉中一口氣連下7局，拉開成9比3領先，提前奠定勝基。 柯秉中平時主要專注於中式9號球訓練與比賽，因此這次回台打職業巡迴賽，他抱持放輕鬆的心態，一切順其自然、盡力發揮，期盼在16強淘汰賽繼續向冠軍挺進。 本屆2026 CTPBA職業撞球巡迴賽高雄站由Fullcan Sports主辦，今、明2天在高雄市「Monster概念撞球場」舉行，總獎金新台幣34萬8000元，冠軍獨得10萬元。（編輯：李亨山）1151205 選擇與事實站",
+   "verdict": "多來源一致"
+  },
+  {
+   "item_ids": [
+    12,
+    15
+   ],
+   "title": "柔道東京大滿貫賽 楊勇緯無緣銅牌",
+   "sport": "柔道",
+   "region": "taiwan",
+   "date": "2026-12-06",
+   "importance": 3,
+   "is_special": false,
+   "special_reason": "",
+   "taiwan_link": false,
+   "why_matters": "",
+   "track": false,
+   "status": "final",
+   "key": "E3",
+   "summary": "東京柔道大滿貫賽男子60公斤級，楊勇緯先後擊敗德安吉羅與梅林闖入4強，但4強戰不敵日本選手福田大和。銅牌戰面對日本名將永山龍樹，遭對手以掃腿摔及寢技壓制落敗，最終無緣獎牌。",
+   "note": "中央社兩篇賽事報導晉級與對戰過程相符。",
+   "key_numbers": [
+    "第7名｜楊勇緯男子60公斤級世界排名",
+    "第7度｜生涯與永山龍樹對決次數"
+   ],
+   "support": "multi",
+   "notable": false,
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aspt/202612060110.aspx",
+     "tier": 2
+    },
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aspt/202612060065.aspx",
+     "tier": 2
+    }
+   ],
+   "best_tier": 2,
+   "context": "【中央社】立刻加入 本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解 中央社隱私聲明 。 當您關閉此視窗，代表您同意上述規範。 Your browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan” ? こちらのページは繁体字版です。日本語版 「フォーカス台湾」 に移動しますか。 Focus Taiwan フォーカス台湾 Fokus Taiwan Enfoque en Taiwán 淨零碳排 媒體識讀 好生活 影像空間 客戶頻道 永續願景 支持中央社 Focus Taiwan フォーカス台湾 支持中央社 上一頁 支持中央社 本社簡介 直播 新聞專題 AI淨零 特派看世界 解釋性新聞 新聞圖表 中央社好POD 文化+ 淨零碳排 悅讀閱讀 影音新聞 影像空間 好生活Howlife 永續願景 中央社eBooks Focus Taiwan(英文) フォーカス台湾(日文) Fokus Taiwan(印尼文) Enfoque en Taiwán(西班牙文) 中央社之友 早安世界電子報 以色列政局重大轉折 艾森科特成功組閣尋求信任投票取代尼坦雅胡 美股23/5新制將起跑 台美市場全天候掛鉤 傳美司法部正調查黃樂 釐清是否違反外國代理人法 台股早盤重挫逾2000點摜破4萬點大關 台積電跌逾4% 諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現 首頁 / 運動 柔道東京大滿貫賽 楊勇緯不敵永山龍樹無緣銅牌 2026/12/6 15:27 （12/6 17:51 更新） 請同意我們的隱私權規範，才能啟用聽新聞的功能。 楊勇緯無緣獎牌。（中央社檔案照片） （中央社記者 黎建忠 台北6日電）台灣「柔道男神」楊勇緯今天在東京大滿貫賽男子60公斤級銅牌戰，不敵去年世錦賽金牌、日本名將永山龍樹，無緣獎牌。教練劉文等分析：「攻擊的時間和動作被對手抓到。」 由國際柔道總會（IJF）主辦的東京大滿貫賽，台灣共13人參賽，最終僅楊勇緯一人闖進獎牌戰，在男子60公斤級銅牌戰，生涯第7度對上日本名將永山龍樹。 雙方開賽後就展現高強度的對決，儘管楊勇緯率先發動攻勢，但被永山龍樹抓準反擊時機，先以掃腿摔到獲得1個「有效」，接著再銜接寢技壓制楊勇緯，如願帶走比賽勝利。 楊勇緯的教練劉文等告訴中央社記者，其實比賽就是這樣，兩人都有機會，雙方對於彼此的招式都算熟悉，「可能勇緯先主動出擊，剛好被對手抓到這個時間點，才會落入劣勢，最後遭到壓制。」 劉文等透露，11月中獲得在克羅埃西亞舉行的「2026札格雷布柔道大獎賽」冠軍後就轉往日本移地訓練，第1週腰部有些不舒服，所以大多時間都在治療，等到第2週恢復狀態後，訓練情形都不錯，強度也有拉上去。 他指出，像是4強那個日本新秀以前沒碰過，可能還需要更多一些情蒐的資訊，去抓對手的特別動作，「至於每次跟永山的比賽就是這樣，雙方都一半一半，很難說誰一定贏」。 結束東京大滿貫賽後，楊勇緯團隊將繼續留在日本訓練5天，然後短暫回台1天後，就轉往塔吉克參加柔道年終大師賽，這也將是楊勇緯今年最後1場比賽。 劉文等強調，這場大師賽冠軍積分1800分，僅次於世錦賽的2000分，「目前勇緯世界排名第7，為了洛杉磯奧運的種子席次，這種高積分的比賽必須要好好把握」。（編輯：管中維）1151206 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量 本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。\n【中央社】立刻加入 本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解 中央社隱私聲明 。 當您關閉此視窗，代表您同意上述規範。 Your browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan” ? こちらのページは繁体字版です。日本語版 「フォーカス台湾」 に移動しますか。 Focus Taiwan フォーカス台湾 Fokus Taiwan Enfoque en Taiwán 淨零碳排 媒體識讀 好生活 影像空間 客戶頻道 永續願景 支持中央社 Focus Taiwan フォーカス台湾 支持中央社 上一頁 支持中央社 本社簡介 直播 新聞專題 AI淨零 特派看世界 解釋性新聞 新聞圖表 中央社好POD 文化+ 淨零碳排 悅讀閱讀 影音新聞 影像空間 好生活Howlife 永續願景 中央社eBooks Focus Taiwan(英文) フォーカス台湾(日文) Fokus Taiwan(印尼文) Enfoque en Taiwán(西班牙文) 中央社之友 早安世界電子報 以色列政局重大轉折 艾森科特成功組閣尋求信任投票取代尼坦雅胡 美股23/5新制將起跑 台美市場全天候掛鉤 傳美司法部正調查黃樂 釐清是否違反外國代理人法 台股早盤重挫逾2000點摜破4萬點大關 台積電跌逾4% 諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現 首頁 / 運動 楊勇緯4強不敵日本新秀福田大和 東京大滿貫賽力拚銅牌 2026/12/6 12:54 請同意我們的隱私權規範，才能啟用聽新聞的功能。 （中央社記者 黎建忠 台北6日電）柔道東京大滿貫賽今天進行的男子60公斤級賽事，台灣「柔道男神」楊勇緯一路過關斬將，可惜在4強不敵地主20歲新秀福田大和，接下來將力拚銅牌。 由國際柔道總會（IJF）主辦的東京大滿貫賽，其中在男子60公斤級世界前5名全都缺席；世界第7的楊勇緯高居第2種子，首輪輪空免戰。 楊勇緯在16強面對義大利選手德安吉羅（Biagio D'Angelo），在開賽1分多鐘後，趁著對手一時失去專注度，施展擅長的關節固定技，順利以「一本勝」過關。 8強楊勇緯對上法國的梅林（Maxime Merlin），雙方鏖戰進入到黃金得分驟死賽，楊勇緯靠著一記精彩的大外割，再度以「一本勝」過關挺進最終4強。 楊勇緯接著在4強面對日本超級新秀福田大和，開賽沒多久，楊勇緯就被對手摔到1次「有效」，後續福田大和持續強攻，最終靠著地板寢技擊敗楊勇緯。 儘管無緣爭金，但楊勇緯接下來在銅牌戰，將對上2025世錦賽金牌、世界第6的日本名將永山龍樹，這也是雙方生涯第7度交手。（編輯：張國政）1151206 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量 本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。",
+   "verdict": "多來源一致"
+  },
+  {
+   "item_ids": [
+    22,
+    32,
+    36,
+    48
+   ],
+   "title": "司諾克英國錦標賽 賈德·川普擊敗吳宜澤奪第3冠",
+   "sport": "司諾克",
+   "region": "global",
+   "date": "2026-12-07",
+   "importance": 3,
+   "is_special": true,
+   "special_reason": "重大賽事決賽與個人生涯紀錄",
+   "taiwan_link": false,
+   "why_matters": "英國錦標賽為司諾克三大賽之一，頂級選手奪冠備受全球關注。",
+   "track": false,
+   "status": "final",
+   "key": "E4",
+   "summary": "司諾克英國錦標賽決賽，37歲英格蘭名將川普以10比6擊敗23歲中國選手吳宜澤，收下個人第3座英錦賽冠軍及31.25萬英鎊獎金。這是川普生涯第32座排名賽冠軍與第6座三大賽金盃，賽後世界排名將重返第3。",
+   "note": "BBC Sport多篇報導比分與數據一致。",
+   "key_numbers": [
+    "10比6｜川普擊敗吳宜澤奪冠",
+    "32座｜川普生涯排名賽冠軍總數"
+   ],
+   "support": "multi",
+   "notable": false,
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/snooker/articles/cxlyld2g9d69o?at_medium=RSS&at_campaign=rss",
+     "tier": 2
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/snooker/videos/ck62p5z2yqyeo?at_medium=RSS&at_campaign=rss",
+     "tier": 2
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/snooker/videos/c862p46lk71zo?at_medium=RSS&at_campaign=rss",
+     "tier": 2
+    }
+   ],
+   "best_tier": 2,
+   "context": "【BBC Sport】To play this video you need to enable JavaScript in your browser. This video can not be played Trump becomes the Champion Perhaps nobody had told Judd Trump the narrative heading into the weekend at the UK Championship had revolved around a changing of the guard and new era of Chinese domination. Or perhaps they did and he simply chose to ignore it. Either way Trump swept to a 10-6 victory over Wu Yize in the final at the York Barbican, to show he was far from ready to make way for younger rivals at the top end of the sport. The 37-year-old Englishman has now won three UK titles and his second in three years prevented Wu, 23, from becoming the first player to win back-to-back Triple Crown events since Mark Selby a decade ago. Wu's consolation will be heading into the new year as the world number one - courtesy of his run to the final - a moniker that rests nicely along his status as the reigning Crucible champion. Trump's reward was collecting the Â£312,500 top prize and rising back up to third in the rankings he topped for two years before being deposed in August by Zhao Xintong. However, this also felt like a symbolic statement from Trump to his rivals young and old. Only Ronnie O'Sullivan (41), Stephen Hendry (36) and John Higgins (33) have now won more ranking titles than Trump's 32. The biggest criticism levelled at him in recent years was that all his undoubted talent had not translated into success in the sport's prestigious Triple Crown events. His triumph over Wu lifted him above Alex Higgins and on to six overall, with only six players - a who's who of the sport's greatest ever cueists, headed by O'Sullivan - above him. \"This means such a lot,\" Trump told BBC Sport. \"It was a tough final, I felt nervy the whole day. You could see why towards the end there when he got on a roll and the frames were flying by. I was praying for something to happen. \"Congratulations to Wu for reaching world number one. I am glad I have three of these titles now because he's going to go on and dominate for the next 10 to 20 years. \"He's an incredible talent. He's the best player I've ever seen at his age. It's a privilege to play against him.\" To play this video you need to enable JavaScript in your browser. This video can not be played Trump hits two incredible flukes in snooker final Trump was thrashed 6-1 by the same opponent earlier this term at the Shenzen Open and only holds a 5-3 advantage over him in their head-to-head encounters. But, unlike Wu and unlike man\n【BBC Sport】Judd Trump sweeps to a 10-6 victory over China's Wu Yize in the final of the UK Championships at the York Barbican. The 37-year-old Englishman has now won three UK titles and will rise to third in the rankings. READ MORE: Trump defeats Wu to claim third UK title Available to UK users only. Share close panel Share page Copy link About sharing Related topics Snooker Follow Snooker\n【BBC Sport】Judd Trump gets lucky twice in the same frame as he makes two flukes in his UK Champ",
+   "verdict": "多來源一致"
+  },
+  {
+   "item_ids": [
+    24,
+    70,
+    71,
+    72,
+    74,
+    80
+   ],
+   "title": "2028年歐洲國家盃資格賽分組抽籤揭曉",
+   "sport": "足球",
+   "region": "global",
+   "date": "2026-12-06",
+   "importance": 3,
+   "is_special": true,
+   "special_reason": "重大賽事賽制與分組決策",
+   "taiwan_link": false,
+   "why_matters": "歐洲國家盃為全球頂級足球賽事，資格賽分組牽動各國晉級進程。",
+   "track": true,
+   "status": "ongoing",
+   "key": "E5",
+   "summary": "2028年歐洲國家盃資格賽抽籤結果揭曉。英格蘭若在歐國聯8強擊敗挪威將落入E組對決瑞典，若落敗則進入D組碰塞爾維亞；威爾斯進入F組將碰比利時與德國的勝方；蘇格蘭抽入J組將戰丹麥與瑞士；愛爾蘭與北愛爾蘭亦各自確定抽籤分組路徑。",
+   "note": "BBC Sport報導各組抽籤結果與賽制相符。",
+   "key_numbers": [
+    "12組｜資格賽小組首名與8支最佳次名晉級",
+    "4國｜英格蘭、蘇格蘭、威爾斯與愛爾蘭共同主辦"
+   ],
+   "support": "multi",
+   "notable": false,
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo?at_medium=RSS&at_campaign=rss",
+     "tier": 2
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cwg5r4728r92o?at_medium=RSS&at_campaign=rss",
+     "tier": 2
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c6n4k3x9y5kjo?at_medium=RSS&at_campaign=rss",
+     "tier": 2
+    }
+   ],
+   "best_tier": 2,
+   "context": "【BBC Sport】Image source, Getty Images Image caption, Spain are the current men's European Championship holders England will face Sweden, Romania and Belarus in Group E of their Euro 2028 qualifying group if they beat Norway in the Nations League quarter-finals in March. Should Thomas Tuchel's side lose to Norway, they will be placed in Group D alongside Serbia, Israel and Estonia. England, who were runners up at the last two Euros, will co-host the tournament alongside Scotland, Wales and the Republic of Ireland. Factors including the Nations League play-offs, the number of co-hosts, limits on travel, prohibited team clashes and winter venue restrictions all contributed to arguably the most complicated Euros draw in memory. Wales will face the winner of the Nations League quarter-final between Belgium and Germany in Group F, along with Georgia and Cyprus. Scotland will take on Denmark, Switzerland, Latvia and Malta in Group J. Northern Ireland will be in Group G and face the loser of the Nations League tie between Portugal and the Netherlands and also Montenegro, Luxembourg and Lithuania. The Republic of Ireland face the loser of the Spain versus France Nations League tie in Group B, plus North Macedonia and Armenia. The tournament will take place across nine stadiums in England, Scotland, Wales and the Republic of Ireland. The draw took place in Belfast after Northern Ireland formed part of the successful five-country bid to host the tournament. The country will not host any of the games, however, after the UK government said it would not provide funding to redevelop Belfast's Casement Park stadium in time for the tournament. O'Neill content with NI's Euro 2028 qualifying group Published 7 hours ago Belgium or Germany await Wales in Euro 2028 qualifying Published 5 hours ago Co-hosts Scotland draw Denmark & Switzerland in Euro 2028 qualifying Published 8 hours ago Who stands between Republic of Ireland and Euro 2028? Published 3 hours ago How does Euro 2028 qualifying work? There are 12 groups - half with five teams, and the rest featuring four. The group winners and eight best runners-up will qualify automatically for Euro 2028. An extra four teams will qualify via the play-offs - but who they are will also depend on how the co-hosts England, Scotland, Wales and the Republic of Ireland do in qualifying. Uefa's regulations say a maximum of two automatic places can be held back for co-hosts, but because there are four at Euro 2028, new rules apply. Two spots will be \n【BBC Sport】Image source, PA Media By George O'Neill BBC Sport Scotland Published 8 hours ago Scotland will face Denmark, Switzerland, Latvia and Malta in Euro 2028 qualifying as the co-hosts attempt to reach their own tournament. It represents a stern test for Sebastien Pocognoli's side, who are ranked below both Denmark and Switzerland. The hosts lost both home and away against Switzerland - the highest ranked pot-two team - in their recently concluded Nations League campaign, conce",
+   "verdict": "多來源一致"
+  },
+  {
+   "item_ids": [
+    53
+   ],
+   "title": "愛爾蘭車手鄧恩奪下二級方程式年度總冠軍 創歷史紀錄",
+   "sport": "賽車",
+   "region": "global",
+   "date": "2026-12-06",
+   "importance": 3,
+   "is_special": true,
+   "special_reason": "創下愛爾蘭車手歷史紀錄",
+   "taiwan_link": false,
+   "why_matters": "成為第一位贏得F2冠軍的愛爾蘭車手，締造國家賽車史紀錄。",
+   "track": false,
+   "status": "final",
+   "key": "E6",
+   "summary": "愛爾蘭21歲車手亞歷克斯·鄧恩在二級方程式阿布達比正賽奪冠，成為史上首位奪得F2年度總冠軍的愛爾蘭人。賽前他僅領先3分，但爭冠對手措洛夫首圈發生碰撞退賽，讓鄧恩提前鎖定總冠軍。儘管鄧恩比賽中因違規遭罰5秒，但因原第一名違規失格，他遞補收下本季第3勝，完成自9月落後61分以來的逆轉奪冠奇蹟。",
+   "note": "單一來源（BBC），詳細報導賽事比分與逆轉奪冠細節。",
+   "key_numbers": [
+    "第1人｜愛爾蘭史上首位F2年度總冠軍",
+    "61分｜9月落後榜首並成功逆轉的分差",
+    "第3勝｜封王戰遞補奪得本季第3座分站冠軍"
+   ],
+   "support": "single",
+   "notable": false,
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/formula1/articles/c3rrgxykexv7o?at_medium=RSS&at_campaign=rss",
+     "tier": 2
+    }
+   ],
+   "best_tier": 2,
+   "context": "【BBC Sport】Image source, Getty Images Image caption, Alex Dunne fought back from 61 points behind to win the Formula 2 title Alex Dunne has made history by becoming the first Irish driver to win the Formula 2 title with victory in the feature race in Abu Dhabi. Dunne held a narrow three-point lead over Nikola Tsolov heading into the final race of the season and it was set to be a tight showdown. But, in something of an anti-climax, Tsolov got a slow start from seventh on the grid and retired at the first corner after contact with Mari Boya. That meant Dunne was crowned champion before a lap was completed, and the rest of the race was a coronation for the 21-year-old. Despite that, in a race filled with safety cars and a red flag, Dunne took the chequered flag in first place but had to settle for second after he was given a five-second penalty for track limits, which looked to have handed Ugo Ugochukwu a first victory. It did little to dampen the elation when the race was over, and an ecstatic Dunne celebrated with his family and team with the Irish flag draped on his shoulders. But the American was later disqualified for a technical infringement and Dunne was awarded his third victory of the season to cap his title in style. Formula 2: Dunne makes history as he wins title in Abu Dhabi How Dunne completed comeback to win Formula 2 title Published 14 hours ago It completes a remarkable turnaround for Dunne, who was fourth in the standings and some 61 points behind Tsolov at Monza in September. A sensational burst of form, coupled with a poor set of results for Tsolov and Rafael Camara's promotion to Formula 1, hauled him back into the title race. A run of two wins and three further podiums in the space of six races put him into the title lead by six points heading into the final round, and he completed the comeback to round out the season in style. Despite his title success, Dunne does not have a Formula 1 opportunity for 2027 and he is set to move to IndyCar in the USA next season. \"Nothing is impossible but I knew it was going to be hard,\" said Alpine junior driver Dunne on his title comeback. \"Regardless of the outcome I wanted to show everyone that I belong here and what I am capable of. \"It's unbelievable. It means the world and it means the world to them [Ireland].\" Image source, Getty Images Image caption, Nikola Tsolov congratulated Alex Dunne during the red flag stoppage Image source, Getty Images Image caption, After Ugochukwu's disqualification, Dunne won to",
+   "verdict": "單一可信來源"
+  }
+ ],
+ "excluded": [],
+ "upcoming": [
+  {
+   "date": "2026-12-07",
+   "sport": "足球",
+   "title": "蘇格蘭超級聯賽 希伯尼安對決格拉斯哥流浪者",
+   "region": "global"
+  }
+ ],
+ "degraded": false
+}
