@@ -74,3 +74,11 @@ time,label,model,input_tokens,output_tokens
 2026-12-11T19:34+08:00,triage,gemini-3.5-flash-lite,31135,1548
 2026-12-11T19:35+08:00,write,gemini-3.8-flash,9679,1445
 2026-12-11T19:36+08:00,write,gemini-3.5-flash-lite,872,319
+2026-12-14T17:33+08:00,triage,gemini-3.8-flash,29921,2242
+2026-12-14T17:36+08:00,write,gemini-3.8-flash,9684,1686
+2026-12-14T17:37+08:00,write,gemini-3.8-flash,2363,1310
+2026-12-14T17:38+08:00,analysis,gemini-3.8-flash,2631,328
+2026-12-14T17:41+08:00,analysis,gemini-3.8-flash,1443,304
+2026-12-14T17:42+08:00,analysis,gemini-3.8-flash,601,305
+2026-12-14T17:43+08:00,tracking,gemini-3.8-flash,12821,139
+2026-12-14T17:44+08:00,materials,gemini-3.8-flash,3129,1003
