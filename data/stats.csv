@@ -82,3 +82,6 @@ time,label,model,input_tokens,output_tokens
 2026-12-14T17:42+08:00,analysis,gemini-3.8-flash,601,305
 2026-12-14T17:43+08:00,tracking,gemini-3.8-flash,12821,139
 2026-12-14T17:44+08:00,materials,gemini-3.8-flash,3129,1003
+2026-12-18T09:28+08:00,triage,gemini-3.5-flash-lite,28455,1655
+2026-12-18T09:30+08:00,write,gemini-3.5-flash-lite,4674,1245
+2026-12-18T09:30+08:00,write,gemini-3.8-flash,2365,623
