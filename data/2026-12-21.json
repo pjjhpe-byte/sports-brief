@@ -1,0 +1,3029 @@
+{
+ "collected_at": "2026-12-21T08:23:46.877381+08:00",
+ "window_start": "2026-12-17T12:00:00+08:00",
+ "health": [
+  [
+   "https://www.cna.com.tw/list/aspt.aspx",
+   20,
+   ""
+  ],
+  [
+   "https://feeds.bbci.co.uk/sport/rss.xml",
+   49,
+   ""
+  ],
+  [
+   "https://feeds.bbci.co.uk/sport/football/rss.xml",
+   43,
+   ""
+  ],
+  [
+   "Google新聞：site:cna.com.tw 體育",
+   0,
+   "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+  ],
+  [
+   "Google新聞：中華職棒",
+   15,
+   ""
+  ],
+  [
+   "Google新聞：TPBL OR 台灣職籃",
+   15,
+   ""
+  ],
+  [
+   "Google新聞：中華台北 國際賽",
+   15,
+   ""
+  ],
+  [
+   "Google新聞：台灣 羽球 OR 桌球 奪冠",
+   4,
+   ""
+  ],
+  [
+   "Google新聞：台灣 選手 決賽",
+   15,
+   ""
+  ],
+  [
+   "Google新聞：體育署",
+   15,
+   ""
+  ],
+  [
+   "Google新聞：旅美 投手 OR 打者",
+   15,
+   ""
+  ],
+  [
+   "Google新聞：旅日 台灣 球員",
+   15,
+   ""
+  ],
+  [
+   "Google新聞：旅韓 台灣 球員",
+   12,
+   ""
+  ],
+  [
+   "Google新聞：台灣 大聯盟 OR 小聯盟",
+   15,
+   ""
+  ],
+  [
+   "Google新聞：site:cna.com.tw 國際 體育",
+   15,
+   ""
+  ],
+  [
+   "Google新聞：site:espn.com",
+   15,
+   ""
+  ],
+  [
+   "Google新聞：site:reuters.com sports",
+   15,
+   ""
+  ],
+  [
+   "Google新聞：site:apnews.com sports",
+   15,
+   ""
+  ]
+ ],
+ "items": [
+  {
+   "id": 0,
+   "title": "亞青暨亞青少射箭賽 陳芳翊奪複合弓U21女子組金牌",
+   "link": "https://www.cna.com.tw/news/aspt/202612200166.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T00:00:00+08:00"
+  },
+  {
+   "id": 1,
+   "title": "96自由車聯賽落幕 李廷威驚險締造年度4連霸",
+   "link": "https://www.cna.com.tw/news/aspt/202612200156.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T00:00:00+08:00"
+  },
+  {
+   "id": 2,
+   "title": "PLG車侑城創新秀最速百分 勇士開季7連勝破隊史",
+   "link": "https://www.cna.com.tw/news/aspt/202612200148.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T00:00:00+08:00"
+  },
+  {
+   "id": 3,
+   "title": "TPBL高錦瑋決勝節獨攬17分 雲豹逆轉戰神止5連敗",
+   "link": "https://www.cna.com.tw/news/aspt/202612200143.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T00:00:00+08:00"
+  },
+  {
+   "id": 4,
+   "title": "LLB少棒選拔賽116年3月登場 力拚前進威廉波特資格",
+   "link": "https://www.cna.com.tw/news/aspt/202612200122.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T00:00:00+08:00"
+  },
+  {
+   "id": 5,
+   "title": "威廉波特奪冠班底林晉擇再拚國際賽 盼國中畢業突破145公里",
+   "link": "https://www.cna.com.tw/news/aspt/202612200109.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T00:00:00+08:00"
+  },
+  {
+   "id": 6,
+   "title": "陳晨威難忘拚威廉波特「過關斬將」 認出2025奪冠班底林晉擇",
+   "link": "https://www.cna.com.tw/news/aspt/202612200101.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T00:00:00+08:00"
+  },
+  {
+   "id": 7,
+   "title": "陳晨威「開心打球其實不這麼開心」 想讓家庭更好成動力",
+   "link": "https://www.cna.com.tw/news/aspt/202612200096.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T00:00:00+08:00"
+  },
+  {
+   "id": 8,
+   "title": "陳晨威盼爭取更好條件長約留桃猿 也算對自己的肯定",
+   "link": "https://www.cna.com.tw/news/aspt/202612200094.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T00:00:00+08:00"
+  },
+  {
+   "id": 9,
+   "title": "HBL謝瑋恩雙20率能仁闖8強 重商搭晉級末班車 2026/12/20 15:01",
+   "link": "https://www.cna.com.tw/news/aspt/202612200083.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T00:00:00+08:00"
+  },
+  {
+   "id": 10,
+   "title": "WNBA5屆MVP威爾森報喜 與球星阿德巴約訂婚並將迎來首胎 2026/12/20 14:05",
+   "link": "https://www.cna.com.tw/news/aspt/202612200075.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T00:00:00+08:00"
+  },
+  {
+   "id": 11,
+   "title": "規避薪資上限遭重罰 NBA公鹿失兩支首輪籤罰4.96億 2026/12/20 12:06",
+   "link": "https://www.cna.com.tw/news/aspt/202612200054.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T00:00:00+08:00"
+  },
+  {
+   "id": 12,
+   "title": "台北馬拉松巴林貝萊破場地紀錄封后 提前慶祝30歲生日 2026/12/20 11:50",
+   "link": "https://www.cna.com.tw/news/aspt/202612200052.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T00:00:00+08:00"
+  },
+  {
+   "id": 13,
+   "title": "台北馬拉松周庭印全馬國內男子奪冠 張芷瑄蟬聯女子冠軍 2026/12/20 10:55",
+   "link": "https://www.cna.com.tw/news/aspt/202612200028.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T00:00:00+08:00"
+  },
+  {
+   "id": 14,
+   "title": "MLB持續支持驕傲之夜 惟場上禁穿特殊主題球衣 2026/12/20 10:44",
+   "link": "https://www.cna.com.tw/news/aspt/202612200027.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T00:00:00+08:00"
+  },
+  {
+   "id": 15,
+   "title": "喬丹實戰球衣裁片親簽卡拍出555萬美元 創他單人卡最高價 2026/12/20 07:58",
+   "link": "https://www.cna.com.tw/news/aspt/202612200010.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T00:00:00+08:00"
+  },
+  {
+   "id": 16,
+   "title": "最後一記反拍畫下句點 瓦林卡揮別24年職業網球生涯 2026/12/20 07:03",
+   "link": "https://www.cna.com.tw/news/aspt/202612200007.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T00:00:00+08:00"
+  },
+  {
+   "id": 17,
+   "title": "PLG勇士擊敗領航猿 開季6連勝平隊史紀錄 2026/12/19 21:35",
+   "link": "https://www.cna.com.tw/news/aspt/202612190173.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-19T00:00:00+08:00"
+  },
+  {
+   "id": 18,
+   "title": "城市盃青少棒賽開打 李宏軒開轟助雲林東和勝場開張 2026/12/19 21:26",
+   "link": "https://www.cna.com.tw/news/aspt/202612190172.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-19T00:00:00+08:00"
+  },
+  {
+   "id": 19,
+   "title": "亞青暨亞青少射箭賽 風佑築劉泰宇反曲弓U21混雙摘金 2026/12/19 18:37",
+   "link": "https://www.cna.com.tw/news/aspt/202612190159.aspx",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-19T00:00:00+08:00"
+  },
+  {
+   "id": 20,
+   "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T18:53:52+00:00"
+  },
+  {
+   "id": 21,
+   "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T20:03:21+00:00"
+  },
+  {
+   "id": 22,
+   "title": "Ipswich sack manager O'Neil after just six months",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T22:54:58+00:00"
+  },
+  {
+   "id": 23,
+   "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T21:04:39+00:00"
+  },
+  {
+   "id": 24,
+   "title": "England still 'miles off' despite SA win - Root",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T17:47:56+00:00"
+  },
+  {
+   "id": 25,
+   "title": "Greaves makes history with comeback & Littler wins",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T21:33:46+00:00"
+  },
+  {
+   "id": 26,
+   "title": "Palace squander two-goal lead as Sunderland leave it late to earn point",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cr4gn88p23xno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T20:03:18+00:00"
+  },
+  {
+   "id": 27,
+   "title": "Forest withstand nervy finish to earn win over Everton",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cqn7088ev33eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T20:30:09+00:00"
+  },
+  {
+   "id": 28,
+   "title": "Brighton dismantle Ipswich to bring O'Neil's reign to an end",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c9rkkm27rn2po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T20:02:26+00:00"
+  },
+  {
+   "id": 29,
+   "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-19T20:17:15+00:00"
+  },
+  {
+   "id": 30,
+   "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-19T20:00:31+00:00"
+  },
+  {
+   "id": 31,
+   "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T21:30:14+00:00"
+  },
+  {
+   "id": 32,
+   "title": "Spurs make WSL strides as Man Utd seek forward power",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T18:12:52+00:00"
+  },
+  {
+   "id": 33,
+   "title": "Moyes questions desire as Everton's season continues to drift",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T17:50:14+00:00"
+  },
+  {
+   "id": 34,
+   "title": "State of play as European football enters winter break",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T22:18:55+00:00"
+  },
+  {
+   "id": 35,
+   "title": "Bayern confident of Ngumoha deal - Monday's gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T22:48:41+00:00"
+  },
+  {
+   "id": 36,
+   "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T19:13:16+00:00"
+  },
+  {
+   "id": 37,
+   "title": "World champion Wu cruises to Scottish Open title",
+   "link": "https://www.bbc.co.uk/sport/snooker/articles/ckm22nzneqz7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T20:44:31+00:00"
+  },
+  {
+   "id": 38,
+   "title": "Bristol defeat Harlequins to climb third in Prem",
+   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cklye02l0w18o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T17:01:38+00:00"
+  },
+  {
+   "id": 39,
+   "title": "Teenager Van den Berg gives Celtic glimpse of life without McGregor",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c60rrwznr0wzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T18:08:06+00:00"
+  },
+  {
+   "id": 40,
+   "title": "Man Utd players need to acknowledge relegation battle - Rooney",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T23:17:20+00:00"
+  },
+  {
+   "id": 41,
+   "title": "Man City put five past Everton to keep pressure on leaders Chelsea",
+   "link": "https://www.bbc.co.uk/sport/football/videos/ckj00827ge0do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T18:05:58+00:00"
+  },
+  {
+   "id": 42,
+   "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-21T00:00:44+00:00"
+  },
+  {
+   "id": 43,
+   "title": "Arsenal sweep past Charlton for third win in a row under Clarke-Reed",
+   "link": "https://www.bbc.co.uk/sport/football/videos/ckx22e43vdl7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T17:58:24+00:00"
+  },
+  {
+   "id": 44,
+   "title": "Spurs end Man Utd's unbeaten run to boost European hopes",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c5kgg2nlpw38o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T17:38:33+00:00"
+  },
+  {
+   "id": 45,
+   "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T18:43:07+00:00"
+  },
+  {
+   "id": 46,
+   "title": "England begin Fleming era with statement win in South Africa",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T14:42:37+00:00"
+  },
+  {
+   "id": 47,
+   "title": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T18:28:51+00:00"
+  },
+  {
+   "id": 48,
+   "title": "New Zealand declare to set up thrilling finish v Australia",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T09:05:24+00:00"
+  },
+  {
+   "id": 49,
+   "title": "Has Tribe created selection decision? SA-England player ratings",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T15:04:09+00:00"
+  },
+  {
+   "id": 50,
+   "title": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T07:45:20+00:00"
+  },
+  {
+   "id": 51,
+   "title": "From Achilles rupture to gold - Sawyers' remarkable comeback",
+   "link": "https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T09:03:42+00:00"
+  },
+  {
+   "id": 52,
+   "title": "Sarries suffer first defeat of season - PWR round-up",
+   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cme878e3l749o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T18:02:31+00:00"
+  },
+  {
+   "id": 53,
+   "title": "'Get me Foster' - Cacace targets unification bout",
+   "link": "https://www.bbc.co.uk/sport/boxing/articles/cwm2j21z0zp8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T10:38:31+00:00"
+  },
+  {
+   "id": 54,
+   "title": "'The team is alive' - Pochettino on Arsenal defeat",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c6744jql9z4eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T20:40:39+00:00"
+  },
+  {
+   "id": 55,
+   "title": "'It became a basketball game' - Arteta dissatisfied despite Arsenal win",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cm0rrw1znypwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T20:49:44+00:00"
+  },
+  {
+   "id": 56,
+   "title": "Cacace overcomes spirited Ball to retain world title",
+   "link": "https://www.bbc.co.uk/sport/boxing/videos/cry44yg2jdkwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T11:45:19+00:00"
+  },
+  {
+   "id": 57,
+   "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T00:01:47+00:00"
+  },
+  {
+   "id": 58,
+   "title": "Calvert-Lewin hitting his peak and getting better - Dublin",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c6vg2gynvjvzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T00:15:33+00:00"
+  },
+  {
+   "id": 59,
+   "title": "'I don't bounce any more' - Whitaker still jumping at 71",
+   "link": "https://www.bbc.co.uk/sport/equestrian/articles/cxzd9d10qz27o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T06:08:12+00:00"
+  },
+  {
+   "id": 60,
+   "title": "Bucks fined $15m for Trent Jr salary cap breach",
+   "link": "https://www.bbc.co.uk/sport/basketball/articles/c6kgg2meyx8do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T09:50:34+00:00"
+  },
+  {
+   "id": 61,
+   "title": "How swimming is trying to catch the eye beyond the Olympics",
+   "link": "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-19T06:26:40+00:00"
+  },
+  {
+   "id": 62,
+   "title": "Rapper's locker room visit regrettable - Sharks",
+   "link": "https://www.bbc.co.uk/sport/ice-hockey/articles/c9j3kk43z1m3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-18T10:53:31+00:00"
+  },
+  {
+   "id": 63,
+   "title": "The people in football with a mission to save lives",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-19T06:18:18+00:00"
+  },
+  {
+   "id": 64,
+   "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-18T20:14:31+00:00"
+  },
+  {
+   "id": 65,
+   "title": "World Darts Championship schedule and results",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T22:39:31+00:00"
+  },
+  {
+   "id": 66,
+   "title": "Thunder beat Lightning with last kick of Welsh derby",
+   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ckx22npjwen7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T18:17:50+00:00"
+  },
+  {
+   "id": 67,
+   "title": "'Disappointing and embarrassing' - what now for Bristol City?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwzr5r0zngn6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T14:34:02+00:00"
+  },
+  {
+   "id": 68,
+   "title": "Sutton's predictions v Mr Blobby & The Wild Things",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-17T17:35:39+00:00"
+  },
+  {
+   "id": 69,
+   "title": "Who am I? Plus today's other quizzes",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T07:02:56+00:00"
+  },
+  {
+   "id": 70,
+   "title": "Donnarumma slips up again to leave questions over Man City keeper",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T00:01:36+00:00"
+  },
+  {
+   "id": 71,
+   "title": "Cleverley leaves Plymouth to take over at Rosenborg",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw8dvd0yj970o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T11:02:58+00:00"
+  },
+  {
+   "id": 72,
+   "title": "'Thief of our own wallets again' - Reedijk bemoans Hibs collapse",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c67020dp5117o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-19T22:44:58+00:00"
+  },
+  {
+   "id": 73,
+   "title": "'He loved Wales' - Logan recalls Yorath's Welsh pride",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqj335mn6mp6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T12:29:35+00:00"
+  },
+  {
+   "id": 74,
+   "title": "Birmingham beat West Ham to end five-game losing run",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c3ewwlkrjql0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T20:17:05+00:00"
+  },
+  {
+   "id": 75,
+   "title": "Palace earn draw at Liverpool but drop into relegation play-off spot",
+   "link": "https://www.bbc.co.uk/sport/football/videos/ckd773vzpd2yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T20:05:15+00:00"
+  },
+  {
+   "id": 76,
+   "title": "'Proud that we kept believing' - Le Bris on late Palace draw",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c8lyyw562kn1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T17:50:12+00:00"
+  },
+  {
+   "id": 77,
+   "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-17T16:29:22+00:00"
+  },
+  {
+   "id": 78,
+   "title": "92 of 92: 'Shambolic' Rotherham struggling to arrest slide",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cme8770r5y50o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-18T08:15:28+00:00"
+  },
+  {
+   "id": 79,
+   "title": "'Celtic would want to recoup fee to sell Hassan' - gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9772703k6pgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T07:42:48+00:00"
+  },
+  {
+   "id": 80,
+   "title": "【中職】昔日印地安人兩大王牌有望在台灣重逢！Carlos Carrasco、Mike Clevinger 傳出轉戰中職｜中華職棒",
+   "link": "https://news.google.com/rss/articles/CBMihwRBVV95cUxQQWJYTXlmbDRaSkt5YjZGMDVXd2lDZExCQm94R3VjWDRZSWZxczIyRzE0WHNGMHpMVUhrWi1tNWppQmpVcWxhd2lKTWVBYWwwejZ2N1RBWlZ6bE9lTWtfTUt6QzN5emx0R0NTOFlHSW82Mnc3OWtHWXB4LUR0Z1NwdUluNUhCSGJsNWQ4WFd0ZDBJT3R3c3lrbXZwd1BNQi1jQXk2NGp5NkNrUzcxM09fYVZ2UHhNb1FYM3o2OWttdnJqVnhCQ0I5VVJYbG1qZElSTDBuVHN0THdzQ2Z2cUxwN3NLazNuNDdHdjZvOGpzYXdoSmZwY1RheXFhN0ZweWc5bzBsWVFqaUxCeGVLbVo3UmFLWlNiWVZtV1Z0TVZTbUFBazVjTHpWSnVGOWVHNUV0cGtCc0lpemVHYmZtS3M4VXlmTW5qM0dZOEVjcXBOdDk3TGFBMmlydmI0aDdTbEVtVVhKOVdPazFlNEp6Zk9XaU9ZSngza29SSkdueEpsVkxTVGk1Y2ZQZDlwWmNnWVFGdGpoeU5YT1YxMWFkaWxSRUlOQy1BdUNfMk8zcHpyNHNZVHhmYnlPYTkzdGt1QXlQa0o2UjdVLW5QTFpqU015dGYxOGs4T2xpOTZ3WF9ya2VLZ3hQWUVPTWZGMFVxd3VZUmtBM25TbXpmMmtmNTBuQjQtMjhnQUE?oc=5",
+   "source": "DAZN",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T09:13:12+00:00"
+  },
+  {
+   "id": 81,
+   "title": "中華職棒》大聯盟封館的啟示 中職勞資制度該更進步【小記專欄】",
+   "link": "https://news.google.com/rss/articles/CBMiugNBVV95cUxONm1JV1U0SFZySmdvXzdqUGhuQUR5ZXMyQno1VkUzcUJWVW1sU0pkczBHekY3Y242b1ZrMDJJSlFBQ0ktajZIYTM5dDV3aU5PR3ZGLVJ4X3cxTGNoZFpueEV2M0I2cDh1Yk9POUNtREhwTXU2UC1QMUlNR1N5MGhDVUFKRWY5YnlnTnF0YzU3LWYtcGdYMXpXbUxVaEpqVFV4Rks5MndxTXVGTDl0RG1rbzVyTmZyV0JGdmc5Vm9NOEVkRjk1N012QjdsT0l1YWFXZGpoSHVoWlBTb0tsT3hiNkhWM2ZCblZmTUtUbDdHOTdxaHh0WHRFdXhlemxweDF6RjdmVXJvQWQtb1o4ZGNmUFc1R1R5ZFNmMGJUVjhKS251QTNOMlpaSzgwWUk3RDNzTUxkMmdVUEJuSnNCOFl6UGpzSW5lM3R4R3VaaW9FWjUxaVBHcThzaW8xc0g4dlVaZ0tjdEdIa2kxemt4dHRwWmZUejFZMzhFX2poZjA3WkZHN0FNaTVtbC1xNVJBbUY0T1dxa3BDUmxqWUhZWkU0SzZueUpRMkg1dTR0a3ZBZEUwQlozVFE4LURB?oc=5",
+   "source": "Yahoo Sports",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-19T14:33:33+00:00"
+  },
+  {
+   "id": 82,
+   "title": "WBC》台捷賽後給出高評價！陳傑憲談費仔：全台灣都會深深記住他名字",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2MEliVVJ1bFNuQVBiOUtkcWd0VkNnNG5IM3VSZWs5czI1aXFxT2VVRkljcHVoVWFoVmlDWHlvVDY3ZXM4cmJucm1qOTB0X3JBZWJhTjQ0d3RxVWc?oc=5",
+   "source": "緯來體育台",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T13:05:09+00:00"
+  },
+  {
+   "id": 83,
+   "title": "中職／陳晨威盼爭取更好條件長約留桃猿也算對自己的肯定| 棒球 | 運動",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HNG9BUU9IY2UyQV9SaHNvbXp3TjdNb3N2eFJneUF6Z3lmLUZkRG4wU0E3dE9EQ0djMHc3ekpuSGFQaGFOWFdUYWs3czRobjNC?oc=5",
+   "source": "聯合報",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T08:29:01+00:00"
+  },
+  {
+   "id": 84,
+   "title": "中華職棒勝率藏秘密？神人5張圖破解 網笑慘：運彩要倒了",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE43ZUppdzlmem1JelhoN3RnOUpxUWpfaDN0WlNTN0c2NTVnOGhDTDJTTkpvdXdOWllyQjdvcExtOXRrMUpVVm400gFLQVVfeXFMTVNMd2x4elRWaTd0RXBzNXp2WWxyQUVQb0dZTUlkanB1UG8zVHA3TWhHYXJqTXBwWFc3Z1A1TXNOMk91NzBNN1FrSWZZ?oc=5",
+   "source": "三立新聞",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T04:01:11+00:00"
+  },
+  {
+   "id": 85,
+   "title": "味全龍投教納瓦洛達成續約共識！團隊防禦率2.61聯盟第一！",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1XNjVvcEJRVVprY2R0VThxSnV2Q0RnelFvd3lnRlNiajFGVzVpMXNKaW1RQUtaM1BPcS1TVjBxRUhza1NRT203bkU4NFA?oc=5",
+   "source": "JUKSY 街星",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T22:47:24+00:00"
+  },
+  {
+   "id": 86,
+   "title": "觀賞克里夫蘭布朗 @ 紐約巨人：第15週的賽事直播 | DAZN TW",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUlZ2eEJjOWdXZDhrRjRINkhGZUllWkhuVkh0cmtud1g3UEFXR2k5eDBwdkJ1d3FCdVF3a0Jlc25XWW1Bb2FLeDNhWU41YU5kVFltc3IxM0dQWVBGS2U3SUhjdW9CQ2xTaWVVQ3VrR1MxY2hVdWZSZUM5SXdfSUMxbHpYYXltYXNQREVIdG9n?oc=5",
+   "source": "DAZN",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T18:00:00+00:00"
+  },
+  {
+   "id": 87,
+   "title": "中華職棒》馬傑森繳出生涯年 翁克堯解密原因「接球不是只有一種方式」",
+   "link": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxQYjRONFZKSW1YVnE4RTNHb2tkMnBwZmMxSkZwU2ZYT3hwb0J2N1BCTE5MaWRtMmt5MlJBYnV0RkItN052MWJTNHBoVXBfX0U5aW96Zkx2Rmd5ZDBvQkItRGFkazNLOWZsR0hCSXRZTVcxclUzUGNha1JQbGhaemVyaFdNTGE0TVJzYS1sRXdGTlpJVzgyblI0THFUVGZoY3J6VlhvaXZGZDM4dFNLTWRTSWVtVWZ4amNseXBRdFQ4OU1GakJPTE5lZTdrTlkxWTBPSWNNemVpT3lJdGdyWXlxcUxLTWI5MUg5a3dJR0d2VHlkV2NRZGxOTjBBbnJCalZMSWI2RXdNZ0pOb0lIVmVFRllDbFpzTURKYXR3VEJpU0FoVUpoMEVYZUJpekNodWZoeEdHUE1kcGNRd2t2VTlpS29RdTBIM09zTFZBY281Z205ZUx1T3JnNWdOYWVTM3B1OWFHc2tnM3lPSXhCaXM5eGszWHY1WFJFZXZocGIxUHQ2Y0ExbFpuM1M5cm43ZmZWa1NxWFB5eEI0T0dtMmR0bE5LbW1XYkVQR3RoMlF4dnFUTUlDYWkwc2VPQzY4SlBXT1hDVTJkU3E3b3JyYkpzU3NKZnJxUUduaGRGOUlR?oc=5",
+   "source": "Yahoo Sports",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-18T05:09:31+00:00"
+  },
+  {
+   "id": 88,
+   "title": "亞洲冬季聯盟：山林兄弟觀察筆記第七篇：野手篇之一",
+   "link": "https://news.google.com/rss/articles/CBMiigNBVV95cUxQSnduOFdJMFZ5VWlUUlJlR0VyeGMyV3NHSFI3N1h3QmlGRllGdWxmdDlFM0N0UG9nM1ItcDNTZ1c0NHM5a0VPVTJ2MjB0MGtuTWJmX2FmSmR3SWMtVnlIQlBmbXJVM3paVkQzQmd6ZXZ5RXZFSEtHakdjVzdrNzVuU2stQ2xjdmdmLWNVSWtZQUdZRmZKbWhlT0llZ21BWGJENUE2a3hoRFM1dW1sVUN2cWZhS2JCT2RHM3hiWGwycWtKVzNDeWZCSEI3MjJxd0oxUS1xWWVqTmE4SmlJeEhuRFBTSkJqUVNGbHhOUWhZc2oxLXoyS202UDFYZFR0cWVZYkxTYVY0UjJBeWROWFBGbjY0QW9sdG04U2VCRFNaSjJOQUNEbWtsUnpkUjUxT2dZcUtVUUdoOFhZZ3hpckFPb3ZRSllfY0FnMTJRTDF4QUdpcGVCWXkzN0ZId1Y4YnNkTk9fVmZqZlR3c1ZrVGppYXk3YVhtb3R0MlA5dXp1WlB0aXMycFBBV3dn?oc=5",
+   "source": "DAZN",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T04:42:31+00:00"
+  },
+  {
+   "id": 89,
+   "title": "球芽基金新竹區頒獎 曾頌恩提醒小球員抱持感恩的心|樂享臺灣",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zUTVERmxCUF81SGQ4YWRHWk1UZjBMbmg3dzdqUUVPeTQxV3lWbmVGc2lJc3dBRFdYWHhON2NWOWVjN2tXVHFMNDlWQQ?oc=5",
+   "source": "僑新聞",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T04:00:00+00:00"
+  },
+  {
+   "id": 90,
+   "title": "中職》味全龍拚2連霸！傳出鎖定39歲前MLB勝投王- 棒球",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBvV2FhQmR3c2Q5SjhZU2Iyc3E4Z2wxOFdnTTRVT1Z0NmI3LUdsSGZkc0tGT25Ba3YxbVZIeWtHaTdPNk9RN3c?oc=5",
+   "source": "TSNA體育新聞團隊",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T01:13:00+00:00"
+  },
+  {
+   "id": 91,
+   "title": "徐展元好尷尬！為了中職離開緯來博斯轉播突喊卡| 生活",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE52SHdqSjdUTjJqU1lpa0ptWmtpNTRKN1FhSUlyVFhPakcwRHhkb05XTF92RVpid2tLbmREZnRqbFZqSjltSEE?oc=5",
+   "source": "三立新聞",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T20:26:14+00:00"
+  },
+  {
+   "id": 92,
+   "title": "台灣大賽／新獎盃造型亮相 大賽期間巡迴展示",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1UTXR4TG91MDl4LUM3U2gtUGNEVWdab3oweUNNN1hOdDRVX1FHNzJ1aGczcFpVeGFtYlhFdDZjTk92dE11VFE4YtIBTEFVX3lxTE9WM3J5N2VOR0paQUYzcVhaMloyd1ZZbHZTcnJFUDRxVU9nSGpPbUs5UkZGYjFfNGt4Q3d4MGNuVUgwU1A5T1BLUFRibXY?oc=5",
+   "source": "三立新聞",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-19T14:02:06+00:00"
+  },
+  {
+   "id": 93,
+   "title": "中職／史上第2位MLB百勝投手加盟龍隊？前一人曾獲世界大賽冠軍",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52Y05LZHc1OXQ2WGp5emd3aVZRdFRFYXBlMkYwTVhIN3BvOGxLS0UwMlVxYk10cnVlWWJJcmFTbExucFMwVHdnazEyYlQtR0pU0gFWQVVfeXFMTjBoLVpOa2c2NVUyVE1OVmNjX19jSlRpbjFQVkoxSDJ3TXlfNDlUOXhDM3NueTlnMU5xV2REMEFieDFTWVdRcWtfcnhfMFExam1rZ0duTUE?oc=5",
+   "source": "聯合報",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T05:08:38+00:00"
+  },
+  {
+   "id": 94,
+   "title": "TPBL新莊戰 國王擊敗攻城獅（2） (圖)",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYlRCYTZlZHBPV0VFZ1RpajktRVYyNnFRVjIyYVlSWnQyS0FLaGpDM2R4TGpsQW5EMGJmaHJoV3RYdXRnQWtZQ2xWV3FKUzBoQVo0a3JKbmliWTdJNnZqMG5IbW5SdGNiMDNkTHFZeFFhSmFfeVVsREp4RGttYllmam80eVFLNlpWT2R5WXR5YWU5LXk0QzVjR2paOFRYREZHdW9YeXhOMF9UbzlPbS04VTFDbERWeGUyd1BXNUFZQ0YxRTA3UTZDb0c2VmZtWUJjaHFCcXUzLWJ5SEhXdEFlc3IyYlZzZTBKdWMw?oc=5",
+   "source": "Yahoo Sports",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T09:15:10+00:00"
+  },
+  {
+   "id": 95,
+   "title": "TPBL》轟30分追平生涯紀錄助雲豹止敗 隊長高錦瑋期許自己扛住壓力",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FdWF1RVVPMzZwOUFpSG1haUZvdmRkSjVDUXBoaGx0ZXJ3M245dE5mS2t5Z0pkcU1JWUNzREtRbE5vbFgtUE9taEdTOUVwQXpWTUY2eno0MTBKanluNUFOcNIBZkFVX3lxTE9rNDVXYjFjTVR4bFBYenRxU2RrcTcyTDFRSXBmQlZ6T2MzNFN5OTgtTjRIQ2xVeGNsalpkdWlrWWtkNm1Sa0U5OVpvZS1OLUtkQ0hkYWx5blNlRThIR2JYcVdDcjM2QQ?oc=5",
+   "source": "自由時報",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T12:27:00+00:00"
+  },
+  {
+   "id": 96,
+   "title": "TPBL／對前東家繳準大三元 努利坦言想「刷數據」",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4SGt0OW9yc290YTNaVG5OUzJ6eHNQeG5obGpNVGplLUtpalNOdlBXMjNTeWFWZlR0U0g2YXpVWlRYSFRrdUZTV3l1UzduN0Z40gFWQVVfeXFMTzd1V1ZOVjQzdHFvYkFJend2TlpYNzlzUUlRSE5YWHp5THJEVVhvVFRWaV8xTDBORWgzOXJtOWZFUTY4cHF6WDhZMHBXNGlFeWcyWndQTGc?oc=5",
+   "source": "聯合報",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T10:07:27+00:00"
+  },
+  {
+   "id": 97,
+   "title": "TPBL/高錦瑋末節狂轟17分！率雲豹驚天逆轉戰神 終結5連敗低潮",
+   "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQemRZRUZtTEkycGlXYnpIVEdsMURPMUJYNTh4ZFJlcmx5VzZsTHVvWXE2UEZpaVg0R2JsVk1ZNTN2NTR0Z1BHWEZUcjZMaFd2cE55eWlYSFFtRHFQMERCdGgxTDlRR0tiWHItT0dxc0JqaWE1WnhrX1hTVzBVejJRUDRCeWRuNEtnUDBiTjg5djY3MF9vM1Q0emxhX2UtNTVCVC1SRUNKWkxDVXF5TXp2V1JRN0x1Nl9rcHUzZ0FfTnc1TkJxQlRjbUFxaUk4eTJGRnpZUVhqZGRNRy12UGUyRFpFWXFpQkw1ZHZFSGVaTzBIdTlIQ0tSYXVNTFFlU2pKTjcwaS03TXF5RHY5UGxTX28tYnBUVlBzQldvdWI0WmRmZEVqVGZjcklUVjhxanI5UG1TV2xwQThIWFRPSnRGT2p2aVNHbEVTckt3YmJ6TkJwQVQ5NWpGYXRMS19SNzhyT3RuR3Q2c2pDdEdIanBfRVJOb3c0ZkNXNVVQaTdB?oc=5",
+   "source": "Yahoo Sports",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T12:26:21+00:00"
+  },
+  {
+   "id": 98,
+   "title": "TPBL》林庭謙29分做白工 高錦瑋轟30分率雲豹逆轉戰神終止5連敗",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZbERSWEVKYVBaVFVHVGF5UjFQdk83SHdVaURqRDZpVHMta0UzQjlnenl2ZTdCZEdnWEZVY2ZJZFNKV084WWVaYkhMblRjZXVSVXlTa1gya0d4aVlrRUl1SdIBZkFVX3lxTE1SOVVYYThXaVF1WjV4T0lPRV9vaEQ5dUpUb2FNTEpGX2tMQ2tiTzhncEZxRmsyRWF2dnZyQkJzeHVFRVB0VTNmOEdESUlxS1ZaMURmSkdHZnBjNTQzREUyVHRDMWxLZw?oc=5",
+   "source": "自由時報",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T11:26:00+00:00"
+  },
+  {
+   "id": 99,
+   "title": "TPBL／上半場得分掛蛋 劉丞勳回神轟全場最高仍說「非常抱歉」",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE12OVB2QlhIVGtLeXRkeHFrc2d0YzF3aXVteGJ4bVhKbC1YNXVtX25DWEs3bU51dFhqdDdDQmRreTBNUHRsS2VWZk0tOUQ2amg20gFWQVVfeXFMTWgxakg1WWdqanJpVlFleVUyZjRDOUFveGNfSXJEdzM5TU1pU05iYmlFaVhmRlhicU5FVlk4dnNpMTRGcUlQMTMtRHpueHBmVnlmdktDSUE?oc=5",
+   "source": "聯合報",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T09:47:24+00:00"
+  },
+  {
+   "id": 100,
+   "title": "TPBL》沒比賽時到處看球 國王超級洋將努利透露原因",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91Z2RSQVVUc3MyQ1EtbHAxU24tQWtULXB6QVVMMlV6LUFYNlFpdmRDeE1OS2EtLXFtZ1VTS0lndUZwT3JSM2R0SVpCLW84QjVBdUJlenNFaDdWVGg3N2RPMtIBZkFVX3lxTE1LN1ZRWVMza0NTVU5pd054NlBETUJxVlN2MGlmbFNPUnp3eE5NVVc2YXQxMGRIZlRJamFXS1ZOdmZWTzV3bHhTelhVV3VMd2s4QkxxcnN6d0VIUHNlb21uZFBLU0t6dw?oc=5",
+   "source": "自由時報",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T10:19:00+00:00"
+  },
+  {
+   "id": 101,
+   "title": "TPBL新莊戰 攻城獅不敵國王（2） (圖)",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWnU1bXhma3pXaTNJTWtoZ2xSRmpZWGtpeDZwQnZYdGItbHo3Y3IzemdaVm5FSzk4azZVNTBrM3lsRjBQLWlsLXByOFNtZUpVTlppWExJSl9YTTRmQXBpTmlOVkhkazlfcHdtRVhxa254SVJBcmhkcC1PenhkdUxnbXptM0NfeDhWdUJHdWVxaDNqQXpKcHdDQlRRb1hEa0xkM1g0V0stcFpway1lUlBTWmtyS3paNDJhMnFaX21UaXVUeklWc2IyR3luUFB6MWt1cXpMM3k1dGtsVUprMFdrWE9oS1ppNW83aU1F?oc=5",
+   "source": "Yahoo Sports",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T09:32:21+00:00"
+  },
+  {
+   "id": 102,
+   "title": "TPBL》攻城獅主帥遭趕出場！林書緯21分、努利準大三元率國王6連勝",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mNi03U1k3MzhweXlkS0E4X0dqYzVnS2xtVnJmdGhrX1I2WERkVlBadTh1SG9xM0NJUzN4eWkzVFc4YlF4bFRsQ0FuSjZnSnVPYmE4S1hBRmQ0Ny0zMFlqZ9IBZkFVX3lxTFBkYWpqc25iNlhGMnJJVWU3T1JZWkNGOUxaQU1ZMDNVQ2tDUTVvZC0tY3VJei1JdUhmVVZfXzhrUFkzd1dIc1NVdDNJQTZlMVFZZlBieVdQc0F3eG9KX1BYTFZWWDladw?oc=5",
+   "source": "自由時報",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T09:05:00+00:00"
+  },
+  {
+   "id": 103,
+   "title": "TPBL/史上首位遭驅逐的主帥！攻城獅主帥賽後向全隊致歉：是我不對",
+   "link": "https://news.google.com/rss/articles/CBMingNBVV95cUxNT1VCUm1EdkZPQi1JNzAyRkM1ZERUeWhHa0ZRanVWb1JzVDJ4Rm1oTGQ2OTNtWWVmZWRBdUhkU0RoNnRDTy1ZNi13c0hualRaZWUybUpZdVpDU0ptS0xQUXNIQjZpUmQtaG9XNEVhcEhmWFM2R2tiOGlUMlNiZWJ4S1BJODlGYm1xRUFEZWY1UE5qWlo4RHVwekktOElLTGw0VUZrQlJxTk9HUDNwbFNnVDA4WXdrbm5nQ0V5azJaemhac1FScFBTZk5hWU9QaDFzZm1qY0VvQ3JCSmxBVkNzWmxhLVVIVWtvNUZNckdkR3NUaFhjMXpTVXZYMjBMc2UxZ3ROU0ZJT0hzM1RQdVJtQVBKTHR5QnBoQ25kMFBqS1pqOVdiNkI4M1BqMTRLS042enQ2bG0xcmRIY3RYcFhTZG5lcTlTY3ZESVB2TmQ0aWJvZm9leHdUSjg2bTNOWUF3ZjAzbnkzTmpvb1lzX3ktWVc1Mkp3RUtvZFc1TXY1TlFVZXZUTFdMOGpkWG5ZenRub2E5bVRrTWcwamN5Ync?oc=5",
+   "source": "Yahoo Sports",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T12:44:27+00:00"
+  },
+  {
+   "id": 104,
+   "title": "TPBL》聯盟史上首位被趕出場的主帥 威森賽後向攻城獅全隊道歉",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0telhIRTZ1b010WXUxNUlNVnBCc2s0T1FMVlJScHJMdUZZZGpYellTc3BEVVRmYlhwcXRCSmVucTF6aDZZT0U2eXI1QnAxWHpnT1BjR0JlVVVNRlB1d1p1WNIBZkFVX3lxTE5LdFhMM1R3ZnQ3TFlGd1Ewb290SG5CN0FFakp5TjBfVTJjdXdrSXgzeE5UV1JaSVRWaUhhRjRzMDIwSjhvOGNkQnNBMWIyeHFwSVd5T3RnMVJmekRMbkxaLVZLZGFDZw?oc=5",
+   "source": "自由時報",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T09:49:00+00:00"
+  },
+  {
+   "id": 105,
+   "title": "TPBL新莊戰 攻城獅不敵國王（3） (圖)",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYWhmMVJLNGxCdElGdGgxaW5STDZzUG56ZkRtV0RZY3ZzcTdiZUFGOTRaNWJWdEJEYmFoSHBycWVJaFV1dU93VmpleEdOYS1SNGFVV29DZ1pLcFU2bWxXYkg2bmI0bXljMUVJNVZ3dEx5TExrZ1l3a0ZkZWp3RW9OZXd1akl3U1pvMmwxSldnUEc4d015Um13WVRZcHJWMjItbFJScWhLOUt3RENVNjZSb29qZDY0Ull5Rm4tQXkxRmpSVE56Y09JaVVGVVJTWGhpV1Q3OXRrdDNMTHZmN3JXcjcweExNYVpodzBZ?oc=5",
+   "source": "Yahoo Sports",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T09:33:23+00:00"
+  },
+  {
+   "id": 106,
+   "title": "TPBL新莊戰 攻城獅不敵國王（1） (圖)",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZVlnMWczcVQ4UWh6MzNzOURwckRWVGZtdURNYWRqbllNX3RMVVBPOXVybzlvcU5IcFJSaUhLV0ZfZG5XbjhRWnp1R01Bd2FiaV9xSnpLNFBxNm9fX1VXZXluZFhoS2hJYkluTkhFbF83cEFzUHlTTDl1anFWcVZvbmlOd2tmcVpXaTM0Q054NWd3c0pmcmd6UzRvT2hQRDdHVHp2WGtTUUtHd3BaeWttX1k2ZWpodmZkMVUxNFJLUWZGXzhtQ3A2NVVnTXMwN3lOUm9aUHFoWU9PQUxWeTgzN3Y4ZVVjM3NuYV8w?oc=5",
+   "source": "Yahoo Sports",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T09:32:19+00:00"
+  },
+  {
+   "id": 107,
+   "title": "TPBL／努利對前東家準大三元 國王退攻城獅拉出6連勝",
+   "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQanNaUFVKbVFYUHRJMDNiTnFMQVN2SHg1Zy1iUDdxTzRnS1VPWGVTMUdzZW9xX3RYZVBNNTBYd3c3RXhhUWl3SkpEQjFNQlRSdlFCWlRqX3pVVWtBd2JKLWtyNGpoZENLSGUwcW5yRUVjSkxMd0c2MllEZHI4eVJTVk5WcmtRU3BwRVdTNTM2dk85SjFpUGxESXBCcmNDMzAwMUJKUHA3amxTeWM2TGtzLUNVSU9rLTA3ZW53cFJWVHdLWjZTSWpyb1ZyUVVwbk5YOHNKT3RkNldYZTVUV1VpRHFPalFKd1BsSWZPejByMHE4bVJ4SUNfVzJBclRnR0VnVFRJVV9aLV9pZDViZTJ4OGdod1h6b0NpbnhLUFZkVDhldVVzajdMZmZjOTBHNUxYOXUyb2o0Wmw3TVJFN2FLVXpTVnFNX2pMclhBc0tFbGcxUU05cmc?oc=5",
+   "source": "Yahoo Sports",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T09:00:54+00:00"
+  },
+  {
+   "id": 108,
+   "title": "臺北馬拉松盛大開跑2萬8,000名參賽 巴林女將改寫場地紀錄",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lVURIS0tScmRVRC1SYWNQYzllN2w5OTlsNk4xbFNTOHNLb1R3amloX2FkaUhzMU5zTjRxRUdoSkVIUDdzRnhFMjNmNi1mZHNOdUE?oc=5",
+   "source": "中華新聞雲／中華日報",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T10:09:18+00:00"
+  },
+  {
+   "id": 109,
+   "title": "2026台北馬2.8萬跑者挑戰金標賽道 巴林女將飆速改寫場地紀錄",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LTHVpTEJTd2JfdjhtSjJQLV9rUWZSRWV0a28ycHUzdXNjRmZLQkVOdGp3WWd1UVlMeVkwY1BxandydS1ESzNnd3lWeW9LOGZZ0gFPQVVfeXFMUFF5V0t3emNJRzlwdU1MRUlXZGdvMnBURFF6YVFZNFJ3ZTBNWi05Zmo0MU5ZY3VOaXNxNHdDR1hHcFVCN09QSlpnQVZOMldkUQ?oc=5",
+   "source": "ETtoday",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T04:15:00+00:00"
+  },
+  {
+   "id": 110,
+   "title": "晨禎盃連續八屆以運動串聯企業力量 34萬元報名費全數捐公益 | 中華日報",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DSFVrSDB3TmxkOWd3YzdBR3JBR2pPaG5lcnBvTjFjQWtUX1UwR2o4cTQ5OHNENW83V2F4WF94bkVSdTJ3cWY1bDFsQUY3RHlSUjVrQ3F3?oc=5",
+   "source": "LINE TODAY",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T10:07:13+00:00"
+  },
+  {
+   "id": 111,
+   "title": "劍擊香港公開賽｜梁千雨本地賽首封王 覓方向穩定衝擊更大目標",
+   "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxNV3h2OGlaNmxPc3FuazdORmk1NG5oeUFjNGdnU0tkZm1OZVNCTjhxaU5JUVZFM3ZWdTZvZVU2ZjIwMEFsMHQyWkFYQ2R3Vk1hcTRaZnY5c0FGQXFaQy05Q2Nyc1hrYXB5aHdCRkVOSWFkNXozR3dDN2lsNlFlYzFOTWJaTkROamc2SkpCMzc4SF9EemJmTmJqSU56MW1pMmxzM2NuSXlCSUI4eVgxNnVUSVdpTXctNzVuT2wtOERBdUpPbzNDVXFyWGZoOUhBX0U3TldlLWYyRFlIWF9iLUlXQkI0YU96ZVpvbmo2RmtlMmJOR1BrTHdBYmI1dVM2cGtaalRoQ2tLSUw0Xy13eXJKU1FLbTdLUFcxYnZvRzh0M3haZVg1TWJDTzlYMGlEcjZSZFhZN3lPY3B1V1pzVUFKZmU4NEpFNVZKc2d4Y2p2dEc4TWJveFpyZEVmUUgwemVWVGhrNG5pbFFNOE9IZ0sxTDFPXzRpVkY5Q2h4Mmo1eEwweHdLbTcxakRocndMVGNzeXhSZERudU1wNFRtTkdRdU03WHlnLWJVdnd0MHBVS1dCVGlNR0NNd1hQVGw?oc=5",
+   "source": "香港01",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T15:51:00+00:00"
+  },
+  {
+   "id": 112,
+   "title": "2026臺北馬拉松盛大開跑 2萬8000名跑者挑戰金標賽道",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYWpvZGFIb2xvWkVaZTZmUVBUM1JGbXpyVFJDZHRQTThPZlpxM3JVdUFlc3U2OWVmNGhzV2JuOG5DdjUwNS1IaHZIRGJuMjF3dVRDb2RyUm0xSVNHZ2dzTTdqTWJIMjBzUEJKUUgwLVNGTlkxZVM2MnNSQXZ2eHFiNg?oc=5",
+   "source": "壹蘋新聞網",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T04:11:00+00:00"
+  },
+  {
+   "id": 113,
+   "title": "路跑》2026臺北馬拉松週末盛大開跑！國際跑者人數創新高 國內外菁英齊聚金標賽道力拼佳績",
+   "link": "https://news.google.com/rss/articles/CBMiogRBVV95cUxQeV9TeUhGTFUwOVNWSXRFaUp1cW92aGd2SFNxTTBIdGpwQWNPT2NnRHJkd1I5NFdBS0pkUTlDWGtmeEN0cFZ1bTR1Ny00QUd5UGZLSVhRZ0MtdGlUN25ZaGRvM25NUnVOMmZjUFJHZms3UDVKX21uY1lRUXBLS1RVT1I1eE95S0RaRnRlV0lMM1MtLUVkbmlpZXNpcXhSZEFkMTh3Vjdfenkyd1hDZVRzMHFtVFRiT3J0VFpBYVFZX2FDTHpVaDNjVkR3T3JpVFhRMHp2OE1xOXhLTkhCcm1EaHVOaTUxblFsMllrZUt6bnhrUDg0N2VFWDNlOTgxdnpBT0d4TWY3Zkd4d1VEb3JEbVppeGFLd0N1eHlOWURzWWNpSDQ4VFJ1ZEROYlRkbFN4VW9kNHZQNlpDX21SZHpWeHl0cWFvWVNSOC14WHFQV0x6dVcwVW4tQkVGY0h3TS1CT2JiQjhjalB4b0o3dVV2elNXRVYxcURtRDI2TkpDeFZNVkxDOFdMQlEwR3lzR0kzRDNnRFQxWE1yV3cwd2JJa01CbnM0X3Jta3hWa3hwY1dqVkdyemg2Rko1S2RMQzJpTVVkSFVpeG93TDFERENpSVBuSFdoUEpldU1reUZZZ0pUNE5aTmdoMnlHUnBOdmJlYnluOUtRVWc1OFl1ZHVLcUlPblYwQ1BINzViNlVHYVVuYXVPU0tseHE1VE1oUkFxN1E?oc=5",
+   "source": "Yahoo Sports",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-18T10:11:10+00:00"
+  },
+  {
+   "id": 114,
+   "title": "射箭／劉泰宇、風佑築加射力退印度 勇奪亞青賽中華隊首金",
+   "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQcjJOck1KQjBveUFER2pxUnR1eG5jclBCT1J6dTl4NGh3TnVLc3pFS0lkN2J6Ui1qbE40WGVqeDVtcGM2NWJKYjd2TXBmV19YeUlOSHl4OXB6dVBzN1VlUjNHUVlQWHFTbG4yTkdDd0o0cWZUbllSZVNNdmlMUzE1UUdaQVVyajFRMG9ta1RPbGdRY2tReUxGYk1hRUhXcTdXM0ltRE9raGJBRmxTM1pUR1lXQUJZeVFHX3NRUmRJZm5tWUNHVm1hSnE1QWJEbnQwXzNDYWptbTVBTUhjbDdWdWIwWU5pcXlYRFM4bzVTXzZFOE9rNlpWdmNrb0t4VEIwSTJBMXduYk1WTk1GeElTYl9DVjBPUi01RDlCczY2TGJWWTVaSTlwUElsRjkxV1ExdDhuYkJVaVVWektWYjRiZ2lDZ24xRmNJTTZCbjYtcVZvUWVBTDVGLTNsYlgwcTJyNEdVSWYta2VsQQ?oc=5",
+   "source": "LIFE 生活網",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-19T18:12:45+00:00"
+  },
+  {
+   "id": 115,
+   "title": "2027台日交流賽票好難搶！B1、L2熱區10分鐘就完售 座位現況更新 | 棒球 | 運動",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE12dUEtcERZS3ktam5MZTd2TXNlMWZMZ2ZlcUUxOXJPaWxRRGg2TWg3QTdtbHRGdWZBRFlScE41SFN5MVFjSi12VXhBTVk?oc=5",
+   "source": "NOWnews今日新聞",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-18T04:40:35+00:00"
+  },
+  {
+   "id": 116,
+   "title": "臺灣盃世界大學街舞高峰會 中華電信雙平台直播",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLVlMaHZIWUxuLUY0b0R6VGNSdU53bUI0NUl0eUhOS3BiVGZPblFnR1Fma0c1TUlxUXQwVGVNSnlGV0NFakJFX2N3cDNaRElkdDAyNEcyMWdqV0FvTFR6VDR3ZlJHQ0ZqbXNRNGhPS1c2Y1o4V2VTd3drMkZmVFpWVmxYZW1zUQ?oc=5",
+   "source": "PChome Online 新聞",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-18T18:04:55+00:00"
+  },
+  {
+   "id": 117,
+   "title": "2026臺北馬拉松週日開跑！國際跑者5309人創新高",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YYldhS1laNUFUMkNqcmNFY2taVjJSdE12RFQwRUt5SlBfeGFzZ2R2elM1dlEzNVFUeXV1M2JDdTBMNk5WOWVrc2lvc0VGeHl3c3E0?oc=5",
+   "source": "東森新聞",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-18T08:54:00+00:00"
+  },
+  {
+   "id": 118,
+   "title": "台灣運動員如何在亞運奪牌後繼續維持世界排名？賽後積分管理與訓練節奏的現實挑戰",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE41YV9WcW9FTjlmZ3p1R19ZYXM2TnNEVVA3TC1uOVdhNEJ6QWZZQXloVFFhOGJoQWJMdDdGSEpSa1VwQQ?oc=5",
+   "source": "墨新聞-MORE News",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-18T12:00:04+00:00"
+  },
+  {
+   "id": 119,
+   "title": "台南新創孵新知識 國際賽奪金",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94WjdVdGcwaEI3TUdydTB1bTJzNlcyak9VQm1STlBYb3hoelltd2FXcE1DcHhtSGwyRU5mYlkyaU52djllMmNlWEh1Skt3empCZEE?oc=5",
+   "source": "中華新聞雲／中華日報",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-18T12:19:14+00:00"
+  },
+  {
+   "id": 120,
+   "title": "臺北馬拉松20日開跑！國際跑者創新高 、「印帝」領國內好手尬速",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XYUY5N0lxaUd2aTEwdWZhdXYwWVhia1dhN3VjaVljV3BJVktRZmNzancyX09CUjBNbjZsVGhtY1dQVGRSZUNSb1FjazhzeXZq0gFPQVVfeXFMTWRvdnM1WU1vX0hwWGxpS1ZWT0ZtN2dOS2pNbzBKUTdyMGs1bS1PLWw5VXRPaDByQzQ3aXM1a2UyMG5ITHUwVjl0UkdUby1Zdw?oc=5",
+   "source": "ETtoday",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-18T10:29:00+00:00"
+  },
+  {
+   "id": 121,
+   "title": "台日交流賽門票12月18日全面開賣！台日棒球國際交流賽資訊、賽程、應援陣容懶人包【2027年中國信託台日棒球國際交流賽】",
+   "link": "https://news.google.com/rss/articles/CBMi1wVBVV95cUxPTkJfZjY3UjJSMF9CRGE1X25scGZvMkY0ZHZWdDhPSnpqSHF0QnFVdlNZMXlBbWctUDRmMzlZbGNBZWd5eVVIYWJNYXZvcEVfb1hVWnkwN3RMcW1OT2pONFhuUndVa2JkNjFad1RfVlJtSEdvc0ZHNUpJOGt5RGVnWDQ1cUtjVncxcTJrS3JUcGJCSEJ4RUl5d0lzMmR0V3laX2VUa252N0hhdlRxQlpRdVVpY3ZxMFVWNjNaTWh2TURHUHFoZTRJZkk5Z3E0djI0UlVDZHV5OUhJbHVvQ0NLOGxJZmw0NXlkMUI0dVdKTzlDWnNZbnJHUzRza0Yyb2xfRnlUeWFvQW80eThEbDJIc1JrYkpscExkOFI3SDRxTDdJWE54UDVIZDUwTTdRVlhHZFJDTFBEN2lGWlByYWJlM3dJRTdobnp4c0cxanBOby1XVnAzNkt5UjJHR3dsMW53UVh2RVRPRlYzY1UyT0FhQUVPRUNVZ191cXI2RmdBd2IxSE9TTEN4ZzJycWxLY0h4OTU4SUcyOF9Dc1JCdnZ6Q0RFMm5FNWIwZ2h1bEk5Q2hpclMtZ1FvbFo2U0lSbk00bnNxY20yeXNvOUdGYWhTaVJkMnlBTVF4YU55Nl9pbkc1VjdiNVZlLUNiVnliREFhQ3k2UDh4aU5WZmRWWVgxTVlCOEtaQXRhTVBNQVgyRFJQNkY4YXYtMnZfbzktb0hsam9CYUUtZHdGS0h0ZElDaHBUV1dDcm92bDhzcmNHUDFSVGp5Qi1RcGY5cjVaUnZBcmZ3UjZYMmZlT1c5cWE3VkdlVzZrcmRuVUZGUFdRTDN2RWJjQkJnREhWZV9YS0RsekJGUmNlQlltNVNtV1Y3TmJmcEFRRkZhZllwUWhadExBQVpXZGZabjdKdDhRaW1OLXdpZmRGVmRNUHd1bEhxclFwOGt6RFkyRGpyVjF3T0s3a21uTXRR?oc=5",
+   "source": "Yahoo Sports",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-17T08:00:00+00:00"
+  },
+  {
+   "id": 122,
+   "title": "拾光祭串聯東區逾70店家 2027棒球年接續帶動跨場域合作",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMm1LTVhHYklkS293Qlc2XzVPQ1NmY3k1enlaWmRqMUdsd0Q4alp1cE11WDRYcVNLbFJNdW0wM21HLVV6d3dzY3VfUVZyTDNtUXNWRktkN1BPZk9nS2Rpb0w4SU1pSXNpT29hQnFQQWplck82ZDNhQjRIVUdXWHQ1aXlFQlc?oc=5",
+   "source": "PChome Online 新聞",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-18T07:03:16+00:00"
+  },
+  {
+   "id": 123,
+   "title": "好暖！激勵獎金全額捐 周天成感動羽協理事長加碼十萬，為黑戶寶寶揮出愛的好球",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeHBqSnUzdEltcmpHTkxLa1BVeHQxcmNGMnRrNl9xakEyMXhGOXBWMDZXZ25WTFhNNTBubWVZYjVPRGpINkY4XzVoR3lWaENIMkFrWGhnT1B3VkU2blU0cFZyUFc2RUdxRnFJT0poYVFiSmZyV3NfWWQ4aHJqQUJqMw?oc=5",
+   "source": "基督教今日報",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-19T23:30:46+00:00"
+  },
+  {
+   "id": 124,
+   "title": "羽球／拚奧運第三金？王齊麟突拋震撼彈「預告洛杉磯是最後一舞」體會李洋心情",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLWkp5OEd1UHpCSTF6dHNZSEZ2REluMUg1MGRuT2lUVkFYYjJSY3hMVG56VHN4MHBuOHotRU42SVhVaXl1X0J6c3p2bGhwWGFfU0luSzFKY2paNFpHdlFPSHpIOA?oc=5",
+   "source": "民視運動網",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-18T02:10:00+00:00"
+  },
+  {
+   "id": 125,
+   "title": "中華桌球／葉伊恬直落四擊敗青奧金牌陳忞昕奪排名賽冠軍！洪敬愷帶傷逆轉洪哲硯封王！",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE53V3d3a29NdWtOUkpnREdPY1BNVVFWZGk2WmRzcnBuSG54emV1d3NnYnZzeHJwVkwySTlVU2ZvMF9xeFhQVUlia0xGaE4?oc=5",
+   "source": "JUKSY 街星",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-18T13:21:18+00:00"
+  },
+  {
+   "id": 126,
+   "title": "2026體壇十大經典！陳傑憲神奇撲壘、霍諾德徒手爬101 熱血瞬間一次回顧",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUFAtUVowZ1YtcDJQRUh6NG1XdXl1cHVPamR1cUc2QzlvN1Q2ZlplS2ZQdHNaWkxEN2FFMWE3UHBtX2tHRUg0Zk1tQ3FwZFNsc19EZG03V2pZZ3RzVkZ6eWdLQS1CYlhLa3hTRUZIMnFWcENsY19IdUVLbWdicWJwYQ?oc=5",
+   "source": "壹蘋新聞網",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-19T00:00:00+00:00"
+  },
+  {
+   "id": 127,
+   "title": "亞青射箭賽再傳捷報 複合弓U21男團逆轉印度奪金",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51MDRmQzZRV21wc0lfWEdvYUxQc2tjVDBMM3hndlhlbmc3ZzhrWWwtOXMtYThyZml2VEZTR1B4SWpnWXdwcWxWZnRJa3d1TFk?oc=5",
+   "source": "公視",
+   "tier": 2,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T11:22:13+00:00"
+  },
+  {
+   "id": 128,
+   "title": "2026台灣大哥大女子公開賽決賽 韓國劉智娜以6桿優勢封后",
+   "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNVXE3Wi1oZ3hFcFdKS2VHTy16ZmJtdTJuZkI2NE9yS21ySmNkbGpYZndDaHhRN3dNMkhOS19PYU4tbFFKY0R2WW53YlNsbWNZYXVRNEZmLW83M2FzeXRacW9UbzJpU3RHVTBpZ3BTZ3RvbTFhcGJtYUh3cXJOUHRESk1rNUlkMUpjWlMtb0Q0MGsta1ltYzFLeE9SaVM1blQxQ1RPNUpna0dyMk1ib1ExZ1NXWWlhRkNGTm84dzdnOENoRmdlNmc3RDA3WjREdWtVZTUwUGRsMFlfZjdmQXpDVUJ5M0dxNllmd0lIT3FKN0c0WGtJZmxlZVFtRHFYTUQ1N01YY3hvQWhTWG91VzVORFdad1MzNnRZc18xN3laTklWU3JFZWxZZjJ2Yy1vVWw5WW5PYWdRQTh2NkdKUkdlY2pFX1dOYmJ4YmExOUVmbEN4WGtmWUFiT0RNVVg0YkIwTmhaSFpvTW51Zzllci13?oc=5",
+   "source": "Yahoo奇摩新聞",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T01:03:55+00:00"
+  },
+  {
+   "id": 129,
+   "title": "台灣大女子公開賽劉智娜雨中抓8鳥領先",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNU0NkYlNhLURqMm1abzQyNV9zYnpMMnRDekdYZzZGdm9oa2UwSndwZW9uMW9DdjFCdHR4T1QyaVlWMHlnZ3ZRSmVOR0M0cEZaSmFKU1lVTGlfSFNxSHpRY05pNTFfWjVxZmo0Q1dCVy1YcDRDaTJNYllwaTBaenl2c19JUTM?oc=5",
+   "source": "PChome Online 新聞",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-18T17:53:46+00:00"
+  },
+  {
+   "id": 130,
+   "title": "2026CCCE全國科藝電競大賽高雄線下總決賽圓滿落幕",
+   "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPVTB4c3hSSGhhWUNYMmRsaUZORnJoUUwyZ1BCTmRobEs5NEZUZXNtamlIVmpBVEk4c09tX1RXS2s5Z3c0emF5a2VKa2tmMUxwWjhfcjFsQkdBcEQxNFN2Q0VMQ2NKOTRkMTFzRTJHS01EUmp6eUVrZmNvbFg2OVRVRjJBVFNVdkZvQ2lNNXJQbE5VQ3dVZDQ1OXZmbnJjc2JlMkpFRGV1YmxMbHlXWkRvZ3ByNTVvNzFMQVZZT3JkRkswNFptX1ROc3BVcXExS3V3Y0gya0hnTDcyYWJUbkdZSmxuQk1yNXJiOTF3V2djclpENFU1dENNQWJ2bjByQV9KOEdBQWVlcHE3ZFJqV3JsY04zQ3VFZXZtbjZuVmVuRmJOZkREMmppbEZIR2F0TXRKRW1YeDktUXJZSXFtUWEtNUFHSktSZV9Xd1plT0oxWFptb0xRa1hhSDR6RQ?oc=5",
+   "source": "商傳媒 - SUN MEDIA",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-17T05:50:10+00:00"
+  },
+  {
+   "id": 131,
+   "title": "射箭亞青賽「7組」闖金牌戰！詹豪杰要拚雙料冠軍",
+   "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOV2x0ZjlYNnRZUmNvVU9fcFJTcDZRc204RlVGenZXaHZCMDN3bFEtWjJiM3EyNUdpXzRhUGtfV29iTkEwcVlhNXV3aVF0eE0yWGZ5TGpvSWtzUER4NEprd1ZFM2pqLUtpUmVvZ1Bqb196aHFLeUZHR1RMUXZyY3dSVHVhSnJiQjdIdXU4VVBDTmVJZmJNVXd5bEs2WmFSX19sSGlSWG9JNXlOQU01MlQzV2ZsalZabVBPNkxTVnNiT0RrYnp3WC1OcDM4Z1Nxc3FWa0JlTDYtTVhpRkNPVzVzekNwc0RadXJUWmJLN0FhblFfZE9lem9HazJPVVZRVmc3MkYzSjFKRENfbGoxM1ZEZml4T21wdThlLXI2VmFpdmt5UVZva2ZrenZRMndaNEoyaGJqeENCSFFMU1BHMHdOd1JvcDhIbDhIQzhvZ216S2VPWUxQbmNZ?oc=5",
+   "source": "TEEPR 亮新聞",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-19T02:25:15+00:00"
+  },
+  {
+   "id": 132,
+   "title": "劉智娜201桿奪台灣大哥大女子公開賽后冠 16歲林潔恩第3、曾雅妮第7",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ma2s4Nk85dzU1NUt5bFJobEJieldMbHlCLVd2bDZwS2xGRjZ4XzBmTTN6aGVYRWhCVDlKQjNPTnVaQjhQclJmNEwtZVdSRUE?oc=5",
+   "source": "品傳媒",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-18T09:32:48+00:00"
+  },
+  {
+   "id": 133,
+   "title": "劉智娜奪下2026台灣大哥大女子公開賽冠軍！抱走200萬元獎金",
+   "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNNFpwV3d6M3p2Q2Vsc3FSN2V2Yk1kU05yai1ISEF3Y09MSmhsTHE1dzJfd1FqbnhvRG4tN0d0RFZOWkVRLW0zXzhiVG9pYkstd0daT3NtVzhCNVFBVnNCV1JzUUR2YW9BQVNWVWI4Tk95d053aXdxRFIwdGEwNVgzSGlqbE9ZeE81TFFZb1Z1dXlod3cwbFFzcS1aYWI1SE9lbXU3TWc2VTdzWUxfeEE4eWhBUUdEQlVlOGZ0NDNYY3ItRmhtNW1lX0ZaV1RDbk1HZTBoQUJpZENDLUVPYXdtTTFVejJjQXA5aWJid1h0RVZJSWlBU3BVNVZQQUpLY0pZa0hRa1JjNTBfQTRaYmw5cTlxbC1XZTFMc1FOZkxKWndSWHJZQnJyOE1ISk45WlZySDlvM3hkLW51aWswSkxEVzNzeEQ1ZkRVY0hsUzc2Uk83WGR4S253eVBn?oc=5",
+   "source": "LIFE 生活網",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-18T14:16:00+00:00"
+  },
+  {
+   "id": 134,
+   "title": "許芯慈等8人闖亞青射箭賽金牌戰 反曲弓U21、U18女子確定包辦金銀",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WdzhwRnRIY2tWbjJiSTRjeG02OXRGeFYwcXhaMHU2cXlfS0xUaDFvLW5JWmJ5bEVJUldEMzBKb1dEQ3N6UFl1TU8tY1RQLW8?oc=5",
+   "source": "品傳媒",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-18T00:31:44+00:00"
+  },
+  {
+   "id": 135,
+   "title": "台灣大女子公開賽劉智娜雨中抓8鳥領先！ 林潔恩157碼獵鷹居第2",
+   "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPTmdheDBoRW5vb0I4cnVRb1Flc181VmNVZWhWV1VnM01RSktZUzNCVWQxektlREtheTF4Y25ueVkwc2NESldSY2Z1Ync4TWxOelZ0WU1OWmpveUNqWk1nU3Bya3dwWmd0ZnFlMTg0S1lGM1dnOTFqdVBQa2Jqb1lpblRreHVzekd3RHc4a3pnZGRNR25zU1NralVBNnlfbEhFR0VMV1g2akUtZ2RZaDRyRUxzYkI0Y1BMWG9CTHpnSEJNSXJvVlQ4ZUY3cHI1VFBxa014VW5lYUFZRUtRNm9uOHI5R0VrVEVwRTV5YkQtS1ZBOUFNSWJkUDlkalhzZHZtaWxjZ01ETWJZTVQ2akc5d0s1NHFPQlBZaDdRQWJwbUp6MkFfOElhUmZ6d25mdjhsV3NscWtUT3k5T3hlbnE4aWpka2h2WEgxdmNOTjgtekY4dnVFdG41V2xva200WktocG9qT0Z2UTlqbWJCZnc5NWVCa2VmOEZoOVE?oc=5",
+   "source": "LIFE 生活網",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-17T12:47:00+00:00"
+  },
+  {
+   "id": 136,
+   "title": "瑞士日內瓦國家盃巧固球賽 台灣隊惜敗義大利「銀」恨",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tSXhCUFUzQjI3OTJrbkVRQWVYLU52UEthNE84eEZzQnJGbnFtVXV2Y3k4ekthX3lfRWNMY0FhTjhVUXRybTRxWFdMSmJXdjliSDk1OTVhdnNobVZDa0dWV9IBZkFVX3lxTFB0MTI0SDNYdDM5S2VrZF9QT0M0bHppNzhvMTdZaTc0TjZqUWVkRXAwb2xzMDBvVTB6d2EwckdBQ0o2VmJTTEo0S2gwZVVGTF9va011MkszNmRKNjFVRkJESG44c0tCdw?oc=5",
+   "source": "自由時報",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T15:20:00+00:00"
+  },
+  {
+   "id": 137,
+   "title": "柔道／老野祐平、藤原崇太郎決賽雙雙反則負！世界大師賽81公斤級金牌從缺！",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5XNTdTdVd1amNZT2NaZk4wdDV2b19HbWFmUUJaaEZDcFI1MHNYN21DVjNrejUzaFc5WV9JOUh1MFFPS3ptOUI2ZzdNcFA?oc=5",
+   "source": "JUKSY 街星",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T16:33:02+00:00"
+  },
+  {
+   "id": 138,
+   "title": "WEC26世界電競錦標賽CS2決賽 立陶宛2比0橫掃哈薩克奪首金",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yRHRESkRDQnRXOTRxUUJGV2RDMnZJZl84Tk42TjRBZFp4TFNFVWdnOXpQQkxHakVDMmZKdnhxVFJxcGs1aFM4c0VVbTFma3dOVVE?oc=5",
+   "source": "蕃新聞",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T10:25:54+00:00"
+  },
+  {
+   "id": 139,
+   "title": "葛藍喬安娜利摩日決賽惜敗，纏鬥近2.5小時奪亞軍",
+   "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPVXg2Q0g1dlNjS2NJd21lQXI2UUVVNUxyWG4wdUNaeW5VZFBsZGl6Y2doT1NfZ0d0WTdpN0U3QTFsbDNFU2JUeUw0ckZRZHBfNGp1NTROVUNKVzFvdUNENnBvaTZlMWJQalFmd2V3eXNOT0RhUGU3UFZCVHhPX0NUaEh3cW9Id0JGTVQwem5GWlhTWThZRWYzNTJlcjg3dVJPeFVRVEE4RzBWcVYzbmFKME41RHE0Q1BWbXRFRWdWODZ4T1ZJVmxZTmo2dWoxMnpmOG93MXNpWkJXYl9QOEFfZ05WMUNIUVZIeEYtQjkwXy1Vb0t1dmVHUlFvOGN6MU5DNnh2SlJOLWRHTkhJblFadUZfTm9rNWRpb09yb0tkN2U2cXJtUUR6OWRNT3REVF9FVnlSeGRJWEFnQ3c4X3d2ZUx6bHJXMXVvUTdmSzJwamhTOUVnSW5r?oc=5",
+   "source": "TEEPR 亮新聞",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T23:55:06+00:00"
+  },
+  {
+   "id": 140,
+   "title": "台灣對印度 5:4 風佑築、劉泰宇加射19比16 奪亞青射箭U21混雙金牌",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJcTVQd0RObDlzOFZ3a1A0eG5xdkdmLWNGaC1RRndrcTNaRUZCc1pHWHcwanhOSnk3WGFKUzhnQ3pTX29IanlSVkVRMkFjSW8?oc=5",
+   "source": "品傳媒",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T06:31:33+00:00"
+  },
+  {
+   "id": 141,
+   "title": "WEC26世界電競錦標賽Dota 2 印尼2比0擊敗白俄羅斯奪金",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MNTVNbHhtcnFKWkdGRUx6NlRiMG9sVldHRXMxZVpiOUQxdWNuNWZ2RTZUNlRaNkx5b1FzMHYyXzNkWW9hakd6VkkyaHJMNkk?oc=5",
+   "source": "品傳媒",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T07:27:34+00:00"
+  },
+  {
+   "id": 142,
+   "title": "「揮汗有禮」全民動起來 完成運動任務換健康好禮",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04dmVxT0hNZGM1eF9Ed1VzeVJxaU9Bdk11cFcycGEtN284NTM3U3U0MkxMR0QtdW5pN0FsRDRVcWtUSERMZ3BYZFpWRUs4VGxBb3RnWXA3UjVJR2Yx?oc=5",
+   "source": "運動部全球資訊網",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-18T08:00:00+00:00"
+  },
+  {
+   "id": 143,
+   "title": "2028奧運女子賽 須通過SRY基因篩檢",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wdThSZDlDVnNuMmd5Q0tDRDNZYmI2bmoxVi0xNE84V2VtbmwxZXcwT2FzYXdxRW1iRHozZVV5YkVmc0NTLUtRWXRzaXVGLWVHcURuMUhjampoYkVz?oc=5",
+   "source": "鏡週刊",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T14:52:00+00:00"
+  },
+  {
+   "id": 144,
+   "title": "瓊斯盃出賽費案一審勝訴！職籃工會曝：選手承受撤告壓力",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvWDc0Y19WZEdyRlY4ZmNIUFRlZDhqUU1icElFQ2Y5S2RIQ00xYUxIbExFZWxpT2JkRTVGc093OWJ0el9Rb3BzUDB0U0JJRWM00gFPQVVfeXFMTkRFZEhqcENQRXFXRFpZOUpLZmxyR0w3RmZ2VDZyWDN6X1I3R3BYbHVMU2N3ZWgtYzk2VkRBblVaT3RsZ1ZvWDI3OVM0ZE83Zw?oc=5",
+   "source": "ETtoday",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-19T03:54:00+00:00"
+  },
+  {
+   "id": 145,
+   "title": "籃球》59名國手告贏籃協！ 職籃工會：別再讓國手做白工 | TSNA",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiR0NUaGVtUjRVYkdWd1pUbFU3WnF0MHk1Q3FOSks3TEhEU1lwUzVwbnlQNEtaQnkySk0yR3VveHJSWlZkdGlHaXd5ek5OblBieGJwam9B?oc=5",
+   "source": "LINE TODAY",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-19T05:41:39+00:00"
+  },
+  {
+   "id": 146,
+   "title": "花創116年1月運動課招生中！1/5 前揪友報名享優惠🔥",
+   "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNcVhDejF2UTZPTmtvWlFJU2hRc3d0N0prOVJCWjlqd0hfd0phVTV2amNnZ2JIQm9ZVC1EcW9Ecy1FNnNvTmNDNElwbnZGU3JnUVZfUGN6U2k4ZHd6TEdIQ2tBZjY1REwwcmRGMlU4aEJrcDRSUEJQbXhrVXd1bHd0M2EzQjlRQXVNN1pQbDl2N3ZvVTJSTndFUU5lbzk4SnJ6ZWNKZGJkOEZ6dWk4X0dqaS1xeTk1UlFpMGJXdnRzelhORnZtdGV2UURUSERXTWhLcFZHZjE4Zkkzc0hKYU4yZjNaQWVMNEh3MjRWN2VTOWpsWFo1V0lYclBGS1RaTzM0Qjd3Mk11R25oNzFmV3NkUDV6WHZMNEZWbjdjamwxRUNCX0JOeWpzdUFLYmVZdnh3Y3ZBWm9wQld0VUhRQVpld3JaVXpvRVhUYTlLTlpqWk4wQQ?oc=5",
+   "source": "花蓮文化創意產業園區",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-17T10:28:41+00:00"
+  },
+  {
+   "id": 147,
+   "title": "國手集體告贏籃協！獲賠326萬 連訴訟費都免付",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jQXRRbWd6Mk1QWktlRTAwYXBRRGVTQkMxa09PbkFyemthM3RFcHNrUGFzMEtFU0ZtVzhmY0o3SHlxZ2tCNUNwTlNYZXVOM0JDeUdv?oc=5",
+   "source": "中天新聞網",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-19T05:58:42+00:00"
+  },
+  {
+   "id": 148,
+   "title": "瓊斯盃出賽費一審籃協判賠326萬 職籃工會：展現團結帶來改變的意義",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhX3ZuQ3VibzJyem15a21KYzJUVGlVMExndFF0OHozMmhBQzNXZGFyU1c1UVB0elQ4T3U5UHczVzNHZmhFTmlEMlNxdGM3bXFld3Z4dTVn0gFWQVVfeXFMUGFfdm5DdWJvMnJ6bXlrbUpjMlRUaVUwTGd0UXQ4ejMyaEFDM1dkYXJTVzVRUHR6VDhPdTlQdzNXM0dmaEVOaUQyU3F0YzdtcWV3dnh1NWc?oc=5",
+   "source": "聯合報",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-19T05:27:34+00:00"
+  },
+  {
+   "id": 149,
+   "title": "青春動滋券遭詐領1,534萬元 高雄警查獲6人與6店家 3萬餘筆核銷異常",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11NXNuZklCZ3VuUURwX0IyS2dIZ1l4eTVBOW51R1R3Y1RlRDBmX0RQX3dqMG1kVzNDLTJsWlF1dWJUQVBITGphZ2pNenh0VEhlV3c?oc=5",
+   "source": "蕃新聞",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-18T10:48:41+00:00"
+  },
+  {
+   "id": 150,
+   "title": "籃球》職籃工會發布聲明：選手團結勝訴改寫歷史慣例",
+   "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxObFBrdW42eUstVE1sUGhPdXZnSUdJenBOcWF0c0h3X0gyay1HTnhmNHlJNmJTanQ2ejUwM212ZktPS2tPYVdRaFdHZVA1ajdoNkdYeTQzZ05IMzBTQXZkLXpDRVloZUpnY2h0MlJ4S3NWcm9KV3BYdUQyQWVLdndKMjN6NUV5bkVmZF9DTU5GTTBkR1RHbV9hQ1U4bWxIWXVzNExReUlmazNySjJQV1ZUeTU2M09vU0hCanI1Yi1QVTl0dVB6UUpYUXdyNkc0MEl4YlA1blo3c2dVa3IyVWwxSGoxYXdJWXdGdFJvQURtc3FHMk5sVnVlbUJ3NkFCMm5wTmpNck52UVV0VElnVUtpN2Zwc2hOWXdZVGJPeWpDNkFDUnFvUmlybm03eTczam53Nm9mRHlBRS0wZGd5aGgyTUktaEdVeWZ5Tl9CcFpNcTM1MUNFVjVqU0ZjYk16X0F5WTNtbVNVTQ?oc=5",
+   "source": "Yahoo Sports",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-19T04:36:15+00:00"
+  },
+  {
+   "id": 151,
+   "title": "59名國手勝訴籃協應付326萬元 瓊斯盃每場5000元出賽費 職籃工會籲正視判決",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HM19JXzl2cnNZcUFHVm5UXzVsU3JQXzdHMlAyT1RvZHNvS3lHd29vTUt2ZlRiSjM5QU91Z29hMFRXSlZNZ2REMG1iMlQ0eHc?oc=5",
+   "source": "品傳媒",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-19T09:32:35+00:00"
+  },
+  {
+   "id": 152,
+   "title": "籃球／瓊斯盃出賽費案一審勝訴 職籃工會：團結寫下新篇章",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAwendJVTRuc21MdTZCMkkzY1VDOWl1NEgxbEN2bnJVajRnb09qWmdZMlhaYW9ESUJfbTNSNkl0ckg5aDlZS2JNa9IBTEFVX3lxTE5MWkExb3YxUmZVeU1GeUppQVdoR0RGc2FNdC1lNzFZWk93SHVWZGNUdlcyZF9kVkprQlVEaHlSQ3haSkh3b1VRcmM5clI?oc=5",
+   "source": "三立新聞",
+   "tier": 3,
+   "region_hint": "taiwan",
+   "published": "2026-12-19T03:11:00+00:00"
+  },
+  {
+   "id": 153,
+   "title": "詐領青春動滋券1534萬餘元 6店家6犯嫌涉異常核銷3萬餘筆",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XczR4M1VkbXFtbUhKYzlJT29DTFZKZ1F1RTk2cjN2bXJjckZaTVJtX0ZuaGhvMFRMSmVYV2JNa2hoNUhBTDdmMUdGcDhJbFE3ZWlZbW95a0x5OG9JRnVPZTBSa3g2Zw?oc=5",
+   "source": "民視財經網",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-17T06:39:51+00:00"
+  },
+  {
+   "id": 154,
+   "title": "台北馬拉松會因雨延賽嗎？停賽、退費規則整理 40年從來沒發生過 | 綜合 | 運動",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB5ekhIcUZpM0MwTnFfaV8wdEJWRjVBb2c3dUZYSHRfczh1Um1qU2IxeTdJSTluWXB0LWpQSTBYV2diajhuMUktSm9ENmg?oc=5",
+   "source": "NOWnews今日新聞",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-19T05:59:59+00:00"
+  },
+  {
+   "id": 155,
+   "title": "體育主播陳焜傑發揮幽默本色 靚抽「將天賦與將天賜」",
+   "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQVm9yVTNKNVJZYnNTMFlCakMzRVgtV1ZXeDhuRWFmRzUzcE1JcEZac1dzejJKdVBPQkpWcUFvLUo4QV90Z2JidkVkVmZLQXJmOEYwOTJwaU1EX3VZUk1rQUdhS0xWeXotUENqRjhacjVvZ29EQjJpRDJ1ZGtXbkFCV3IxVlpqdGxlbklTOE5iMDJaWFlCMV9NQXFmSGFQWEsxdjdaZGhFMXlFQU5QOFdiWFcyOXFVUXNIemlGUjN4TThwUkt1ZzJwQXNIaWgxNGQ4VjU2VXdOanJzRUF1WVc5bDZGVmdDbVktU0doTEVBaFRrVWJtYTRVVm94TE5zcGhBM2FQVGFZaUZwOWJvTnZIejlJd28zR1I2cWRIZlRyMHR4V3pzR3p1UVhVMF9Ma1ZieWtwUEo0elBnTnRXR2RkS3dtX2hmSUNQeUFXaHN3WXhLQ0RLODE2TGpwdWt1T1FRcEFXeA?oc=5",
+   "source": "Ming Pao Weekly",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-18T20:10:21+00:00"
+  },
+  {
+   "id": 156,
+   "title": "氣象署急發長浪警訊！花蓮外海3.9米 明防湧浪襲岸",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5idFFiN2VQRTR4SHNObHlEbWFQVzBVZ3RraGRTVGxLUWdpRzQ2R1NIck9XeWUxdEhlR3I4LU1ha2lCQUFRemNEZFFtTW9oOG5QcVRn?oc=5",
+   "source": "中天新聞網",
+   "tier": 4,
+   "region_hint": "taiwan",
+   "published": "2026-12-20T12:01:42+00:00"
+  },
+  {
+   "id": 157,
+   "title": "中職／陳晨威談青棒旅外潮！桃園2校5投手赴美簽約，他提醒學弟：「別一去就直接競爭」",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1NZENLX3drUldaM25tUTRwdWtKZjEtNllFdC1FZW10d0x6ZjBMdHhIeXNfVDNtQnlieFVtaDZKb21DRzdmTFpRVFkxbUQ?oc=5",
+   "source": "JUKSY 街星",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-20T09:31:21+00:00"
+  },
+  {
+   "id": 158,
+   "title": "青棒球員愈早旅外愈好？ 陳偉殷點出台灣選手「被保護得太好」",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OeHJCQi1kanlBdk5XTzR1eERTcFpLLVVhdTRHdlUxSE1UR1hBYnA2TUM2UjJ6NTUyQmRHak5iYzdfS2ZsV2VpbVlrWGx1c0NuQkxBSUxFMkp6Q0pYbE4yaFRuWHNkcS1Na2c?oc=5",
+   "source": "民報",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-19T09:29:06+00:00"
+  },
+  {
+   "id": 159,
+   "title": "陳偉殷出新書回顧21年職棒生涯分享投手丘外的人生故事| 棒球 | 運動",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM05UeUprX3NOQ3hzZjRvOFA2MkdTZ1JPdm1YWkxqYkpzNG0xVGZfSUV6T3gzSWxRTzRHNUwwYXhWRFZ6alpnYi1ub2VCQmF6ZDE3VVdZM0ZGZWlWemYwOXY2cUhhMTV3MjJIVHU5LVdhZURGN3dqejIwVkRhNS00SQ?oc=5",
+   "source": "聯合報",
+   "tier": 3,
+   "region_hint": "overseas",
+   "published": "2026-12-19T08:14:31+00:00"
+  },
+  {
+   "id": 160,
+   "title": "田口麗斗旅美遭看衰！美媒點出2大隱憂：恐難壓制大聯盟打者",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE04clF1T2MtX0JjbXZHMmJsU3ZwNlk3NUh6d1pYTWEzTmdGNXRucExPXzZ1eHJDd1E4Zl9KQXRSb1RLUktHSEdVQUVNZ09KZVFz0gFPQVVfeXFMUHpLYWZvUDRUWUstTHlWcHIzYWIzeGxMYWp5cmZOeXVsMlhfbVRLS3FwZTJ0TzlfcElGYzI2cm1yeGFqbl85bDdQOXJPVzdtQQ?oc=5",
+   "source": "ETtoday",
+   "tier": 3,
+   "region_hint": "overseas",
+   "published": "2026-12-20T09:50:00+00:00"
+  },
+  {
+   "id": 161,
+   "title": "陳偉殷首度完整回顧21年職業生涯 新書揭開投手丘內外的人生故事",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5HcktaNHlqbkh0WXUyTkEzTWxJUll5N1hkaG9rdmpxbDF3dTc0b0RnSlZla0lqcG8xQk5rNHVpdXZfTmQ1ME5Lelp3?oc=5",
+   "source": "Vamos sports 翊起運動",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-19T09:51:58+00:00"
+  },
+  {
+   "id": 162,
+   "title": "穀保羅于晏傳25萬美元壓線加盟太空人！今年9位台灣投手一圓美夢 | 棒球 | 運動",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9VZ2Q4TzNXZmZlSXNsR0ZGTEZUcHFBa2xBY21uWGpEeGQ0Y0ZTSWRnUXh6WkFId1dYTlVGd0V5N0lBM3dyM2NCdnRnWnI?oc=5",
+   "source": "NOWnews今日新聞",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-20T03:44:02+00:00"
+  },
+  {
+   "id": 163,
+   "title": "棒球／「投手就是要有肚子」是真的 陳偉殷揭露背後原因",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE03THZHNXp3THV5bEs3QzJKZ0t0bUJVSl9mcG9KajFFWjc1QzAtcWt4eEMzQzBqZDZsNGMzbzY4d1dtYWxTZ2p4RtIBTEFVX3lxTE1DSEtuTGo5aXhHM1dqUFlpekVLVkhocVB5VlVuRktWejBFTkVnc2FONWs3ZDNfWHJieEJ1enEyUmFQb0xEMW1SVlFGUXM?oc=5",
+   "source": "三立新聞",
+   "tier": 3,
+   "region_hint": "overseas",
+   "published": "2026-12-19T11:51:00+00:00"
+  },
+  {
+   "id": 164,
+   "title": "棒球》陳偉殷當年刻意「留肚子」自曝投手的祕密",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80blNuVUgzME9QUDY2b2J2OGlBdDYzMmhJVHlEbzl4b1hMZHYxQ0ZNOFdrNnJmU3VBdHFiZXZsY2ZwT3Z5Q2JRekRhakxnUFJRVmpIaUd6eEZIOElFcWJLUjg5QTdvZGV5RTdkamJR?oc=5",
+   "source": "中時",
+   "tier": 3,
+   "region_hint": "overseas",
+   "published": "2026-12-19T08:33:23+00:00"
+  },
+  {
+   "id": 165,
+   "title": "棒球》新聞盃社子島開打 王建民「二刀流」驚喜亮相",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTXFtU3ozZEFOTTMwQnBaQXMxZ1Z5OE9Oa1lhZGdua0hkTHNzQlNWTkJIR2lVMzQ4OHZKcnpFem1jMDFyN2pnOFlEUzNhWnNtbm44dDRzWXZIV2pKcFRuYXJKWTBTYVhtUWNPN09TNl82MFJia2pTRVdXczY5YjBsMDVBb1cwQQ?oc=5",
+   "source": "緯來新聞網",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-19T11:18:00+00:00"
+  },
+  {
+   "id": 166,
+   "title": "台灣投手劉任右名列2027國際新秀簽約金第13 傳180萬美元加盟海盜",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE96cWpYV2xmY3BYeFhOQ1YtRnhvU3Z2R01aRVlBd2N6Q3V3N002aEdTbmdBVWwzc3BrRkxNNEV5dmpoSDBwcnQ3Wk4tdlRxX2s?oc=5",
+   "source": "品傳媒",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-19T03:37:27+00:00"
+  },
+  {
+   "id": 167,
+   "title": "MLB》台灣之光！雷皓博創下藍鳥隊紀錄 19歲直升大聯盟...",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YVXJ3dEhZbWVtakhaZ0JlVk8zSlFuYm9sRUNmOC1RSUp1YmJ0a1pWVENBUzJKRzZYMjI1aXJReDVWMTRPcFlqMHFUcjZBcTBZVzFtUEFaYw?oc=5",
+   "source": "Basketball top5",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-18T19:56:25+00:00"
+  },
+  {
+   "id": 168,
+   "title": "藍鳥簽台３自由球員 雷皓博最高薪",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Dc1B5Rk0zWTEtNjZZNDhhd0NDRGR3VGEwOUg2YjRub1FndXFYMVAwelpuX3FWMDdGOUE1ODZFUEt3TVZLZG1XM0dpTGlaWkw1dmc?oc=5",
+   "source": "中華新聞雲／中華日報",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-17T12:59:57+00:00"
+  },
+  {
+   "id": 169,
+   "title": "涉嫌訓練中國飛官 美前陸戰隊軍官自澳洲引渡返美",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85N1ZaTXk2bVpTQU96b3FocWtTS1JrZFVQWm1XaGJ2Q2s1N2I1YUV4VzlxVjZjckdKV3JyTjlRNnVvdC1jNms3LUtqY0s4SHZzVG5VOFdIVXhjbEF5YVBOR0V30gFnQVVfeXFMTVFaWEVoc3R4Nzc4WFQtRktYVDl5ZG1HOV9QdjhtX0Vvbi03Mi1takJIdG1Ldm1IME5DYkNMeERPTnh0RFgyTUUzU3ZISFNvM1czZTJkZHJTM2MzQWNiakV3Zk9fdDQ1dw?oc=5",
+   "source": "世界新聞網",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-19T17:35:19+00:00"
+  },
+  {
+   "id": 170,
+   "title": "藍鳥一口氣簽下3名台灣投手 雷皓博簽約金1300萬元 高居9名新秀之冠",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9idFZTWENVNWZUTVNHalZaa2pSa1RFemk5c3dfS1REdUJBQjM3R3ZLdjhZb0x3bUR5WUFoSjJzNGFJWjJ2QUxkTks2NTdzQVRVWFE?oc=5",
+   "source": "蕃新聞",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-17T07:50:00+00:00"
+  },
+  {
+   "id": 171,
+   "title": "織田翔希暫緩旅美加盟巨人！美記者感嘆「不忍心責怪18歲的他」",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByZ3BUS2ZsOUVXLTNpeXpYQndQUVhBNVUxMXBoLWo3R1lTWVQ4aG9icTFrM0tNYXFSZDFHS1FHeldiYlQzSHZsVHI2MmRvOUFJ0gFPQVVfeXFMUG1iNTgwOE5QRFVDOFRValJacEE4aF9fSlU3UFFSS2JrZDhkZmJHTXZrWEZPdmhFdnBIZWhGMnYxZ08zcGhKZE5VY3ZsSHZ4Yw?oc=5",
+   "source": "ETtoday",
+   "tier": 3,
+   "region_hint": "overseas",
+   "published": "2026-12-18T05:26:00+00:00"
+  },
+  {
+   "id": 172,
+   "title": "中信兄弟》旅日先驅！ 高英傑、呂明賜入選台灣棒球名人堂候選人 | TSNA",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIYnI0X3hiallIWGxUb3VBMnpDZWlZbHg3SC1VUXZhdVhQTUJhMVpjcUdQS2hNSWFEZ2V3bF9JSGFXalpjV0tJY0ZoYnRVUEg2ZHlpNEE1dEdacU5SZHF1TVVia21PSFhoaWVFX01JUGxlRXhxSkE?oc=5",
+   "source": "LINE TODAY",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-18T23:09:34+00:00"
+  },
+  {
+   "id": 173,
+   "title": "棒球》台灣棒球名人堂新增候選名單 高英傑、呂明賜上榜",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJQUNQcUFzYUZIb2Fyc0kzMGZ1cVFKN0hYR0tvTk1hYVlvY2tzQUN1Xy1Xb0ZKOEl0Nm12c2dwc3pkaXhiU0MzZ196NDJTR1gxNHZjeUo1SzJQeUxnMU90cdIBZkFVX3lxTE51OWlXQnBkZjVDUkdIM1k4Y3YxVktTRkh0Qk4zZHFnUDZZMi1hMUZjcXlEd01Kd0RST0tMaklxN3pUNDJDNDNGbHdqb3NSTFJEOHF2V0s2cUNtUVZDMUs0YmRfT21tQQ?oc=5",
+   "source": "自由時報",
+   "tier": 3,
+   "region_hint": "overseas",
+   "published": "2026-12-18T05:53:00+00:00"
+  },
+  {
+   "id": 174,
+   "title": "高英傑、呂明賜獲提名棒球名人堂 「亞洲巨砲」挑戰入堂",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02VnVKeTlHUUJEeE5YcGs3anhfcG1RSGRpeGRUQ3dMd2wxcjlMaEVnU0d6NUh6eXpkZDI3Sk5LM21RNmIwZEFKSmd1NV9sQUVY0gFPQVVfeXFMT2d3ckwzSEZIUWRHS2FXQUlWYTFIVWtoYlIxWWZqQ3F6WmhGeS1UaTVzM3ZqSjRnZm1INUZMYzhOaGFPVm5hcGlOSlVvY2tpYw?oc=5",
+   "source": "ETtoday",
+   "tier": 3,
+   "region_hint": "overseas",
+   "published": "2026-12-18T07:13:00+00:00"
+  },
+  {
+   "id": 175,
+   "title": "陳偉殷談18歲旅日無助！慢慢來慢到受傷！",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAwbm9jeUNYclFWOHM0cno5LTdORElseU1SMXJGSWJaQlAwUkVCdGI3ejhUZXZJbUZuU1VWRGFaUVd0ajBsWEZNTWZKM3Q?oc=5",
+   "source": "JUKSY 街星",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-19T09:41:59+00:00"
+  },
+  {
+   "id": 176,
+   "title": "青棒首選旅外 陳偉殷發出警語",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8yeWZFR1p2M0tpUC1tQmN1V181NElOaXprcXRMeUR0Y1UwV0ZQZ1EwemN2VDF3dGNWZ29DcVk5alFPUHNwNmsxQm1sQXRPS3NZY1dtbG0yUdIBXEFVX3lxTFBNZDJ1c200eXNoem1FWGxiQjlnQzJtVTZiUHZZSDNqRTBKMkVBeFNULUE3Q211YXZINnZQT2FZUHhqMUtiUUJJWWlleGZDcVpUWWw2UFRpNHRKRFJR?oc=5",
+   "source": "自由時報",
+   "tier": 3,
+   "region_hint": "overseas",
+   "published": "2026-12-19T21:30:00+00:00"
+  },
+  {
+   "id": 177,
+   "title": "棒球》高英傑、呂明賜獲提名台灣棒球名人堂 「亞洲巨砲」呂明賜重返候選名單",
+   "link": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxOdFBqTVdiUXdYcVVidll4NnZZWklSM2NHN1dudmRGc1VNbjF3Z1ByQlY3anM5MmMzdjVKM2Y0TVA5ZUY2NEg4eGdTTDFuVTlfQ04wX0N2eGJ5YzNyam5kNmJJXzQ2VkFqcUZqMENLWmJuaEdObXlJUWswZ3JON1d4eHFNeUozeVdURGNqZkFjbnlPNmRwN3hQTkdnMk5rNGNCTHZ4eF9pdWx6R0drRkFYdG0wR1dpS1NrTjVXeGNIaUR5azl0YXFucU1Ja0NudkEyMFJQMmQwMXZOa2lYS3lNLWlGeUtraVhOT1d5WkhhTklhWmItRVdQVGhncy1ZdHpSdEIyVG5tLTlqSGhFVmtjQ0thRDRuUy1qS09sWUxLVGNGWTNlOWFycTJnUlF6bUVPTFgzcEs1djhVMWxyZWxoNER0RmZKdEVad1A1Qk1MdjRETC1PbnY5dDFEXzYzVnhqN2FTTGNtakJzQjhZRUhTNjRJdzBqZUVmVHVvdkRzZnMzTmtmZ0hNRnZ0bjVXUlliY0FteWRJckpraGNHU3lZbmN0MU9OV2FGLUs5Q0dYckxmc01aaElOOHY5eHh5T3h4b2NSY3FZb0taOTVYcEZxaEh3OWlLQQ?oc=5",
+   "source": "Yahoo Sports",
+   "tier": 3,
+   "region_hint": "overseas",
+   "published": "2026-12-18T08:30:37+00:00"
+  },
+  {
+   "id": 178,
+   "title": "從不懂二軍怎麼生存到央聯防禦率王 陳偉殷揭18歲旅日茫然歲月",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ETG1hX09iS2tpRk9iUWxkZnJVY2lReGFyTHNUMy1reVhCQ3pxcG40enc0cXl2ZFN5ZlJtRTk5aFUwb0pTaEN4LVpyVWtBYTgz0gFPQVVfeXFMTkpPVW14V0dCbnh0MmRBM0l0aDZoVXIzcTJaTFR4b3FSSVVWOTRhRmdYRXBteGg5QmFUUjJ6Y29JYjNYYUJzRTFRc1NtT18zbw?oc=5",
+   "source": "ETtoday",
+   "tier": 3,
+   "region_hint": "overseas",
+   "published": "2026-12-19T07:30:00+00:00"
+  },
+  {
+   "id": 179,
+   "title": "呂明賜、高英傑 候選棒球名人堂 | 自由電子報",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LZHI2WTVUSUxlYWFZempOVExscWJrdU9PaExfdGY3b1g4RWQ3UjVSRXhiOEhRQzVJQ2VkZzk3QUNWOGNJRHpIYUlMbHMtTlNmRy1vNXJn?oc=5",
+   "source": "LINE TODAY",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-18T23:18:00+00:00"
+  },
+  {
+   "id": 180,
+   "title": "台灣棒球名人堂新增2候選人高英傑、呂明賜入列| 運動",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05TXdwbWxRcml4cVJmQzNKcjlISWpZY2pDWkptNkVoUzJnVFhyTWZfcU16T3NNX0NmcXFldFRLZFVBOUMxZFJaSTZEUUZTU3YwQXVySlp3NUpfaDlyVGo4?oc=5",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "overseas",
+   "published": "2026-12-18T06:55:00+00:00"
+  },
+  {
+   "id": 181,
+   "title": "棒球／百年雜誌《經濟學人》長文報導亞洲棒球 陳鏞基曝心中最大牽掛",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtSTU5MWJ4NVZ3ODdBNnZGZVpMRjUwZGx4R2R3cHVyU201WVhvZkI4dmhsMFBBY2Q4TkJXQndpRzRDSXlrVGh2ZEdTc3gzSVdM0gFWQVVfeXFMTzY1cVlxWkZvWjktYUpBTmMtYWJoalBIQzcxLXRpcjZ4SHBOb1lmMjcya09UU0VPVldqSTVqNVBEUmpfcmpWYXB0WEVYd0lkTi1QWlFUbEE?oc=5",
+   "source": "聯合報",
+   "tier": 3,
+   "region_hint": "overseas",
+   "published": "2026-12-19T02:30:00+00:00"
+  },
+  {
+   "id": 182,
+   "title": "孫易磊年薪估2000萬日圓 從600萬調升約233% 增幅暫居火腿第一",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA0QzNDZ3BxdE5hdTNZYVVLRjBpekxPVHQtdG5RSWdEdVcwSTZ5WU9JcHVKOFJjckVqUkF6UFBqZkNwdlQxelI0elQxMmxtS2s?oc=5",
+   "source": "品傳媒",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-20T06:31:35+00:00"
+  },
+  {
+   "id": 183,
+   "title": "旅日好手張奕前進玉里！ 親自下場指導青棒選手",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9DZ0h4NnFTS2VUa2FhYm9iOUlKSU5nTzE2eTBYblhIeUxXUTJmcDViY0ZBSHFuWVZnNjdFeWVvZE42eWVPSEs3RUthOGsydkl3c2I4bWhQcXhpbnRyTm1YemVpV19xOVZVWWFndmpPSkhXTG5WTzZkQ2xkZGU?oc=5",
+   "source": "壹電視",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-20T05:10:05+00:00"
+  },
+  {
+   "id": 184,
+   "title": "2026新北富邦國際城市U18棒球邀請賽國際青棒巔峰對決！新北藍隊強勢封王| 鄧亦涵 | 地方新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82aE42Z0JBVzZ1TEx3QmtlR1cyNnNJejhjbERpZWFhcGFQb19DZGpieVQyWE43ZFNDTHZCRUg4N2xucjg2NGIxRGJyTWdiZw?oc=5",
+   "source": "風傳媒",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-19T14:07:00+00:00"
+  },
+  {
+   "id": 185,
+   "title": "傳羅于晏當太空人 今年旅外第11人",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBET2hUUERRSlhrZUxhdVdzTDZyNncta00yTVJaSGdtMGgxRWRiSmlMVV9lYTlsOEVHRGdGZGNMbktidVhyTEh4TmdpWTBHNUtVbXBSb0VNa9IBXEFVX3lxTE9peU1jSXZleDBhLU83QTV5MTNrUnA0Z0poRGJCd19JUTh4Mmp2cDRNbVNQSjViYml5Wk9VaUZKd2RlQTNYNXNMTFNvVG1sbDJjYnluU0Q3MFRIMUcw?oc=5",
+   "source": "自由時報",
+   "tier": 3,
+   "region_hint": "overseas",
+   "published": "2026-12-20T21:30:00+00:00"
+  },
+  {
+   "id": 186,
+   "title": "大聯盟封館爽到台灣？李政厚、金慧成等4球星有望來台",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04Uk4yZ2NkbGpoYWxrV2FoYnN3QjFaVW0xbVFlcS10VkFqeTBqNXRuQURuM3AzeFJOdXpCbWFNZkZFc0hnMlJCT25rMHdFS2U0V3FmM1E3VGNfR2lSSFhBM3UtX1A?oc=5",
+   "source": "鏡週刊",
+   "tier": 3,
+   "region_hint": "overseas",
+   "published": "2026-12-19T05:33:00+00:00"
+  },
+  {
+   "id": 187,
+   "title": "李政厚、金慧成來台春訓？韓媒提封館備案 跟隨老東家英雄備戰",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MR2xOT1BZeUxsdVdGSzF4ZmJ0anJKRWY1ay0yYm5ERlJXRE1TQnRVWTFmRG9kUElKemdBOTZMaHU5ZXJ4Ym8zVkF5RV8yZ2J50gFPQVVfeXFMTlBlQlJjbE1WekEwWFhBbkptdUdydS1TdW4tQUxwcWZ4WkVoRjd0UkUzREVNZmxUZWd0d19xbEszVHlPMHlaaTUteWhRZlNGbw?oc=5",
+   "source": "ETtoday",
+   "tier": 3,
+   "region_hint": "overseas",
+   "published": "2026-12-19T05:46:00+00:00"
+  },
+  {
+   "id": 188,
+   "title": "韓職／韓華鷹為何鎖定「台灣英雄」費仔？韓媒曝光球隊想法只為了「一原因」",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YTmQ1c2pKVHE5dHpabnl5SzhSQXIxWGZTcmh4dVAzVkpOZko1ZmV3ZUgwbU5VZndDUVdWTWdjQlE4dGZ5UlRBMllPV094aHpZOXZ5SHVRRkJRanI0LXhqNTRQaw?oc=5",
+   "source": "民視運動網",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-19T02:43:00+00:00"
+  },
+  {
+   "id": 189,
+   "title": "中信兄弟》旅日先驅！ 高英傑、呂明賜入選台灣棒球名人堂候選人",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRXhGNDB5REtaM0kzSkJGa1BYeFNtQXk3UHBUMlkzT0FqZ0ZWejBLeE5rSzhuMzNOS0h4Rk83ejNjSnROa2xpNjYwVE9yVE5peExNVEdvUUNZLTdMSEdrOEowTE1OVmVqSkhtNUstWWdrcWh5eE9tOUxrdGZaSXZ1V2duMVBBZ1U?oc=5",
+   "source": "PChome Online 新聞",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-18T08:55:13+00:00"
+  },
+  {
+   "id": 190,
+   "title": "MLB》大聯盟封館！李政厚、金慧成來台 韓媒驚喜證實了...",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4emppUkU2NktUUGhhUldLbUUyc3VQcV9IbDRGNWRnVUFEVnAybjhPaDF3dzN5TjRzT0hzMnNVVWVZZzI3TVJ2ZmlmZ0V3dXNKM24wTVBzQQ?oc=5",
+   "source": "Basketball top5",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-19T08:18:25+00:00"
+  },
+  {
+   "id": 191,
+   "title": "MLB／李政厚、金慧成等4韓星有望來台春訓！封館僵局下跟隨培證英雄備戰！",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5qZ0tiT3M2UXJkdGZlRTRGZk1EVktGZUw4Umk1N3U4c2xtb3o3ZHFLTHNTSTRqXzVfVDJYODc2SnJGcDhZUXZKcXhuUFY?oc=5",
+   "source": "JUKSY 街星",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-19T10:48:15+00:00"
+  },
+  {
+   "id": 192,
+   "title": "高爾夫》台灣大哥大女子公開賽第二回合韓巡劉智娜66桿強勢登頂、業餘小將林潔恩精彩獵鷹守住第二| 麗台運動",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Ed3B2enVadDBXNEVhTmUxclF5aldOZHVPN09Jd0lpRnVTWC1MTjdzbjZnOF9sNS00cE5fYjJ0WWNRTGVoekdyVzVzeDNBeDZUd2VoNldR?oc=5",
+   "source": "LINE TODAY",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-17T15:34:34+00:00"
+  },
+  {
+   "id": 193,
+   "title": "打不贏就加入？道奇新援吐心聲：最討厭對決大谷翔平",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rSnNmRFE0NG1RYzRDRnNKalNsSE5acG5FaWk3eXFFZWtzaGlxUnFobHBTSll3aUZhTV9NQ3lSX0RZR2gxTWZGbVotNmFqTGNhRWVj?oc=5",
+   "source": "鏡報",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-19T06:11:00+00:00"
+  },
+  {
+   "id": 194,
+   "title": "海神傳噩耗！胡瓏貿左膝重傷 GM證實後十字韌帶撕裂",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZRGRsZWlDS2hZWDBTTl9GaUgzLU1XVWVUVXlWMldEc2syMVF2NDk2ZEY3M2FKWGZzdHFBVFdYdXJZYThLazRDam42NG5LYVRaSk5V?oc=5",
+   "source": "鏡報",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-19T06:50:50+00:00"
+  },
+  {
+   "id": 195,
+   "title": "MLB／太空人傳壓線簽下羅于晏 台灣19歲右投簽約金25萬美元",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFeVJvSEhSM1VDTFdLbk0tQkxKQXNUaFR2a1lKRmlFWFhvank4S0NUMHZ0MHVLSDRKbld3TkJZYjE1RHRGMk5PcW41aXlsRVVWQ0RyekFrOFZka0RMVnlpUVNSOEppR21TLW9LMDdCbTUwV0xIWHFN?oc=5",
+   "source": "VOCO News",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-20T14:04:00+00:00"
+  },
+  {
+   "id": 196,
+   "title": "MLB／李政厚、金慧成等4名旅美韓籍球員 有望隨培證英雄來台春訓",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBtRWJyRldxTXJ5cG1FekVCTlFWdHZWSlZ3Q1VHUlRWbGVmbzY3aE1SY2tZSTFQUGlQb1lKODU0aXk3bHhWQ2ItUkt4eXVyQVU1cjJuVm0yekUwdVBQS2xJX181MWZFdTlqc2RMQ09iUHZWa0c4UDZn?oc=5",
+   "source": "VOCO News",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-19T06:30:05+00:00"
+  },
+  {
+   "id": 197,
+   "title": "MLB／台灣旅外新星又+1！美媒傳太空人簽下穀保強投羅于晏",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mdkphZVFkdGNzN0xJYW1RUlZVWGNrYUxoRE5oQTFDc3ZBanotckJBWk9fSFFEVG1RRWVBcGRvR3BTeFp4YWY5bGNKbktCaU5m0gFWQVVfeXFMTzJ6NGo1LUlyaFhRSVVZa0dzUXJpOUxwbUNTWEl0eGJpLUhtcnhUd0M3YTIwSEk1NFlWdVNuUlgzQXhka0RxbE5yTWE2dW40SEJFZ0I0SFE?oc=5",
+   "source": "聯合報",
+   "tier": 3,
+   "region_hint": "overseas",
+   "published": "2026-12-20T03:45:31+00:00"
+  },
+  {
+   "id": 198,
+   "title": "MLB》炸了！19歲新星空降大聯盟！鄧愷威迎來台灣隊友...",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QVWZRRnNVQmFreFhXdnZGVWgtaXFzdXc3VmxHZWhtanFkTmZvd2NRRGN2U2pOeDdjQ1QxZ2ZRckdkaDNnVUI1WFNROUZGQVVQbXZGRlBBZw?oc=5",
+   "source": "Basketball top5",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-20T08:03:00+00:00"
+  },
+  {
+   "id": 199,
+   "title": "慟！曾締造「完全打擊」成就 大聯盟內野手名將心臟病發離世",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGbzlNUXBPWlAzRy1hX043cnJqVDczOW9FdWtteWVPWlhhcjBKaGtsdEJjMmU1UnlXVjNHV1B3bjR6dVFxZW54SGxzY21pa19N?oc=5",
+   "source": "TVBS",
+   "tier": 3,
+   "region_hint": "overseas",
+   "published": "2026-12-20T02:19:00+00:00"
+  },
+  {
+   "id": 200,
+   "title": "MLB(影)／大聯盟台灣新勢力！藍鳥簽三位新星 球探之子簽約金最高破1300萬",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vMlZfUlhzZGgtWGNfQl9ySDVrX0luVFQtWEhScURaYk5wM2pIZ1FSVHlhZGdmS0s4bnI3bE5ibTNPd3R4NnlYbXNhRmtPVXRIQ19weGVnWQ?oc=5",
+   "source": "四季線上4gTV",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-18T04:50:36+00:00"
+  },
+  {
+   "id": 201,
+   "title": "MLB／太空人壓線簽下羅于晏！台灣19歲右投生日當天傳拿25萬美元！",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sU3JKTWprQ1ZBd2VVV3liNmtXY182M0R0c01kVVU4eWJIWi1WM290X2pfV0xKNE5uUERlaUVyQVRQRW5ZQVpNejJlczU?oc=5",
+   "source": "JUKSY 街星",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-20T01:25:45+00:00"
+  },
+  {
+   "id": 202,
+   "title": "從工地逆襲大聯盟！道奇新打教超狂 如今要教大谷翔平",
+   "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOS09haVVqbEp5SzZZbFNYRGhQUEdzYlVHTldCb3JnUmRVZlI3bGl3Y19Kc3ZSbEdHenZVM2N6TmZ0Zy13aDcyUWtjX2QtN29RUGp6aXZ6aWJZZkgwNlE3a2xVM2QyU19haC1wRi1xX2h0ZkhYdkN2TTRuOE1ENFNfWDB1VUZOU20zeF9wTHNQWkU1OVJqUk51YnhDM3BOSmF1X08wems4bnVoUUxmNUlXMEhjZU9CS1pTZFBmeEhkYU0wVlR0RDlfcFRjMHhVN0NSaF9LdVhfdzl5Z3laaE5fQ2x0UXJPRFdmUktfdzJ2Z1ExbzJQcjdhTW5iNUc2ZlBwclRQOEhkN0J6UXdmbEZDVjQzLXV5VS14ZXowWWZ5a3RlbWJicFU2U2JablVXYnVkVktwZVhQamFqcm1JcERuOVRPQTJSS1lsQU9qT2FOV1FlTzh3VzUzVkd1c1Q2ZnpMeG5GQ21EaTI2UQ?oc=5",
+   "source": "Yahoo奇摩新聞",
+   "tier": 3,
+   "region_hint": "overseas",
+   "published": "2026-12-19T03:15:13+00:00"
+  },
+  {
+   "id": 203,
+   "title": "討論牆 | 大聯盟封館爽到台灣？李政厚、金慧成等4球星有望來台",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wTUMycFV1RzhheGx0dk4wWUk5THFNMXhTNmVlVHM3U3ZUdTRjc1JMczBaSGV3UTdZR3B4QmxsQ0poZGFyU0hsVTgzZWUxZnVfSDRJVzV6ZU9iQ3ZsbTBFOTJpcVA?oc=5",
+   "source": "LINE TODAY",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-19T08:01:39+00:00"
+  },
+  {
+   "id": 204,
+   "title": "MLB》官宣！升上大聯盟！20歲台灣外野手柯敬賢...",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1ZWF1ZnBzenNDVVR3dUY2N1ZVYWxKNDJKMGYzMWprb3U1elF0STN0MHRYdFRlUGhFVzBHTUJZUEpPdUZCdmxPUW95Zkc4Rk5wY3hzUXpkWQ?oc=5",
+   "source": "Basketball top5",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-19T10:54:39+00:00"
+  },
+  {
+   "id": 205,
+   "title": "日職》織田翔希暫緩大聯盟夢加盟巨人 松井秀喜交付傳奇「55號」",
+   "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQUkp4anpzaHNTWm9pdGdkMkgwRmhWRk00eGd3dUpDamc5NkNGSnhTeW5qaVJ0dzhPYUk5TUlUZ1NURHExYlJZUGNDeTFXZVpQdTJvZk1BcS03ZXUyd25IT2NtQ1JmZXRiTlhTR0RmR3RHTEowdDc0aEVsNkFsTmtjdXdXeXByTWRkcW1aX0xTbmlabGpYTDhMOVRMdVlSbG1lM2FUQ1IwaVlsOWZQb1VjOVZpWnNUMURDeEZhNWNXVlp1VDUxVTFiR19NSlpKajl1T190STVPT3J4NkdDQ1NIRlpCT3dBRWN3dmlSanRmaWdEdVBqMTdRZzVnelA0M0NmVWlhUHBZU1d2N2Z5bGpCN3R5aXNjVzlReG1QcmhJT3NyTmkyQUJZVk1LdV96R2I3dldhaWtvSGRJMTlJaVBsMFc4REpXeHl3WGlVNmgwU0Rsd1VXcTg0RXUxSXZlRjk0XzlYVUhYZnFIUGZYdDE5bG1pZDEwUjV5N2Z3Ty10MXRHOXEzR1E?oc=5",
+   "source": "Yahoo奇摩新聞",
+   "tier": 3,
+   "region_hint": "overseas",
+   "published": "2026-12-17T04:22:13+00:00"
+  },
+  {
+   "id": 206,
+   "title": "討論牆 | 大聯盟台灣新勢力！藍鳥簽三位新星 球探之子簽約金最高破1300萬",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwdjJsSjBLR1BKU1lMNnlRVGQ1YnR0aTJETzU4LU5lc3NXWTZ3aVVPQ1c1aVY3SzhFVDY4MWJVU0Nya2xiNHFkRklGN0NfM0JOQ0pxd29yRU9jMG8zZUVXMzlvRUc?oc=5",
+   "source": "LINE TODAY",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-17T05:25:13+00:00"
+  },
+  {
+   "id": 207,
+   "title": "韓職(影)／台灣強投豪打有望聯手？韓媒曝韓華鷹補強目標鎖定「費仔」",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hbUVFYjU1dTRwcFM2NlZ2Q1RPWVRZYXBjVEZHU2NGdEdZS0ZNc2c5RjBnMExNVTRMZ245WUdqa3V0SmpiR29yT0pFMno0S3JjODYzYUVWa1ZqRWtQeU1xMW4yYw?oc=5",
+   "source": "民視運動網",
+   "tier": 4,
+   "region_hint": "overseas",
+   "published": "2026-12-18T04:12:00+00:00"
+  },
+  {
+   "id": 208,
+   "title": "世界冠軍搖籃再掀棒球熱潮！第29屆諸羅山盃 258隊齊聚嘉市",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ET1BwQjFiYlZWZFBsejE2bmJHSVZ3S2pSbU1SaVhwVThRYVNoYkUtNnBpSHYyRm5SNVQwT0REWGFKUWtZaThyeXg2Z2dQVEZaemVWUVR3?oc=5",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-18T10:20:13+00:00"
+  },
+  {
+   "id": 209,
+   "title": "東華大學體育與運動科學系116級畢業專題成果展圓滿落幕",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DSExKNC00LWo4djJiUHB4NGNaYTRhejFpaWd5bWtCLThObHoya1ZYUXN4ak5GTnBxbjN2TjVZd1NOeTBWczBySmtzU1JuS3FmQ3k5eFBn?oc=5",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-17T08:46:03+00:00"
+  },
+  {
+   "id": 210,
+   "title": "開南結盟東日本國際大學 打造雙聯學位新契機",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxREZRMjE3MjNaeG4tQ01tVXZLdHpuc0x0eFNtZFlibWpCdk1lYTJqT2pGV21sMHl0OFZtTS1VOG1ZMW1oOUl3TzRNcmNrSmUwd1NOWkN3?oc=5",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-18T07:30:17+00:00"
+  },
+  {
+   "id": 211,
+   "title": "延續KANO情誼 嘉義市與愛媛縣深化體育文化交流共譜友誼新篇章",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0am41blVPMDRhMjE2NDlHZG9jTjBVQnpPdjVlalllUTZyd2hibXlmZ3p5OHkzQVpSRGc2c3o4TXZKN1pjdkxHUUxGeXpEX2M4X1VwNWxn?oc=5",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-18T08:13:48+00:00"
+  },
+  {
+   "id": 212,
+   "title": "南華大學國武術隊再創佳績 勇奪全國大專國術錦標賽11金1銀",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIY0dTN2toSlJpd2JuaHVjdDVQVTliTlQyZ0hnUTV2M1ppbEF1S1dUVWlkQXRhazRKWmljUmhyd3F3VkZDSU93MnlKMDVBYjJNLW9GTXV3?oc=5",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-17T10:13:44+00:00"
+  },
+  {
+   "id": 213,
+   "title": "連結大馬優質生源 花師教育學院展現五系特色、深化臺馬交流管道",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zZDUtQTF1UlZ3aHJpUlpfemNIY0IzTlBucEpaVHJwUWxDM2JQWW5SQkJ2T2VtcWkxdHhvRUttamNYMGJKbVI5RHBFVVUtUEdfblotbWp3?oc=5",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-18T08:16:04+00:00"
+  },
+  {
+   "id": 214,
+   "title": "嘉市管樂節邁入34年 國際團隊齊聚共迎2027亞太管樂節暨年會",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NV2Fnc1EwNFZxbnYyRDRrSXBzeWR5V3VLTHZ6Q0dGSTNwTEhfZlk0M1lnX0pNdjUxUnVjcExOekhTUmRDUTRLdWJlTEZKYjhEUFNTb2lR?oc=5",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-19T01:22:06+00:00"
+  },
+  {
+   "id": 215,
+   "title": "送給青年世代的禮物！臺東首座極限運動公園將啟用",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yQWVuU000VllHRXJrTTZtamllVFpneXdvdDV1VUk4ZXFoY3RTcTZ3Si0ta1lCZFc3ZTV1U1lBWHloaHRQa21jN1BWOWpMNUU3ZGh1dWFn?oc=5",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-19T08:23:45+00:00"
+  },
+  {
+   "id": 216,
+   "title": "從金門到緬甸、從學童到長者 臺師大社會實踐博覽會囊括4項殊榮",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UdjlfRWd1WHpaT0lsZ3JaQ2R5ai1qQlQtR00ta19RSTdnaEswZHNPSzRZS1g4S3BESXBKZ3FRMDRKSnRzVmFGQkgySjhhZno0NUl5TmZR?oc=5",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-17T08:56:16+00:00"
+  },
+  {
+   "id": 217,
+   "title": "嘉市忠孝博東路口本月28日23時至翌晨6時刨鋪 請用路人改道",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PX1BhVmV2UXNrRHJOOERZOEdPNDNGYngwUzhmalhoV1ZGS19QWWRVZG0yWHAxQ1dCNlFEeWZqS0ZESjhvR0hsOXB3WmM3UXJUMzZmdDFB?oc=5",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-18T10:05:08+00:00"
+  },
+  {
+   "id": 218,
+   "title": "「學姐」黃敏惠市長表揚6傑出校友 同慶嘉義國中93週年校慶",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kWDRSSW9EdWk5YUtoc0lXLXoyTUJXNGFwdmR1STZzdXRISzIyYWtTZjgyUVBULXdtZEI5TFNqTmJMSTV6VGh1SW9FMW9FYndzVUpWcjhR?oc=5",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-18T07:33:30+00:00"
+  },
+  {
+   "id": 219,
+   "title": "東海學生團隊奪U-start績優獲80萬創業資金 打造視障生專屬教具推動運動平權",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3VFpWQXU5YWFTNllwUzdXNWZYS19rZFk3Q3ZpN1FacHF1R24tTjJZZ0hNTlM3bUZLR2k5MUtXTTN1d2Y5OUNkM29OaWVSblNVc3ZSVmhn?oc=5",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-18T07:04:10+00:00"
+  },
+  {
+   "id": 220,
+   "title": "97歲阿嬤來了！3,500爺奶齊健行 日行6,500步換好禮",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sWFVhNTBEeEZWempLY044NVcwUEpJSXU3bGxSNHN0Q29Wa205NmpoR1hpbGtQRDdYUXVxcWhCSnRRM01hX0tQTXV3ZHhEZzZmc1pwMXp3?oc=5",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-19T04:31:43+00:00"
+  },
+  {
+   "id": 221,
+   "title": "LLB少棒選拔賽116年3月登場力拚前進威廉波特資格| 運動",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uZ1JRVlA1VkhhMVo1ZzZBQjg0RGRFU05jS2FBajlDbW1WaG1JVTczVEtuajQ0WlJhbHY1dVJZckNSdm1aY3RSVENBQXhsdzU0eUNwN0xkMk40S0Y4SmZF?oc=5",
+   "source": "中央社",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T09:30:00+00:00"
+  },
+  {
+   "id": 222,
+   "title": "Source: Cowboys' George Pickens benched for 1st series for disciplinary reasons",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU3R5bXJTQ0Q3dkhLN3dEbEkwbTBTR1JmM0tYV3EteWNacUs3TkRSRzFiME5qcDFSbjVhYTZ4dWlnOFZMWTd6TlhoazJleFJhRFZsRW1Zb21ScDJFVkp1XzdPOTNGWkduUVVMRUw0TXp0ZGZCTXhXVmd6dWpXZnJfVlRPdDZhUUpiLVVLMzQ1bkdjV3FoWDhN?oc=5",
+   "source": "ESPN",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T22:04:00+00:00"
+  },
+  {
+   "id": 223,
+   "title": "Bears expected to bring back C.J. Gardner-Johnson, coach Ben Johnson says",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWmExZzhRTWgyWkQ4bHFYZHpfc05pTDRDTTd4NG5uWF9qRHRHWF9Eal9GeU1qSjdjQ295LVY2Y0ZmSEhOSmhKendIOFl5WGdIRXctc3pjNmtBYlZieDRMNUNvR01GSllRSHY0eHlDYURkenFnOUN0MHpwT0tQaHBHSDNfNTQ4YlBORmFzZXVudGxxdlE?oc=5",
+   "source": "ESPN",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T21:44:00+00:00"
+  },
+  {
+   "id": 224,
+   "title": "Giants' rare rally puts them on verge of NFC East title",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVTZVcFZVaFJ6RGdMTFpxSnVjR1dNb3g5MWlweGZaZ2dxR0Zha3doX2YtVXFnZm9sOUhVa21tQmt6NVlJVU1SSFZMeXhTZUpnTVhiMVZQaURwX2RIbGJXVzQ1eUJ3YWZxZl9Ja2xzZTVCMFIxUFNJWFgzSUpBa1ZJS2xyM09wc1F0ek9FbWg1RlNPZw?oc=5",
+   "source": "ESPN",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T23:15:00+00:00"
+  },
+  {
+   "id": 225,
+   "title": "Source: 76ers' Joel Embiid (ankle) to be reevaluated in 1 week",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZzlGZU9CdWRIUHRKOEk4OGlnNE1LaTlhV1JEY1Z5ZUdKcEM0dDFxTVhvamQtQ1R2OThKS3JiV3VEYkhkaEtGN1hVWnhNV0pMV3N6b2piSXhoOGpMMVFBc1hoUHI0WEozZjNod0hlOWJOd0FFR1BpNzN1RkFpNVlOZFA0MUxwNTNXenQ4NF80Ql9lbEVZ?oc=5",
+   "source": "ESPN",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T22:01:00+00:00"
+  },
+  {
+   "id": 226,
+   "title": "Sources: Eagles' Joe Milton III has high ankle sprain, rest of season in jeopardy",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZkNtWjRoejhTZ2pJSV85NDM2ZDdPSGlkMkFIYTNSNV84TFhQbHRGU01NdGRiNnNBdXZyVWN6dm5mc0c2SFE0VkdBODNfUW93bl9CaVN6OGZ6Zm1hTlZtbVdDeUxBVmdWZ3N1MUdueXdRZkxjMGdsejJhYUdEZXNsLTBKOTVoMTVDUUt6MDIzVVBfUTZlQ01v?oc=5",
+   "source": "ESPN",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T23:19:00+00:00"
+  },
+  {
+   "id": 227,
+   "title": "Ipswich sack Gary O'Neil as Premier League relegation fears increase",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTWpadmx6MlRQbVdadzNGRjNKMXpyTDdmME41VkZGbXlNcDJjd3h6OVNGRW52a2w0Z3cwa0dDcjc0Q1FYR1JaSHIzZDBmSlQtbDNSNks3OFUwMzBCWTR0U3liRTVPNmk0cElBbUFMemYzbHVhaF9uc2s4WTZibDdOVUdINE1kVnZYUlY2M0MxZw?oc=5",
+   "source": "ESPN",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T20:06:00+00:00"
+  },
+  {
+   "id": 228,
+   "title": "Falcons stun Commanders despite London, Robinson being sidelined with injuries",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ1JkbGdnNWl3MU1YNlZfTVA3RzZ4ZUNkZEdHMWhFU1BEallHaW9fMWptSnRjQjBlWllfU3V0X3JZMEcwZnE1RzV1YkFzbms0S0xicWtMUUVoenFMWlcwWlJZX2Y4blZnQXRtMjhoX1Q5MXlvRFhvUGFrRUdDR0hIWFlsSjFiM2EzV3BuMHhEOUduNTFQeC1lZm1TRldjTkU?oc=5",
+   "source": "ESPN",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T19:10:00+00:00"
+  },
+  {
+   "id": 229,
+   "title": "Panthers 45-20 Bengals (Dec 20, 2026) Game Recap",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBObjB3aWgyMWZCa2kwTjlycGUwMmZwMl9JTVlIdlVsVF91cUpjaVVSUEFwTmpWZjRjeGx5R09ZN0JaUzZLUm5DMlMzMTc0RHFNbDhob3d6VmJ1Zm8?oc=5",
+   "source": "ESPN",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T21:33:45+00:00"
+  },
+  {
+   "id": 230,
+   "title": "Houston 81-70 Florida State (Dec 20, 2026) Final Score",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZVS1SeU83RlUwTHZwaFRUUHFkelczV0ZKQU4xVVMteldGUWN0Sk16VXU4ZU44OGU3c0NsVUVvNVdXLU5iTXpTWnFBeEY5WEx0UXhDRHBNY2Q2ekMwN2ctWjlucUF2QzJFR2ZQQ0NyXzFUTEo1?oc=5",
+   "source": "ESPN",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T19:51:28+00:00"
+  },
+  {
+   "id": 231,
+   "title": "Arsenal 3-2 Man Utd (20 Dec, 2026) Final Score",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONXk0U1pmTHYxMkVnRXQyeXc0dG9aazRRZnliM3dSMnJiOTA1bk5oUjVJdUlzellnNGFYQXQ1RTVxYUJLZkg3RWt1UEtpUklmZEVERVp5Q190SHh6Vy1Reld6LUc4UHBQZFJUbXllQnlld1lGS29NckFYTWVUMEVuSDl4enRqSFJmMExR?oc=5",
+   "source": "ESPN",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T17:21:01+00:00"
+  },
+  {
+   "id": 232,
+   "title": "Magic's Bitadze out for season with ruptured pectoral tendon",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM0Z5ckI4VG5xQlZuMHYxX2kyelVxX3d3TEVQMTExYXY0VVJLd3ZRaGZwVDQwX2M4ODJNeUVYU1FZeDIwTnNMNTNZZkFmRE9nQzRCdFJLMU9mTENIdVdzU0t6SlN5RFViMW0xU2d1bzR1UXpKLWRfWFpQUnZYRUR6c1NMbktxT1RXS0NpTUZsOENQRHho?oc=5",
+   "source": "ESPN",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T20:21:00+00:00"
+  },
+  {
+   "id": 233,
+   "title": "Sources: Angels significantly pare down candidate list for head of baseball ops",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSThna2hkbUJNYWpPUmFKc2QwMEVseUZRS09ESWlEU0Nlb21oVnQ0UklyUjVfYTdvSWtoZndvejVDQjNLajYtaGNaMjFZeDZibjRldGdGWjVNRU1mREVLSWVMOFJhNXBvZzNCQ2hnbFZGVVp6WVNCQ0loTmVBTEZ4VUdNNW0xeG5JRGRuQmY5VEM1UGpnSERQZkh2eGdQUQ?oc=5",
+   "source": "ESPN",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T18:03:00+00:00"
+  },
+  {
+   "id": 234,
+   "title": "Bruno Fernandes: Relegation 'won't happen' to Man United",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObktKenZxWHNXbHV4eHU3TEItekpQV1d5d0hYMlJHT2x4Tkk2czhUNHRkX2FJQ0lwVFJBdnRIMzgxX2FxalBfY29JQl9YTkFMeDEyNy1GYWhEX1FyTExSVHl1cjVIMUFic3cxdVBmazNTVkhXNkJzcEUxYk1QSG94WlBSLVVSdVB4Q0FsU0lR?oc=5",
+   "source": "ESPN",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T19:26:00+00:00"
+  },
+  {
+   "id": 235,
+   "title": "Grizzlies rookie Boozer on verge of return from ankle injury",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc0VqQ2gzRVFERE0yX0RKcDhKWEhSOGVTMExwUHUzZXFEUnhpaWUyQ2N1NEw1dUNZM2NWeTZqbmtmOWlJRVpEaDgxSms0d1VXcWR2OS1HaTBjQkNvU0RPZHhYODNuZWZaTE4tdTBGVXNWY2VBT3NMMkc4QXhBM0d2QUJvSU11M3FjQkkxLWdTNklCZHJDSFhTejhB?oc=5",
+   "source": "ESPN",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T20:49:00+00:00"
+  },
+  {
+   "id": 236,
+   "title": "Man United bottom of Premier League at Christmas, relegation fear intensifies",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdzVfQnpERTg2Uk1nTE9Sbkhpb0MtdnhMQ0d5eEE0Ymg0NnNROUdyYXpVc2hHbTFOaU1oY2dPUTgwU0QwS1F3YlNIS2RzUWVyRnRZYW1EaEJHbEJyNDlLQ1htZXdfQjEzWVgyTHEtVGZsNG9oeEJfWGxsOEZVN2phQmlfd1ZmWUQ4TUFneTJ0S25vTnpTcUtwZkUyYllkZw?oc=5",
+   "source": "ESPN",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T18:26:00+00:00"
+  },
+  {
+   "id": 237,
+   "title": "US Senate sends college sports overhaul to Trump",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcnRwVGZpd0YxZ3dJNm5Td2RtSE5KV3VwR3ZoTmRUT05fRW1YZW92d1lFZUJEZUdOODhaanl3NmhaME1lXzZmNm13NnJDUmEzNkpRQjRGQXQxVW1veS1Ja3Jjc0hsbWRuNWpWb0NlSElYbVNRQXAxRFhtcXVMUU1VeE55QTVOWUJQYzlCT2pvMFJxMFg0?oc=5",
+   "source": "Reuters",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T17:43:22+00:00"
+  },
+  {
+   "id": 238,
+   "title": "Countries barring Russian athletes should lose right to host events, says sports minister",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcFEwalo0U0JUVXkwaUJNaV9fb2diNzMyQTEzYWlraVAyV3pvSkI5azhNSTR2SUIyekRmcDllNFZhcG1NelVQaWszMDN5Qk4zU2xxUF9wSm11S0Q3bWpyd0VTREM5T3ZGdUZNY1pON3BJNW5OZWM0ZEdCc0UwSWtHdnZQNXl0UUE3VXJzelpUVWs1UEFJRFo5VXJSM3MySVo1NF9BMDN1d3REeUswa3lyMHBOa2Q4YlViQU9RWnJ6X0Z3NWlxSVFIeA?oc=5",
+   "source": "Reuters",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-18T12:18:19+00:00"
+  },
+  {
+   "id": 239,
+   "title": "NBA plans first-ever games in Doha",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44QlFtYzJIa0h1ZVFZdTJ1cFNpNzhJczBVNEI0elk1b2RSUzR3UkQ2NEtoQmIya1dmc1N6SElWRzRWSG5LSzVtLXVDeGhoZ2hxTkt4RENycTI5UVFxVHlGSHB4SlpBb2lzbVp0OUF1amhBREM2c0pGMjdvYTBWY2s?oc=5",
+   "source": "Reuters",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-17T18:24:49+00:00"
+  },
+  {
+   "id": 240,
+   "title": "Report: WTA laying off employees as losses mount",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRG1UeVRtcEZpNDhHWmxqT3pjNXoxQWdjNjdMakpNMGRrb09Nc2tHOUd2RFdSN09yS05tN2pORHE5VzhFX1FvSWZqNWx5RERCQ3FjN01IMmhtazlxZk5IZzFtU2lmaGxtN0N2R3o5TlJKMXFUb1ViS0V4UmxsTGNieVpvZHUzaVJoT0ZRSkl6VE40TXRUNlJZQW14M2wyTEw1?oc=5",
+   "source": "Reuters",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-17T23:45:55+00:00"
+  },
+  {
+   "id": 241,
+   "title": "Water polo-Russia thrown out of women's World Cup event after EU sanctions",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWGRZNGR6V3dDSFlGWndIdGZHUnBzRFhTSEtCY0s2dDBLcFR3VGtRRVJHem11WGxXZFFsQ3ZUVFktUjIwT2loY3llMHAzVWlGUld5V3BwRUc0OFZDekNNSlBBRkJ3UXEzQkFxM05DbjVDNms5RTVLMXFDS0pobXd1RDlPX1NQWlNtX2NtSmExNnVxY3M4a0tMZlVPSEJLNDBhRUtrZnZpLXhnSlhpb3JyMGNHRQ?oc=5",
+   "source": "Reuters",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-18T13:22:47+00:00"
+  },
+  {
+   "id": 242,
+   "title": "Antti Niemi, who helped Blackhawks end Cup drought, dies",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPODhwaGhCaHVwZGpOd2ZYM0JoZ3JWNzJYMWN0TFY3WnZhblF5RjVtSFFCMWJJR2lZdE53Z1g2OHljSjBDZ1l2TEJ3SUZlalN5WTM3cTlWTXdVRkNqMEI3Z29UV3VSTDdKSEJNV1B2R0dIMkhiUjc0MmdaX2djcnA4X0pKMDI2MU51czBkQWpnbTN2WlB6U0hiWFRfNEZvMm15WTBNdQ?oc=5",
+   "source": "Reuters",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T17:33:18+00:00"
+  },
+  {
+   "id": 243,
+   "title": "Picklum wins back-to-back surfing world titles, Medina claims his fourth",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNTdfQU0ydHNjVE5yMUJLZDFRTTdCM3NXS0RPSTJ0WER1c1BRTnFJQ2VTMHB2N3daa055ZGFwR3ZTaFAtS1BES2hISEdrSXNzOTBTY2hiOEw4aUF0Wm5DOVFxRkxiNUZBSzRtLU9pYldOa3VyeUxKVWsyelZtaDlxTTlJem5ncXVCNGNtMno4djNlT2VsVFRpb05TLVEwb3c?oc=5",
+   "source": "Reuters",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T14:20:40+00:00"
+  },
+  {
+   "id": 244,
+   "title": "Nike misses sales estimates as record China slump clouds Hill's turnaround",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaWJ2cms3SUc0REhHNlZsX0Q1OEswTGtXOURJa3M0dUI3YUFpYXcxMjhuUHUxSjRRVXBIdHpvTVpSbUw1dkFFWlB4c1plYzJhY0UwWkJkQ196bFN2RVl3ZjFIYVF4NXpEWTVkMkRaWV9rd0I0ZEtub3AyV1c0bjgxeVdONjR5U3VSX0pTLVhhSjRKSW5yR3VETThLRklYM3lNZ1R0Zlgzd3BjOTNWTFhHSHV5NXY2UzVmUjAwMU5jSnhKZENoZFUtRG1VVkk?oc=5",
+   "source": "Reuters",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-17T23:44:40+00:00"
+  },
+  {
+   "id": 245,
+   "title": "Italy's Berrettini withdraws from Australian Open",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaDZqVGp5MVphU2szSHptaHU3NlJheVVQUENkQmFKRFE5djVObWRPc01KOEdfRHNvb04zNzZhZ190bDJDYTk2Z3Fab0ZTTXlMNVVjcG5yT1hwSWJ0Q1BnNHZYNGJMMy04dmhLWldEV2plOF9DeTdhQzJlVHB1MENCd2J6c3B3R3VYVkFadlIzeF8yNUdGSzVaWA?oc=5",
+   "source": "Reuters",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-18T12:23:44+00:00"
+  },
+  {
+   "id": 246,
+   "title": "Netflix wins US rights for 2030 and 2034 World Cup, FIFA confirms",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYjBDX0JsN0w0aXZtbXlsSmcwTXQtSkpTbEZCd2lCYmJ5enQwT3BaSE5SeWRMVjIzWkxoTXJrUGF1SDdoQnJ3Q1lheXZ6MlZSQmJ1NGhDdFd3am1PcTRtSkNfLThkVXQydEhnaGZQUE83VXZ0SW1tZDlsaWhhSGFOc2VKbHFmTFY5VDNSMGswdWNJMkdfNF9taG9BM0xNWUhoU2JXbmNQempjZw?oc=5",
+   "source": "Reuters",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-17T22:07:29+00:00"
+  },
+  {
+   "id": 247,
+   "title": "Whitecaps defeat Revolution to capture first MLS Cup title",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVENXaHVidW1IcWpkY2I5ZjdJWXFHZ21vQ0gtZ0k4bmJSQXJ3UktNQ3dtUjhTaTZDTV9XQWtBRjB1bURMNVZRSlQ0cVhfR3d2TjNIN2hJSzg2c2haZWY4bVlHTWR4VmZ5cEhUNHNNU1M2aVdUaE5aTTJlNk8xekFvTDFkVWh0cTY2a1F1a1VYTXhNeDZwUW9MdmNTdE5TT1pwT0JEMjRCNXE?oc=5",
+   "source": "Reuters",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-19T08:27:25+00:00"
+  },
+  {
+   "id": 248,
+   "title": "Morocco fails in bid to challenge CAS arbitrator's impartiality in AFCON title dispute",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbF9hZU1XbU9MXzAzUm16ZlRlTGxWdU9FZmpkQk95eDZ3cHBUQWgyNHBld25Ub0JtcmVDRk01TzlzRmdkZGpMOVZtb01sOGJpVXRIRG03Qk5VLXk5UHNWSUNiaUlTVUJyRHpQTnJRWWM4eWdoRTN0Wm9rLXVvSjdSeHFiVGZ5ZjBiLTRndnhNdG8wZHRiX29yU3RZOTJlZXBxclVJQmNoMk54YVQwRHpsM3dXMnB6ZVl0TjM1dUc0WkNZdEwt?oc=5",
+   "source": "Reuters",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-17T11:49:50+00:00"
+  },
+  {
+   "id": 249,
+   "title": "Excellent England build commanding lead after day two at The Wanderers",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObnYzTDVQSGR1UjQ1djN0ZVpmTkFYN2hNUE43NjhSMmRPTjJNR3A5aVMzV0hQU2VNTmFBaGFKeXh5eGJlbS1EWjNDTUFBUnpwQVVocWg1VHA2NGtTazFwcUZkUzV0YzMtRWtOcTBlSGFQSlVXang2NE16RTRPUjlXczR1bjFYNzRvLUxQejJJdVB2dnA3UmpaV3JiUU5KT0ZwdndTNHNVdw?oc=5",
+   "source": "Reuters",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-18T15:58:49+00:00"
+  },
+  {
+   "id": 250,
+   "title": "Raptors' Leonard has knee surgery, expected back before end of NBA season",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMGFnYU5KMTFhVG01ZVNqb051dVdrTmNST0dzbFBmMnpzVU9GQzl0ZkVoaUNqaWQ2bS03aUtwZEtpRmowQjkyT2FuZGpqQkpIb2M1ZDBDRGdtQ0QtRXZSeER6UThQYzlTZ3ZPMlozQWNvTHJPVWtrUGYxWE1mUnUyYTVCZlRMOUZpUXNZeHZIUm1HYVhHNVJ5Mk9HYTNZb3d1RDhxaGdqel84OTA?oc=5",
+   "source": "Reuters",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-17T22:11:19+00:00"
+  },
+  {
+   "id": 251,
+   "title": "Bucky Irving dismisses notion of CTE, says 'I'm not a football player no more'",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc1FlR2Y5VjM1cGpyTk5CZnNxQ3RIWXBFcTc3S1ZmWWJ4emwxTEJYblhHVjNlc2xhTmVVUks1Tk92blJzb0RibG5pTFRGeEQ5LXdLenZxVXl0VHdINktKYjZhVlphVVJxZ2xZMldVd1BMMW5LSzVGd0EyZHNNQUNNc3JMOFJnbVFEX1o0Y1M0Vk4tX0pXcmZleVliSE5Vb1F5aU1YSmhDSkhIU1dsN0tuNFVDNFhsNWls?oc=5",
+   "source": "Reuters",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-17T20:25:34+00:00"
+  },
+  {
+   "id": 252,
+   "title": "Manchester United in last place in the Premier League after losing 3-2 to leader Arsenal",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ1ZEWUJvMURDZ1c3TnNFTWhKeTVNU21hZF9tRkliWjZBX1lKem82RXM1ZFJ3a2R2WHI0U0JKZWgtUmhvZlJ4SjFOZXZ4RlZ6WnVMWHNxYUMwTFctLTI1SU5ZWFE1ZmdIVnktSWd1VzFJLVZQY1J1aEVUQnFveElXS3RpZS1hX1NrVmxOM0VLTXNXd3AxdTFtbw?oc=5",
+   "source": "AP",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T21:00:00+00:00"
+  },
+  {
+   "id": 253,
+   "title": "Antti Niemi, first Finland-born goalie to win the Stanley Cup, dies at 43 in home accident",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTHpUWDlib2tiNmhwNUVJdVpfLUktSTJ1ZTVtWnE4N1BtYXJOOWVZcTZhelZKYWdIQnZKejhDRGtpQ2VYN1N2ZzFmSzBuME9MR1otRVB5aHVJS3FYcHZCdm45OFVTOHVIVzNob21HRDJfa2pzaUJieDYzcmRBdXZPWFVyX0tmeXVYRlVjRFdTb044c3pRYXFwcGhTYVNjN1RU?oc=5",
+   "source": "AP",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T17:53:00+00:00"
+  },
+  {
+   "id": 254,
+   "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSlFZanBLeDFOQWZrQVF5Z2xaN0U2dVBTU1hSU2lPVFdtMFRsdmttZUhqcDNadG5WN09HMlpiS2tpS1dCTGJDTEFXUDZaLXo1V2hmMjZaeWdDaFBFNjlHd2lmVUF1VzlraFpvZHl2STY4TkNHNEUtUm9hRGtPMGVQcVUzdkt3UEFtMTlfZkE5LU9ZLVRaSm5rNVgzY3pQYUxnREx3eWln?oc=5",
+   "source": "AP",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T08:34:00+00:00"
+  },
+  {
+   "id": 255,
+   "title": "Mensah and Miami survive, top Castellanos and Texas Tech 35-33 in 2OT CFP classic",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTWVmTDNrUzlfWWZBT2UzdE03Y2NuLUxaeXRLMnZadTFGZGppUEpoS0Nvclp0aVRXRmwwTEJRVmJfcXRZNWJYZWo3UU9VZlpFQXJRYzFBTTNnNTNjd1g0aFRfM0k2elpUajE2UnhRaFBVQ3ZkUERDRTc5MHpUZXZWeVZwVzZWNjQ3OWR1Wk5iNA?oc=5",
+   "source": "AP",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T06:00:00+00:00"
+  },
+  {
+   "id": 256,
+   "title": "Bucks fined $15M, lose 2 first-round picks and GM Horst is suspended for salary cap circumvention",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPanBaUDVXZy0zbUgwZDRuTWxla2NpOHphUFZLcDNtMEVicngzeUxnRk9ZTWFUVkx1Qm44MHExS3NHSlYtX011X1FwNzF5NG43cDE1aVFPTHNQSFMzdXdUd3R4WmFsMVNLbThjV1FwVzA0MXFzci1jMXZqcHVNSkIyWA?oc=5",
+   "source": "AP",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T02:59:00+00:00"
+  },
+  {
+   "id": 257,
+   "title": "Josh Allen throws 4 TD passes and Bills clinch AFC East with 34-28 win over Chicago Bears",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONDJUclVfMkFVVlppVDhtN3BqRVVNZHIycHN6VksxWFJ6R1JrZ0lHUUtJYnhtMkEzdktQbHZzanp0bzd5RkplLV9BYk5QVmE0N3I5bUNZaG1FcEhiRWpUV0ZybjN5RHllMEVHSzduMzFWQ1dHWUp2THc5LVJsbGl4eE9DMA?oc=5",
+   "source": "AP",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T15:49:00+00:00"
+  },
+  {
+   "id": 258,
+   "title": "A fumble, a scramble and a score: Iowa’s late twist to topple Tennessee 25-24 in CFP",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNblBWV20zUEZvd2pucExxQUxqNXdfSzFiNzRKeWM1WHFCaXVWTG9xUURCZ2g3WFdHQ19VQnFHTG1kbFV5M29vaXVuUTZRQUx4ekVkVDJ3WFE1MHM1TU01MmFYWV9GcFQwcHk1MTVOMmhoR1puQU1WUG55N1FZRDE3cWlpOGZLU3pzMjNtaQ?oc=5",
+   "source": "AP",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-19T20:57:11+00:00"
+  },
+  {
+   "id": 259,
+   "title": "The 49ers get positive injury news on Evans and Samuel after a win over the Chargers",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZl9YOGNwZFFUN2k2YkRVbHgxR2J2dTZPdEhZMTllc0xURUpXT1Q3eFFXRWpUdEdwLW5VZXRNb3RVeXFrQ2lvaGZKeFBEQ25hekc5bXZrV1BFNkFlbV9LQUxONG1DNzgyR2Etek9WOV8yNGJnZXJQdGlkSVRxVER4UTRyYjFSOEFhLUVoLTBSSHhmVVU?oc=5",
+   "source": "AP",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-18T22:01:00+00:00"
+  },
+  {
+   "id": 260,
+   "title": "Michigan's Jake Dickert says he hopes to be last college football coach to leave team during season",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV2I1eG9aQzVkZFpqMWx6d1ZyU1lQVDdIVGY2Nm1YSHdzRHR3MWl1ckJ4NDV3ZEI2ZHIwNWo2S1ZZcWc4MkFLcU9pRVhlOFdwb0JjZmFFWVdzVk9rODN6ZTN0V3Q1NnV0X21RNXJEV2lOR2xtVnlRd2R6SElIZmJZbU40QnB5emlMSW9MMkt4UHhHcFRpakxWeW5n?oc=5",
+   "source": "AP",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-17T23:20:31+00:00"
+  },
+  {
+   "id": 261,
+   "title": "NFL Scores, News & Stats | Latest Super Bowl News",
+   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5",
+   "source": "AP",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T21:00:32+00:00"
+  },
+  {
+   "id": 262,
+   "title": "'Doomsday' leads a box-office bonanza despite bad reviews as 'Dune' scores with audiences",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTTZpR0kxVnctWU12M3BFcW1BZXVBUGh2S1JJeVVyczV6NklOcWVES01zTHBwaUx1ZGJCb3NGcUt1aFc0YTlvZ1BNekY2cS1wakZVSGVuekpIMVI1d1BpWFg4LW9tZlRFOERheEFRLVAyWXpTcW0wUWVMX3pNbzV6a01CaXNqMVpIdU1ZSFljalNQcHpKVVdXcQ?oc=5",
+   "source": "AP",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T18:55:00+00:00"
+  },
+  {
+   "id": 263,
+   "title": "Faster transfusions could save thousands of crash victims. Drones and refrigerated cars are helping",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMmhLcFQ3SThlLUVqVDlZaEcwWkpMZnRoYmF6QWprUmNMV3hLWVhsajZUUXo1dURKSjhlR0lzZXNsUUdaZWVKMXl2QUQ5MmFCUTY0Nko2SHZFck5OSC1odDhYY3Z2MUxja1lFSGl1UjlhRno5QnFTcm56OXplTGpIMWtQV0tsME9adURuRU82TzhTV1U4VTVsMExYQU50U1FqcVpXM2l4QmdtWm5NTjR4VW1R?oc=5",
+   "source": "AP",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T19:01:00+00:00"
+  },
+  {
+   "id": 264,
+   "title": "Spencer Pratt blames GOP’s ‘old guard’ for midterm losses during Turning Point conference",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNjEybEhkakx6eDkxR19hSVFiRC1CdTJjVkhBMVFOcWJ0ZENUVDBsNzU1dmF1RXpIV29rRnRJNUtiNWdrSFVsVXZ6VGxpcVU2N1hvcV9wc3lISUhzdmZKWlFpTkI3Z3hLZ1ZhS1NWZFlPbk1NRUlwVDRPMWxFSzVBaWRfa2FZN0VXYTA1anNNUndOTkVJRGYyM0xIZkVXeWRsbzJXM0Fud3pVdVB6?oc=5",
+   "source": "AP",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T22:51:00+00:00"
+  },
+  {
+   "id": 265,
+   "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNW5VN3ZqeTdXMGRSVzBwMV94VG55ZVVpWEZJZ3MxajZ1c2NmcjlVOVFzWktCb241Vm5UbXJZREk1aXhidWEwM29GRFAydUlZSVZvQzk3aUhMeklldjNabkZWRWZod1lhTlE2aHdWbF9oQzRxdTBZQVdLQktwdjUzR2dDUWItSlhhQ3FLM3RzUEZGRjVua1NWbnRVc3BYX1o0Y2loS1otVHc?oc=5",
+   "source": "AP",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T19:53:00+00:00"
+  },
+  {
+   "id": 266,
+   "title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGFFd0Z2R2RET1NDakMtOGhmQmZkRWV0TV9nR3hCSDdJLUJZcFBzUkRoSGxCYkhXUHpVTWt6UmkxMTh1enc4dFBfaUxKQ3FLOUlONUF3b0xzMVJwcHdxU00xVTlhd3Y5ME9UNFl5MHBKU0w3WHFUZTAxdHVTQVdXbUxfeFQ2eFZvYjhYbGRMaWo?oc=5",
+   "source": "AP",
+   "tier": 2,
+   "region_hint": "global",
+   "published": "2026-12-20T21:25:42+00:00"
+  }
+ ],
+ "events": [
+  {
+   "item_ids": [
+    0,
+    19,
+    114,
+    127,
+    131,
+    134,
+    140
+   ],
+   "title": "亞洲青年暨青少年射箭賽 中華台北隊奪多面金牌佳績",
+   "sport": "射箭",
+   "region": "taiwan",
+   "date": "2026-12-20",
+   "importance": 4,
+   "is_special": true,
+   "special_reason": "台灣選手歷史性成績",
+   "taiwan_link": true,
+   "why_matters": "",
+   "track": false,
+   "status": "final",
+   "key": "E0",
+   "summary": "在阿拉伯聯合大公國舉行的亞洲青年暨青少年射箭錦標賽，中華台北代表隊屢傳捷報。複合弓U21女子組金牌戰中，陳芳翊在落後下把握對手脫靶失誤，以125比118擊敗印度女將普拉迪普逆轉摘金；風佑築與劉泰宇則在反曲弓U21混雙加射以19比16力退印度奪冠；複合弓U21男團亦以203比194逆轉擊敗印度隊奪金。",
+   "note": "中央社與公視報導相符，比分與獎牌資訊一致。",
+   "key_numbers": [
+    "125:118｜陳芳翊逆轉擊敗印度選手奪U21女單金牌",
+    "203:194｜複合弓U21男團逆轉印度奪金"
+   ],
+   "support": "multi",
+   "notable": true,
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aspt/202612200166.aspx",
+     "tier": 2
+    },
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aspt/202612190159.aspx",
+     "tier": 2
+    },
+    {
+     "name": "公視",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51MDRmQzZRV21wc0lfWEdvYUxQc2tjVDBMM3hndlhlbmc3ZzhrWWwtOXMtYThyZml2VEZTR1B4SWpnWXdwcWxWZnRJa3d1TFk?oc=5",
+     "tier": 2
+    }
+   ],
+   "best_tier": 2,
+   "context": "【中央社】立刻加入 本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解 中央社隱私聲明 。 當您關閉此視窗，代表您同意上述規範。 Your browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan” ? こちらのページは繁体字版です。日本語版 「フォーカス台湾」 に移動しますか。 Focus Taiwan フォーカス台湾 Fokus Taiwan Enfoque en Taiwán 淨零碳排 媒體識讀 好生活 影像空間 客戶頻道 永續願景 支持中央社 Focus Taiwan フォーカス台湾 支持中央社 上一頁 支持中央社 本社簡介 直播 新聞專題 AI淨零 特派看世界 解釋性新聞 新聞圖表 中央社好POD 文化+ 淨零碳排 悅讀閱讀 影音新聞 影像空間 好生活Howlife 永續願景 中央社eBooks Focus Taiwan(英文) フォーカス台湾(日文) Fokus Taiwan(印尼文) Enfoque en Taiwán(西班牙文) 中央社之友 早安世界電子報 美國防授權法案參院受阻 恐65年來首度無法過關 亞青暨亞青少射箭賽 陳芳翊奪複合弓U21女子組金牌 早安世界》台股今年飆近5萬點後急殺 史上最大漲跌點紀錄接連改寫 美股連3紅、台指期夜盤漲842點 台股伺機挑戰4萬點關卡 首頁 / 運動 亞青暨亞青少射箭賽 陳芳翊奪複合弓U21女子組金牌 2026/12/20 23:22 （12/21 07:26 更新） 請同意我們的隱私權規範，才能啟用聽新聞的功能。 陳芳翊20日在亞洲青年暨青少年射箭錦標賽摘下複合弓U21女子組金牌。（圖取自facebook.com/ctaa701） （中央社記者 陳容琛 台北20日電）在阿拉伯聯合大公國舉行的亞洲青年暨青少年射箭錦標賽，名古屋亞運國手陳芳翊今天在複合弓U21女子組金牌戰，以125比118擊敗印度女將普拉迪普，摘下個人金牌。 這次亞洲青年暨青少年射箭錦標賽，名古屋亞運國手風佑築昨天與搭檔劉泰宇攜手勇奪反曲弓U21混雙金牌後，台灣射箭代表隊今天再添2面金牌，其中名古屋亞運國手陳芳翊金牌戰上演驚奇逆轉秀，如願稱霸複合弓U21女子組。 身為名古屋亞運複合弓女團年紀最輕的成員，陳芳翊歷經重大賽事洗禮後，今天在亞洲青年暨青少年射箭錦標賽展現沉穩表現，雖然一度處於落後局面，不過對手關鍵時刻出現致命「脫靶」失誤，讓陳芳翊最後以125比118力退印度女將普拉迪普（Prithika Pradeep），登上頒獎台最高位置。 領軍征戰的中華民國射箭協會秘書長林振賢接受中央社採訪時表示，其實今天的風勢非常不適合複合弓，對選手瞄靶有一定難度，他在看台上觀戰也相當佩服選手的意志力，所幸陳芳翊具備極強求勝慾望，搭配些許的運氣成分，最後成功把握對手失誤機會。 林振賢認為，在不利於射箭的環境下比賽，同時是選手提升經驗的方式，尤其陳芳翊是新生代選手成績較為穩定的，期許她在體能、技術持續成長，加上增進天氣應變能力，「未來絕對大有可為。」 另外，由名古屋亞運銅牌得主顏子翔領軍，搭配林翰霆、高誠恩組成的複合弓U21男團，今天則在金牌戰與強敵印度隊正面交鋒，儘管一開始落後4分，但台灣男團表現漸入佳境，最後以203比194獲勝拿到金牌。（編輯：陳正健）1151220 （圖取自facebook.com/ctaa701） #阿拉伯聯合大公國 #風佑築 #名古屋亞運 延伸閱讀 亞青暨亞青少射箭賽 風佑築劉泰宇反曲弓U21混雙摘金 射箭賽事經費疑慮 運動部預撥款確保選手參賽權益 亞運反曲弓台灣男團列第4種子 湯智鈞個人資格賽排第3 支持中央社 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量 本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。\n【中央社】立刻加入 本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解 中央社隱私聲明 。 當您關閉此視窗，代表您同意上述規範。 Your browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan” ? こちらのページは繁体字版です。日本語版 「フォーカス台湾」 に移動しますか。 Focus Taiwan フォーカス台湾 Fokus Taiwan Enfoque en Taiwán 淨零碳排 媒體識讀 好生活 影像空間 客戶頻道 永續願景 支持中央社 Focus Taiwan フォーカス台湾 支持中央社 上一頁 支持中央社 本社簡介 直播 新聞專題 AI淨零 特派看世界 解釋性新聞 新聞圖表 中央社好POD 文化+ 淨零碳排 悅讀閱讀 影音新聞 影像空間 好生活Howlife 永續願景 中央社eBooks Focus Taiwan(英文) フォーカス台湾(日文) Fokus Taiwan(印尼文) Enfoque en Taiwán(西班牙文) 中央社之友 早安世界電子報 美國防授權法案參院受阻 恐65年來首度無法過關 亞青暨亞青少射箭賽 陳芳翊奪複合弓U21女子組金牌 早安世界》台股今年飆近5萬點後急殺 史上最大漲跌點紀錄接連改寫 美股連3紅、台指期夜盤漲842點 台股伺機挑戰4萬點關卡 首頁 / 運動 亞青暨亞青少射箭賽 風佑築劉泰宇反曲弓U21混雙摘金 2026/12/19 18:37 （12/19 19:20 更新） 請同意我們的隱私權規範，才能啟用聽新聞的功能。 2026亞洲青年射箭錦標賽在阿拉伯聯合大公國舉行，名古屋亞運國手風佑築（右）19日與搭檔劉泰宇（左）在反曲弓U21混雙金牌戰順利搶勝奪金。（中華民國射箭協會提供）中央社記者陳容琛傳真 115年12月19日 （中央社記者 陳容琛 台北19日電）在阿拉伯聯合大公國舉行的亞洲青年暨青少年射箭錦標賽，名古屋亞運國手風佑築今天與搭檔劉泰宇挺過加射考驗，如願摘下反曲弓U21混雙金牌，更締造連兩屆混雙奪金紀錄。 2026亞洲青年暨青少年射箭錦標賽，台灣代表隊共有2組混雙挺進金牌戰，其中名古屋亞運國手風佑築今天與搭檔劉泰宇面對強敵印度隊，雙方前4回合戰成4比4平手，所幸進入關鍵的加射階段，風佑築、劉泰宇以19比16技壓對手奪勝，順利進帳台灣代表隊本屆首面金牌。 指導教練林芳瑜接受中央社採訪時表示，今天比賽場的風勢方向與前幾天相反，而且相當明顯，導致選手一開始執行射箭動作與判斷會比較猶豫一點，不過在落後時有特別提醒相信自己當下判斷，即便最後加射有點緊張，但兩人仍穩定發揮平常實力，「這是很好的經驗。」 年僅20歲的女將風佑築具備十足潛力，尤其歷經名古屋亞運洗禮後，這次締造連兩屆亞青混雙摘金的紀錄，接下來還要拚U21女子團體的金牌戰，林芳瑜透露，返國後兩天就要馬上進行國家培訓隊選拔賽，期許愛徒能夠選上世錦賽代表隊，持續累積國際經驗，放眼2028洛杉磯奧運。 另外，名古屋亞運國手陳芳翊與搭檔",
+   "verdict": "多來源一致"
+  },
+  {
+   "item_ids": [
+    12,
+    13,
+    108,
+    109,
+    112,
+    113,
+    117,
+    120,
+    154
+   ],
+   "title": "2026台北馬拉松登場 巴林好手破場地紀錄封后、周庭印與張芷瑄國內稱王封后",
+   "sport": "田徑",
+   "region": "taiwan",
+   "date": "2026-12-20",
+   "importance": 4,
+   "is_special": true,
+   "special_reason": "破紀錄",
+   "taiwan_link": true,
+   "why_matters": "",
+   "track": false,
+   "status": "final",
+   "key": "E1",
+   "summary": "2026台北馬拉松吸引2萬8000名跑者參賽。巴林女將貝萊以2小時22分43秒刷新全馬女子組場地紀錄封后，並抱走10萬美元獎金；肯亞選手基普科里爾以2小時12分46秒獲全馬男子組總冠軍。國內組部分，周庭印以2小時21分32秒摘下男子組冠軍，張芷瑄則以2小時45分48秒打破個人賽道紀錄並成功衛冕女子組冠軍。",
+   "note": "中央社詳細記載成績與人數，與ETtoday標題一致。",
+   "key_numbers": [
+    "2小時22分43秒｜貝萊刷新台北馬拉松全馬女子場地紀錄",
+    "2小時21分32秒｜周庭印奪全馬國內男子組冠軍"
+   ],
+   "support": "multi",
+   "notable": true,
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aspt/202612200052.aspx",
+     "tier": 2
+    },
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aspt/202612200028.aspx",
+     "tier": 2
+    },
+    {
+     "name": "ETtoday",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LTHVpTEJTd2JfdjhtSjJQLV9rUWZSRWV0a28ycHUzdXNjRmZLQkVOdGp3WWd1UVlMeVkwY1BxandydS1ESzNnd3lWeW9LOGZZ0gFPQVVfeXFMUFF5V0t3emNJRzlwdU1MRUlXZGdvMnBURFF6YVFZNFJ3ZTBNWi05Zmo0MU5ZY3VOaXNxNHdDR1hHcFVCN09QSlpnQVZOMldkUQ?oc=5",
+     "tier": 3
+    }
+   ],
+   "best_tier": 2,
+   "context": "【中央社】立刻加入 本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解 中央社隱私聲明 。 當您關閉此視窗，代表您同意上述規範。 Your browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan” ? こちらのページは繁体字版です。日本語版 「フォーカス台湾」 に移動しますか。 Focus Taiwan フォーカス台湾 Fokus Taiwan Enfoque en Taiwán 淨零碳排 媒體識讀 好生活 影像空間 客戶頻道 永續願景 支持中央社 Focus Taiwan フォーカス台湾 支持中央社 上一頁 支持中央社 本社簡介 直播 新聞專題 AI淨零 特派看世界 解釋性新聞 新聞圖表 中央社好POD 文化+ 淨零碳排 悅讀閱讀 影音新聞 影像空間 好生活Howlife 永續願景 中央社eBooks Focus Taiwan(英文) フォーカス台湾(日文) Fokus Taiwan(印尼文) Enfoque en Taiwán(西班牙文) 中央社之友 早安世界電子報 美國防授權法案參院受阻 恐65年來首度無法過關 亞青暨亞青少射箭賽 陳芳翊奪複合弓U21女子組金牌 早安世界》台股今年飆近5萬點後急殺 史上最大漲跌點紀錄接連改寫 美股連3紅、台指期夜盤漲842點 台股伺機挑戰4萬點關卡 首頁 / 運動 馬拉松賽事 新聞專題 馬拉松賽事 1 / 172 首頁 / 運動 台北馬拉松巴林貝萊破場地紀錄封后 提前慶祝30歲生日 2026/12/20 11:50 請同意我們的隱私權規範，才能啟用聽新聞的功能。 （中央社記者 陳容琛 台北20日電）2026台北馬拉松今天風雨無阻開跑，2萬8000名跑者齊聚一堂，其中來自巴林的女將貝萊以2小時22分43秒改寫場地紀錄，抱走10萬美元獎金，並提前慶祝30歲生日。 獲得世界田徑總會（WA）金標籤認證的台北馬拉松，來自衣索比亞的狄米西（Gadise Mulu Demissie）去年才以2小時24分17秒刷新全程馬拉松的女子組場地紀錄，不過這項紀錄僅維持1年，今年就被巴林女將貝萊（Tigist Gashaw Belay）以2小時22分43秒刷新。 5天後將滿30歲的貝萊，曾在2018年雅加達亞運獲得女子1500公尺銀牌，近年則逐漸轉戰馬拉松賽場，如今更成為新科台北馬拉松場地紀錄保持人。貝萊賽後接受媒體聯訪時透露，天氣是最大挑戰，畢竟台灣比她的國家還要冷，「感覺身體很沉重，但我還要努力跑完。」 不過，貝萊仍稱讚台北是很棒的城市，不僅感謝有這次難得機會參加台北馬拉松，更提到包含教練、家人特別到場給予她背後支持，讓貝萊直呼感動，「很開心締造不錯成績。」 而首度參加台北馬拉松的肯亞好手基普科里爾（Collins Kipkirui Kipkorir）則以2小時12分46秒拿到全馬男子組總冠軍，他分享因為天氣低溫關係，32公里前採取較為保守的跑法，後面才開始衝刺，並稱讚是蠻好的體驗，「希望有機會可以再來。」（編輯：張銘坤）1151220 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量 本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。\n【中央社】立刻加入 本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解 中央社隱私聲明 。 當您關閉此視窗，代表您同意上述規範。 Your browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan” ? こちらのページは繁体字版です。日本語版 「フォーカス台湾」 に移動しますか。 Focus Taiwan フォーカス台湾 Fokus Taiwan Enfoque en Taiwán 淨零碳排 媒體識讀 好生活 影像空間 客戶頻道 永續願景 支持中央社 Focus Taiwan フォーカス台湾 支持中央社 上一頁 支持中央社 本社簡介 直播 新聞專題 AI淨零 特派看世界 解釋性新聞 新聞圖表 中央社好POD 文化+ 淨零碳排 悅讀閱讀 影音新聞 影像空間 好生活Howlife 永續願景 中央社eBooks Focus Taiwan(英文) フォーカス台湾(日文) Fokus Taiwan(印尼文) Enfoque en Taiwán(西班牙文) 中央社之友 早安世界電子報 美國防授權法案參院受阻 恐65年來首度無法過關 亞青暨亞青少射箭賽 陳芳翊奪複合弓U21女子組金牌 早安世界》台股今年飆近5萬點後急殺 史上最大漲跌點紀錄接連改寫 美股連3紅、台指期夜盤漲842點 台股伺機挑戰4萬點關卡 首頁 / 運動 馬拉松賽事 新聞專題 馬拉松賽事 2 / 172 首頁 / 運動 台北馬拉松周庭印全馬國內男子奪冠 張芷瑄蟬聯女子冠軍 2026/12/20 10:55 （12/20 11:41 更新） 請同意我們的隱私權規範，才能啟用聽新聞的功能。 （中央社記者 陳容琛 台北20日電）世界田徑總會金標籤認證的2026台北馬拉松今天在風雨中開跑，其中「印帝」周庭印以2小時21分鐘32秒拿下全程馬拉松國內男子組冠軍，而張芷瑄則蟬聯國內女子冠軍。 2026台北馬拉松20日登場，跑者從台北市政府前廣場出發，在雨中邁開步伐，展開賽程，起跑拱門前湧現大批參賽人潮。中央社記者王飛華攝 115年12月20日 本屆台北馬拉松在入冬首波大陸冷氣團報到下登場，吸引2萬8000名跑者共襄盛舉，其中國際參賽人數來到5309名，寫下歷屆新高。 近期狀態出色的台灣馬拉松名將周庭印，這次面對驟降氣溫採取保守策略，盡量跑穩一點，最後以2小時21分鐘32秒再次稱霸全程馬拉松國內男子組，總排則是第8名。 周庭印賽後接受媒體聯訪時表示，抵達終點那刻想說終於跑完了，因為本身也有點怕冷，賽前也擔心會出現失溫，所幸今天感覺都還好，尤其以往跑到約35公里會有「撞牆期」，但最後順利克服，成為重返國內男子組冠軍的關鍵。 尋求國內女子組衛冕的「長跑甜心」張芷瑄，則以2小時45分48秒如願蟬聯頭銜，她分享整體跑起來感覺很舒服，並提到今年設下突破個人在台北馬拉松的2小時46分36秒賽道紀錄，如今順利改寫最佳成績，讓張芷瑄直言滿意，「最終目標是希望打破2小時40分，希望早日達標。」（編輯：張銘坤）1151220 2026台北馬拉松20日清晨登場，台北市區降雨，不少跑者穿著各色雨衣參賽，沿仁愛路前進，綿延人潮與道路兩旁的國旗相互映襯。中央社記者王飛華攝 115年12月20日 2026台北馬拉松20日在台北市政府前廣場起跑，台北市長蔣萬安（中）出席活動，在台上舉起雙手，向陸續出發的跑者揮手致意。中央社記者王飛華攝 115年12月20日 台北氣象站20日清晨低溫降至攝氏13.7度，達入冬首波大陸冷氣團標準。台北馬拉松同日上午在台北市信義區起跑，一名跑者披著鋁箔保暖毯參賽。中央社記者王飛華攝 115年",
+   "verdict": "多來源一致"
+  },
+  {
+   "item_ids": [
+    144,
+    145,
+    147,
+    148,
+    150,
+    151,
+    152
+   ],
+   "title": "瓊斯盃出賽費爭議一審判決出爐 籃協遭判賠償國手326萬元",
+   "sport": "籃球",
+   "region": "taiwan",
+   "date": "2026-12-19",
+   "importance": 3,
+   "is_special": false,
+   "special_reason": "違規或爭議訴訟宣判",
+   "taiwan_link": true,
+   "why_matters": "",
+   "track": true,
+   "status": "ongoing",
+   "key": "E2",
+   "summary": "瓊斯盃出賽費爭議案一審判決出爐，法院判決中華民國籃球協會需賠償國手326萬元。職籃工會對此發布聲明指出，選手在訴訟過程中雖承受撤告壓力，但最終展現團結贏得一審勝訴，成功改寫歷史慣例，為選手權益爭取到重大成果。",
+   "note": "三家媒體僅有標題報導判決結果，缺乏判決書內文細節。；缺第一、二層來源，取消特殊事件",
+   "key_numbers": [
+    "326萬元｜一審法院判決籃協應賠償國手之金額"
+   ],
+   "support": "headline",
+   "notable": true,
+   "sources": [
+    {
+     "name": "ETtoday",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvWDc0Y19WZEdyRlY4ZmNIUFRlZDhqUU1icElFQ2Y5S2RIQ00xYUxIbExFZWxpT2JkRTVGc093OWJ0el9Rb3BzUDB0U0JJRWM00gFPQVVfeXFMTkRFZEhqcENQRXFXRFpZOUpLZmxyR0w3RmZ2VDZyWDN6X1I3R3BYbHVMU2N3ZWgtYzk2VkRBblVaT3RsZ1ZvWDI3OVM0ZE83Zw?oc=5",
+     "tier": 3
+    },
+    {
+     "name": "聯合報",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhX3ZuQ3VibzJyem15a21KYzJUVGlVMExndFF0OHozMmhBQzNXZGFyU1c1UVB0elQ4T3U5UHczVzNHZmhFTmlEMlNxdGM3bXFld3Z4dTVn0gFWQVVfeXFMUGFfdm5DdWJvMnJ6bXlrbUpjMlRUaVUwTGd0UXQ4ejMyaEFDM1dkYXJTVzVRUHR6VDhPdTlQdzNXM0dmaEVOaUQyU3F0YzdtcWV3dnh1NWc?oc=5",
+     "tier": 3
+    },
+    {
+     "name": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxObFBrdW42eUstVE1sUGhPdXZnSUdJenBOcWF0c0h3X0gyay1HTnhmNHlJNmJTanQ2ejUwM212ZktPS2tPYVdRaFdHZVA1ajdoNkdYeTQzZ05IMzBTQXZkLXpDRVloZUpnY2h0MlJ4S3NWcm9KV3BYdUQyQWVLdndKMjN6NUV5bkVmZF9DTU5GTTBkR1RHbV9hQ1U4bWxIWXVzNExReUlmazNySjJQV1ZUeTU2M09vU0hCanI1Yi1QVTl0dVB6UUpYUXdyNkc0MEl4YlA1blo3c2dVa3IyVWwxSGoxYXdJWXdGdFJvQURtc3FHMk5sVnVlbUJ3NkFCMm5wTmpNck52UVV0VElnVUtpN2Zwc2hOWXdZVGJPeWpDNkFDUnFvUmlybm03eTczam53Nm9mRHlBRS0wZGd5aGgyTUktaEdVeWZ5Tl9CcFpNcTM1MUNFVjVqU0ZjYk16X0F5WTNtbVNVTQ?oc=5",
+     "tier": 3
+    }
+   ],
+   "best_tier": 3,
+   "context": "【ETtoday】瓊斯盃出賽費案一審勝訴！職籃工會曝：選手承受撤告壓力 ETtoday運動雲\n【聯合報】瓊斯盃出賽費一審籃協判賠326萬 職籃工會：展現團結帶來改變的意義 UDN\n【Yahoo Sports】籃球》職籃工會發布聲明：選手團結勝訴改寫歷史慣例 Yahoo運動",
+   "verdict": "多來源標題一致"
+  },
+  {
+   "item_ids": [
+    2,
+    17
+   ],
+   "title": "PLG富邦勇士拉出開季7連勝破隊史紀錄 車侑城締造新秀最速百分里程碑",
+   "sport": "籃球",
+   "region": "taiwan",
+   "date": "2026-12-20",
+   "importance": 3,
+   "is_special": true,
+   "special_reason": "破紀錄",
+   "taiwan_link": true,
+   "why_matters": "",
+   "track": false,
+   "status": "final",
+   "key": "E3",
+   "summary": "台灣職籃P.LEAGUE+台北富邦勇士在主場迎戰台鋼獵鷹，靠著洋將克羅馬攻下全隊最高26分、5助攻，以及馬可挹注17分，終場以101比92獲勝，豪取開季7連勝改寫隊史紀錄。新秀車侑城此役貢獻9分、5助攻，僅花費7場比賽即達成生涯百分紀錄，打破PLG最速新秀百強門檻。",
+   "note": "開季7連勝比賽細節僅有中央社單篇詳細報導。",
+   "key_numbers": [
+    "7連勝｜富邦勇士創下開季隊史最佳連勝紀錄",
+    "7場｜車侑城改寫PLG新秀最快達成生涯百分紀錄"
+   ],
+   "support": "single",
+   "notable": true,
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aspt/202612200148.aspx",
+     "tier": 2
+    },
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aspt/202612190173.aspx",
+     "tier": 2
+    }
+   ],
+   "best_tier": 2,
+   "context": "【中央社】立刻加入 本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解 中央社隱私聲明 。 當您關閉此視窗，代表您同意上述規範。 Your browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan” ? こちらのページは繁体字版です。日本語版 「フォーカス台湾」 に移動しますか。 Focus Taiwan フォーカス台湾 Fokus Taiwan Enfoque en Taiwán 淨零碳排 媒體識讀 好生活 影像空間 客戶頻道 永續願景 支持中央社 Focus Taiwan フォーカス台湾 支持中央社 上一頁 支持中央社 本社簡介 直播 新聞專題 AI淨零 特派看世界 解釋性新聞 新聞圖表 中央社好POD 文化+ 淨零碳排 悅讀閱讀 影音新聞 影像空間 好生活Howlife 永續願景 中央社eBooks Focus Taiwan(英文) フォーカス台湾(日文) Fokus Taiwan(印尼文) Enfoque en Taiwán(西班牙文) 中央社之友 早安世界電子報 美國防授權法案參院受阻 恐65年來首度無法過關 亞青暨亞青少射箭賽 陳芳翊奪複合弓U21女子組金牌 早安世界》台股今年飆近5萬點後急殺 史上最大漲跌點紀錄接連改寫 美股連3紅、台指期夜盤漲842點 台股伺機挑戰4萬點關卡 首頁 / 運動 PLG車侑城創新秀最速百分 勇士開季7連勝破隊史 2026/12/20 20:40 請同意我們的隱私權規範，才能啟用聽新聞的功能。 （中央社記者 陳容琛 台北20日電）台灣職籃P.LEAGUE+台北富邦勇士今天靠著洋將克羅馬攻下26分，加上台裔球星車侑城締造新秀最速百分紀錄，終場以101比92擊敗台鋼獵鷹，豪奪開季7連勝破隊史紀錄。 連兩季以亞軍作收的勇士，本季補進台裔球星車侑城，並找來頂級洋將克羅馬（Lasannah Kromah）、馬可（Marko Todorovic）助拳，整體戰力大升級，如今在主場以9分之差力退來訪的獵鷹，豪取開季7連勝，改寫隊史最佳紀錄。 此役勇士洋將克羅馬展現絕佳投籃手感，貢獻全隊最高26分，外帶4籃板、5助攻，馬可挹注17分、5籃板、3阻攻，車侑城取得9分、5助攻，僅花費7場比賽就締造PLG新秀最速百分紀錄，原紀錄是隊友陳又瑋、外籍生莫巴耶共同保持的10場。 勇士執行教練蔡文誠賽後接受媒體聯訪時表示，本週有3場比賽，接著還要赴日征戰東超賽事，很感謝球員堅持住，每天都有不同球員跳出來，像是本場後衛賴廷恩、洪楷傑把握機會，「有時候上場時間受到對戰組合影響，但他們隨時都準備好，對我來講非常感謝他們」。 此役車侑城犯滿離場，蔡文誠認為，過往車侑城都是打替補，面對對方的第二陣容，而近期被拉上先發位置，自然面對不一樣強度、壓力，「體能、犯規部分車侑城必須自己拿捏，畢竟未來可能更會被對手針對，如何打得更輕鬆是他要學習的課題」。（編輯：管中維）1151220 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量 本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。\n【中央社】立刻加入 本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解 中央社隱私聲明 。 當您關閉此視窗，代表您同意上述規範。 Your browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan” ? こちらのページは繁体字版です。日本語版 「フォーカス台湾」 に移動しますか。 Focus Taiwan フォーカス台湾 Fokus Taiwan Enfoque en Taiwán 淨零碳排 媒體識讀 好生活 影像空間 客戶頻道 永續願景 支持中央社 Focus Taiwan フォーカス台湾 支持中央社 上一頁 支持中央社 本社簡介 直播 新聞專題 AI淨零 特派看世界 解釋性新聞 新聞圖表 中央社好POD 文化+ 淨零碳排 悅讀閱讀 影音新聞 影像空間 好生活Howlife 永續願景 中央社eBooks Focus Taiwan(英文) フォーカス台湾(日文) Fokus Taiwan(印尼文) Enfoque en Taiwán(西班牙文) 中央社之友 早安世界電子報 美國防授權法案參院受阻 恐65年來首度無法過關 亞青暨亞青少射箭賽 陳芳翊奪複合弓U21女子組金牌 早安世界》台股今年飆近5萬點後急殺 史上最大漲跌點紀錄接連改寫 美股連3紅、台指期夜盤漲842點 台股伺機挑戰4萬點關卡 首頁 / 運動 PLG 新聞專題 PLG 1 / 300 首頁 / 運動 PLG勇士擊敗領航猿 開季6連勝平隊史紀錄 2026/12/19 21:35 （12/19 21:47 更新） 請同意我們的隱私權規範，才能啟用聽新聞的功能。 台灣職籃P.LEAGUE+ 台北富邦勇士隊19日在台北和平籃球館以86比78擊敗桃園璞園領航猿隊，收下開季6連勝，勇士球員車侑城（白衣者）攻下17分外帶4籃板、4助攻。中央社記者鄭清元攝 115年12月19日 （中央社記者 陳容琛 台北19日電）台灣職籃P.LEAGUE+ 台北富邦勇士今天靠著台裔球星車侑城攻下17分，搭配洋將克羅馬挹注20分，終場以86比78擊敗桃園璞園領航猿，勇奪開季6連勝追平隊史紀錄。 開季狀態勢不可擋的勇士今天在主場迎戰衛冕軍領航猿，首節團隊攻勢多點開花，其中本土球員李啓瑋單節貢獻2記三分球，幫助勇士手握雙位數領先，並帶著14分領先進入中場休息，就算決勝第4節遭遇對手強勢反撲，所幸車侑城終場前拋投得手，讓勇士順利守住開季「不敗金身」。 此役台裔球星車侑城從替補出發，全場攻下17分，另有4籃板、4助攻、2抄截，而洋將克羅馬（Lasannah Kromah）繳出20分、8籃板、6助攻的全能成績單，禁區悍將霍力飛（Michael Holyfield）則貢獻13分、17籃板、6阻攻。 車侑城賽後接受媒體聯訪時表示，對自身表現感到沮喪，因為決勝節跟前面比感覺過於自私，不過可能是近期賽程密集，他認為過程中整個團隊應該帶出更好的能量，「明天維持一樣心態，比賽中想辦法控制自己情緒。」 勇士開季6連勝追平隊史紀錄，當時仍是球員身分的執行教練蔡文誠則提到，連勝就是1場接著1場，並表示最大功勞是球員，畢竟打球比較辛苦的是他們，「以前我當球員連勝是因為氣氛很好，現在轉換角色，期許他們把氣勢延續下去，能走多遠算多遠。」（編輯：李亨山）1151219 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量 本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。",
+   "verdict": "單一可信來源"
+  },
+  {
+   "item_ids": [
+    3,
+    95,
+    97,
+    98
+   ],
+   "title": "TPBL高錦瑋末節狂砍17分全場拿30分 率雲豹驚險逆轉戰神終止5連敗",
+   "sport": "籃球",
+   "region": "taiwan",
+   "date": "2026-12-20",
+   "importance": 3,
+   "is_special": false,
+   "special_reason": "",
+   "taiwan_link": true,
+   "why_matters": "",
+   "track": false,
+   "status": "final",
+   "key": "E4",
+   "summary": "TPBL桃園台啤永豐雲豹主場對戰台北台新戰神，前3節打完雙方戰成78比78平手。決勝第4節雲豹隊長高錦瑋爆發獨攬17分，全場飆進6記三分球、轟下最高30分，抵銷戰神林庭謙的29分火力，率領雲豹終場以117比113驚險獲勝，中斷近期5連敗低潮。",
+   "note": "中央社詳細內容與自由時報、Yahoo標題之數據均相符。",
+   "key_numbers": [
+    "30分｜高錦瑋狂飆全場最高分追平個人生涯紀錄",
+    "17分｜高錦瑋第四節單節得分助隊鎖定勝利"
+   ],
+   "support": "multi",
+   "notable": true,
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aspt/202612200143.aspx",
+     "tier": 2
+    },
+    {
+     "name": "自由時報",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FdWF1RVVPMzZwOUFpSG1haUZvdmRkSjVDUXBoaGx0ZXJ3M245dE5mS2t5Z0pkcU1JWUNzREtRbE5vbFgtUE9taEdTOUVwQXpWTUY2eno0MTBKanluNUFOcNIBZkFVX3lxTE9rNDVXYjFjTVR4bFBYenRxU2RrcTcyTDFRSXBmQlZ6T2MzNFN5OTgtTjRIQ2xVeGNsalpkdWlrWWtkNm1Sa0U5OVpvZS1OLUtkQ0hkYWx5blNlRThIR2JYcVdDcjM2QQ?oc=5",
+     "tier": 3
+    },
+    {
+     "name": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQemRZRUZtTEkycGlXYnpIVEdsMURPMUJYNTh4ZFJlcmx5VzZsTHVvWXE2UEZpaVg0R2JsVk1ZNTN2NTR0Z1BHWEZUcjZMaFd2cE55eWlYSFFtRHFQMERCdGgxTDlRR0tiWHItT0dxc0JqaWE1WnhrX1hTVzBVejJRUDRCeWRuNEtnUDBiTjg5djY3MF9vM1Q0emxhX2UtNTVCVC1SRUNKWkxDVXF5TXp2V1JRN0x1Nl9rcHUzZ0FfTnc1TkJxQlRjbUFxaUk4eTJGRnpZUVhqZGRNRy12UGUyRFpFWXFpQkw1ZHZFSGVaTzBIdTlIQ0tSYXVNTFFlU2pKTjcwaS03TXF5RHY5UGxTX28tYnBUVlBzQldvdWI0WmRmZEVqVGZjcklUVjhxanI5UG1TV2xwQThIWFRPSnRGT2p2aVNHbEVTckt3YmJ6TkJwQVQ5NWpGYXRMS19SNzhyT3RuR3Q2c2pDdEdIanBfRVJOb3c0ZkNXNVVQaTdB?oc=5",
+     "tier": 3
+    }
+   ],
+   "best_tier": 2,
+   "context": "【中央社】立刻加入 本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解 中央社隱私聲明 。 當您關閉此視窗，代表您同意上述規範。 Your browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan” ? こちらのページは繁体字版です。日本語版 「フォーカス台湾」 に移動しますか。 Focus Taiwan フォーカス台湾 Fokus Taiwan Enfoque en Taiwán 淨零碳排 媒體識讀 好生活 影像空間 客戶頻道 永續願景 支持中央社 Focus Taiwan フォーカス台湾 支持中央社 上一頁 支持中央社 本社簡介 直播 新聞專題 AI淨零 特派看世界 解釋性新聞 新聞圖表 中央社好POD 文化+ 淨零碳排 悅讀閱讀 影音新聞 影像空間 好生活Howlife 永續願景 中央社eBooks Focus Taiwan(英文) フォーカス台湾(日文) Fokus Taiwan(印尼文) Enfoque en Taiwán(西班牙文) 中央社之友 早安世界電子報 美國防授權法案參院受阻 恐65年來首度無法過關 亞青暨亞青少射箭賽 陳芳翊奪複合弓U21女子組金牌 早安世界》台股今年飆近5萬點後急殺 史上最大漲跌點紀錄接連改寫 美股連3紅、台指期夜盤漲842點 台股伺機挑戰4萬點關卡 首頁 / 運動 TPBL 新聞專題 TPBL 1 / 300 首頁 / 運動 TPBL高錦瑋決勝節獨攬17分 雲豹逆轉戰神止5連敗 2026/12/20 20:11 （12/20 21:16 更新） 請同意我們的隱私權規範，才能啟用聽新聞的功能。 （中央社記者 陳容琛 台北20日電）台灣職業籃球大聯盟（TPBL）桃園台啤永豐雲豹今天靠著球星高錦瑋狂轟全場最高30分，尤其決勝第4節獨攬17分，終場以117比113擊敗台北台新戰神，中斷近期5連敗低潮。 近期陷入5連敗低潮的雲豹今天主場面對戰神，兩隊上演「進攻大戰」，尤其各自球星上演飆分對決，其中戰神球星林庭謙挹注29分、8助攻，不過雲豹主控高錦瑋不落下風，砍進全場最高30分，率隊驚險守住主場勝利。 此役兩隊從首節開打後就上演拉鋸戰，甚至第3節結束形成78比78平手，然而關鍵時刻高錦瑋跳出來扛起得分重任，單節貢獻17分，包含飆進4記三分球，帶領團隊完成突破50%的三分球命中率，成為逆轉奪勝最大功臣。 本場高錦瑋的三分外線手感火燙，不僅飆進全場最高30分，還投進6記三分彈，而米勒（Malcolm Miller）繳出28分、13籃板、6助攻、3抄截、2阻攻的全能成績單，防守悍將錢肯尼（Kenneth Chien）則進帳24分。 高錦瑋賽後接受媒體聯訪時表示，身為隊長難免有點壓力，期許自己扛起來幫助球隊終止連敗，也感謝身邊隊友一直給予支持，「他們希望我多切入破壞，今天有做到這一點。」 另一場暫居聯盟龍頭的新北國王則在主場面對新竹御嵿攻城獅，在主控林書緯攻下21分、5助攻帶領下，搭配洋將努利（Landers Nolley）貢獻「準大三元」19分、11籃板、9助攻，最後以92比81拿到6連勝。（編輯：張雅淨）1151220 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量 本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。\n【自由時報】TPBL》轟30分追平生涯紀錄助雲豹止敗 隊長高錦瑋期許自己扛住壓力 自由體育\n【Yahoo Sports】TPBL/高錦瑋末節狂轟17分！率雲豹驚天逆轉戰神 終結5連敗低潮 Yahoo運動",
+   "verdict": "多來源一致"
+  },
+  {
+   "item_ids": [
+    162,
+    185,
+    195,
+    197,
+    201
+   ],
+   "title": "台灣19歲右投羅于晏傳以25萬美元簽約金加盟MLB休士頓太空人",
+   "sport": "棒球",
+   "region": "overseas",
+   "date": "2026-12-20",
+   "importance": 3,
+   "is_special": false,
+   "special_reason": "重大轉會",
+   "taiwan_link": true,
+   "why_matters": "",
+   "track": false,
+   "status": "final",
+   "key": "E5",
+   "summary": "根據多家媒體報導，穀保家商19歲強投羅于晏傳出以25萬美元簽約金壓線加盟美職休士頓太空人隊，成為今年第11位旅外發展的台灣球員，同時也是今年第9位挑戰美職體系的台灣投手，不過官方正式簽約資訊與合約細節尚待公布。",
+   "note": "三家媒體皆僅見標題，缺乏球團官方公告等內文細節。；缺第一、二層來源，取消特殊事件",
+   "key_numbers": [
+    "25萬美元｜傳加盟太空人隊之簽約金金額"
+   ],
+   "player": "羅于晏",
+   "team": "MLB／休士頓太空人",
+   "line": "傳以25萬美元簽約金加盟",
+   "support": "headline",
+   "notable": true,
+   "sources": [
+    {
+     "name": "自由時報",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBET2hUUERRSlhrZUxhdVdzTDZyNncta00yTVJaSGdtMGgxRWRiSmlMVV9lYTlsOEVHRGdGZGNMbktidVhyTEh4TmdpWTBHNUtVbXBSb0VNa9IBXEFVX3lxTE9peU1jSXZleDBhLU83QTV5MTNrUnA0Z0poRGJCd19JUTh4Mmp2cDRNbVNQSjViYml5Wk9VaUZKd2RlQTNYNXNMTFNvVG1sbDJjYnluU0Q3MFRIMUcw?oc=5",
+     "tier": 3
+    },
+    {
+     "name": "聯合報",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mdkphZVFkdGNzN0xJYW1RUlZVWGNrYUxoRE5oQTFDc3ZBanotckJBWk9fSFFEVG1RRWVBcGRvR3BTeFp4YWY5bGNKbktCaU5m0gFWQVVfeXFMTzJ6NGo1LUlyaFhRSVVZa0dzUXJpOUxwbUNTWEl0eGJpLUhtcnhUd0M3YTIwSEk1NFlWdVNuUlgzQXhka0RxbE5yTWE2dW40SEJFZ0I0SFE?oc=5",
+     "tier": 3
+    },
+    {
+     "name": "NOWnews今日新聞",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9VZ2Q4TzNXZmZlSXNsR0ZGTEZUcHFBa2xBY21uWGpEeGQ0Y0ZTSWRnUXh6WkFId1dYTlVGd0V5N0lBM3dyM2NCdnRnWnI?oc=5",
+     "tier": 4
+    }
+   ],
+   "best_tier": 3,
+   "context": "【自由時報】傳羅于晏當太空人 今年旅外第11人 自由體育\n【聯合報】MLB／台灣旅外新星又+1！美媒傳太空人簽下穀保強投羅于晏 UDN\n【NOWnews今日新聞】穀保羅于晏傳25萬美元壓線加盟太空人！今年9位台灣投手一圓美夢 | 棒球 | 運動 NOWnews今日新聞",
+   "verdict": "多來源標題一致"
+  },
+  {
+   "item_ids": [
+    167,
+    168,
+    170,
+    200,
+    206
+   ],
+   "title": "多倫多藍鳥簽約3名台灣潛力球員 雷皓博簽約金逾千萬台幣居首",
+   "sport": "棒球",
+   "region": "overseas",
+   "date": "2026-12-18",
+   "importance": 3,
+   "is_special": false,
+   "special_reason": "重大轉會",
+   "taiwan_link": true,
+   "why_matters": "",
+   "track": false,
+   "status": "final",
+   "key": "E6",
+   "summary": "根據報導，美國職棒多倫多藍鳥隊簽下3名台灣球員，其中投手雷皓博簽約金高達1300萬元新台幣，在9名新秀中名列首位，並傳出創下藍鳥隊史紀錄。不過各家來源目前僅提供新聞標題，未見具體合約內容與正式簽約細節說明。",
+   "note": "三家媒體僅有標題，缺乏內文細節。；缺第一、二層來源，取消特殊事件",
+   "key_numbers": [
+    "1300萬元｜雷皓博新台幣簽約金"
+   ],
+   "player": "雷皓博",
+   "team": "MLB／多倫多藍鳥",
+   "line": "簽約金1300萬元台幣居新秀之冠",
+   "support": "headline",
+   "notable": true,
+   "sources": [
+    {
+     "name": "Basketball top5",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YVXJ3dEhZbWVtakhaZ0JlVk8zSlFuYm9sRUNmOC1RSUp1YmJ0a1pWVENBUzJKRzZYMjI1aXJReDVWMTRPcFlqMHFUcjZBcTBZVzFtUEFaYw?oc=5",
+     "tier": 4
+    },
+    {
+     "name": "中華新聞雲／中華日報",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Dc1B5Rk0zWTEtNjZZNDhhd0NDRGR3VGEwOUg2YjRub1FndXFYMVAwelpuX3FWMDdGOUE1ODZFUEt3TVZLZG1XM0dpTGlaWkw1dmc?oc=5",
+     "tier": 4
+    },
+    {
+     "name": "蕃新聞",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9idFZTWENVNWZUTVNHalZaa2pSa1RFemk5c3dfS1REdUJBQjM3R3ZLdjhZb0x3bUR5WUFoSjJzNGFJWjJ2QUxkTks2NTdzQVRVWFE?oc=5",
+     "tier": 4
+    }
+   ],
+   "best_tier": 4,
+   "context": "【Basketball top5】MLB》台灣之光！雷皓博創下藍鳥隊紀錄 19歲直升大聯盟... Basketball top5\n【中華新聞雲／中華日報】藍鳥簽台３自由球員 雷皓博最高薪 中華新聞雲／中華日報\n【蕃新聞】藍鳥一口氣簽下3名台灣投手 雷皓博簽約金1300萬元 高居9名新秀之冠 蕃新聞",
+   "verdict": "多來源標題一致"
+  },
+  {
+   "item_ids": [
+    11,
+    60,
+    256
+   ],
+   "title": "NBA密爾瓦基公鹿因規避薪資上限遭重罰1500萬美元並沒收兩支首輪籤",
+   "sport": "籃球",
+   "region": "global",
+   "date": "2026-12-20",
+   "importance": 4,
+   "is_special": true,
+   "special_reason": "禁藥或違規",
+   "taiwan_link": false,
+   "why_matters": "NBA史上針對薪資上限違規祭出的最嚴厲重罰之一",
+   "track": true,
+   "status": "final",
+   "key": "E8",
+   "summary": "NBA密爾瓦基公鹿與後衛崔蘭特因違規私下協議未來合約以規避薪資上限，遭聯盟重懲。公鹿被罰款1500萬美元並沒收2031與2032年首輪籤，總經理霍斯特遭停薪停職至8月；崔蘭特4年6400萬美元合約減為1年且未來不得重返公鹿，經紀公司亦遭罰75萬美元。",
+   "note": "中央社與外媒BBC、AP內容一致。",
+   "key_numbers": [
+    "1500萬美元｜公鹿隊遭聯盟重罰金額",
+    "2支｜沒收2031及2032年首輪選秀籤"
+   ],
+   "support": "multi",
+   "notable": false,
+   "sources": [
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aspt/202612200054.aspx",
+     "tier": 2
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/basketball/articles/c6kgg2meyx8do?at_medium=RSS&at_campaign=rss",
+     "tier": 2
+    },
+    {
+     "name": "AP",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPanBaUDVXZy0zbUgwZDRuTWxla2NpOHphUFZLcDNtMEVicngzeUxnRk9ZTWFUVkx1Qm44MHExS3NHSlYtX011X1FwNzF5NG43cDE1aVFPTHNQSFMzdXdUd3R4WmFsMVNLbThjV1FwVzA0MXFzci1jMXZqcHVNSkIyWA?oc=5",
+     "tier": 2
+    }
+   ],
+   "best_tier": 2,
+   "context": "【中央社】立刻加入 本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解 中央社隱私聲明 。 當您關閉此視窗，代表您同意上述規範。 Your browser does not appear to support Traditional Chinese. Would you like to go to CNA’s English website, “Focus Taiwan” ? こちらのページは繁体字版です。日本語版 「フォーカス台湾」 に移動しますか。 Focus Taiwan フォーカス台湾 Fokus Taiwan Enfoque en Taiwán 淨零碳排 媒體識讀 好生活 影像空間 客戶頻道 永續願景 支持中央社 Focus Taiwan フォーカス台湾 支持中央社 上一頁 支持中央社 本社簡介 直播 新聞專題 AI淨零 特派看世界 解釋性新聞 新聞圖表 中央社好POD 文化+ 淨零碳排 悅讀閱讀 影音新聞 影像空間 好生活Howlife 永續願景 中央社eBooks Focus Taiwan(英文) フォーカス台湾(日文) Fokus Taiwan(印尼文) Enfoque en Taiwán(西班牙文) 中央社之友 早安世界電子報 美國防授權法案參院受阻 恐65年來首度無法過關 亞青暨亞青少射箭賽 陳芳翊奪複合弓U21女子組金牌 早安世界》台股今年飆近5萬點後急殺 史上最大漲跌點紀錄接連改寫 美股連3紅、台指期夜盤漲842點 台股伺機挑戰4萬點關卡 首頁 / 運動 NBA 新聞專題 NBA 1 / 300 首頁 / 運動 規避薪資上限遭重罰 NBA公鹿失兩支首輪籤罰4.96億 2026/12/20 12:06 請同意我們的隱私權規範，才能啟用聽新聞的功能。 （中央社紐約19日綜合外電報導）美國職籃NBA密爾瓦基公鹿與後衛崔蘭特（Gary Trent Jr.），因規避薪資上限遭聯盟重罰。公鹿兩支首輪籤遭沒收並罰款4.96億；崔蘭特的4年合約減為1年，日後不得重返公鹿。 法新社報導，NBA後衛崔蘭特與公鹿隊今天因規避薪資上限遭聯盟重懲，公鹿將喪失2031年與2032年的首輪選秀籤、罰款1500萬美元（約合新台幣4.96億）；崔蘭特7月與公鹿簽下的4年6400萬美元合約將減為1年，日後不得與公鹿重簽。 公鹿總經理霍斯特（Jon Horst）因提議、協商並達成這項協議，遭停職停薪至明年8月。美國職籃球員工會（NBPA）也將暫停崔蘭特經紀人紐頓（Lucas Newton）的球員經紀人執照至明年6月。 這波懲處是在NBA針對崔蘭特、公鹿及經紀公司Klutch Sports Group調查後決定。 調查認定，球團、崔蘭特及其代表在2025年6月達成協議，由崔蘭特簽下折價的2025-26球季合約，以換取公鹿承諾在2026年擁有更多薪資上限空間時，與崔蘭特簽下更優渥的4年合約。 公鹿履行上述承諾，但薪資上限規定禁止球員與球團就未來合約達成協議，因此這整起安排均屬違規。公鹿承認上述行為並願負責，崔蘭特則表示他從未有意違反聯盟規定。 崔蘭特在聲明中表示：「我一向以球隊為重自豪，從未有意違反任何規定。現在我唯一的重點是向前邁進，成為球隊中具價值的貢獻者。」 崔蘭特的合約將於本季結束後終止，失去的其餘3個球季將不會獲得任何補償，至於他本季結束後會效力哪支球隊，目前不得而知。 然而，崔蘭特目前合約的全部金額在2029-30球季結束前，仍將計入公鹿團隊薪資，這對球團網羅人才所需的薪資空間而言，打擊沉重。 聯盟表示，公鹿不得交易這份1年合約，也不得在日後重簽或重新網羅崔蘭特，但崔蘭特一旦成為自由球員，便有資格與其他NBA球隊簽約。 公鹿本季戰績5勝24敗、全聯盟倒數第2。現年27歲的後衛崔蘭特場均貢獻5.8分，他的父親是1990年代NBA名將。 經紀公司Klutch Sports已同意支付75萬美元罰款，這筆金額相當於在崔蘭特合約中所獲得的佣金。 聯盟與工會已達成協議，這些懲處為最終裁決，對所有相關各方均具約束力。 NBA總法律顧問布坎南（Rick Buchanan）表示，透過勞資集體協商建立的球員薪資制度，其公平性與誠信仰賴各方遵守。違反這些規定將面臨嚴重後果。（編譯： 屈享平 ）1151220 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量 本網站之文字、圖片及影音，非經授權，不得轉載、公開播送或公開傳輸及利用。\n【BBC Sport】Image source, Getty Images Image caption, Gary Trent Jr joined the Milwaukee Bucks after four seasons with the Toronto Raptors The Milwaukee Bucks have been fined $15m (Â£11.7m) by the NBA for breaching salary cap rules during their signing of Gary Trent Jr last year. The punishment stems from the Bucks signing the 27-year-old American on a reduced one-year salary last June, on the understanding he would receive a more lucrative four-year deal the following summer. The move, designed to give the Bucks more financial flexibility, is banned under the league's collective bargaining agreement rules. The rules, among other things, prohibit agreements between a team and a player regarding entry into a future contract. Trent Jr signed a four-year contract worth $64m (Â£50.1m) in July, despite only averaging 8.1 points in 65 games last season, prompting the NBA to open an investigation. His contract has been reduced to one year as part of the NBA's punishment but the salary cap restrictions associated with the deal will still apply to the Bucks until 2030. The Bucks have also been stripped of first-round draft picks in 2031 and 20",
+   "verdict": "多來源一致"
+  },
+  {
+   "item_ids": [
+    64,
+    246
+   ],
+   "title": "FIFA確認Netflix斥資奪得2030與2034年男子世界盃美國轉播權",
+   "sport": "足球",
+   "region": "global",
+   "date": "2026-12-18",
+   "importance": 4,
+   "is_special": true,
+   "special_reason": "主辦權與轉播權重大變動",
+   "taiwan_link": false,
+   "why_matters": "全球頂級足球大賽首度由串流平台取得重大獨家轉播權",
+   "track": false,
+   "status": "final",
+   "key": "E9",
+   "summary": "國際足總（FIFA）證實，串流影音巨頭Netflix擊敗原有轉播業者，奪得2030與2034年男子世界盃足球賽的美國轉播權。據報此筆交易價值高達31億英鎊（約40億美元），屆時Netflix將為美國英語與西語訂閱用戶全程直播兩屆賽事共104場比賽。",
+   "note": "BBC與路透社報導內容互相呼應。",
+   "key_numbers": [
+    "40億美元｜轉播合約估計總額",
+    "104場｜兩屆世足各賽事串流直播場數"
+   ],
+   "support": "multi",
+   "notable": false,
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss",
+     "tier": 2
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYjBDX0JsN0w0aXZtbXlsSmcwTXQtSkpTbEZCd2lCYmJ5enQwT3BaSE5SeWRMVjIzWkxoTXJrUGF1SDdoQnJ3Q1lheXZ6MlZSQmJ1NGhDdFd3am1PcTRtSkNfLThkVXQydEhnaGZQUE83VXZ0SW1tZDlsaWhhSGFOc2VKbHFmTFY5VDNSMGswdWNJMkdfNF9taG9BM0xNWUhoU2JXbmNQempjZw?oc=5",
+     "tier": 2
+    }
+   ],
+   "best_tier": 2,
+   "context": "【BBC Sport】Image source, Getty Images Image caption, Spain's men won their second World Cup this summer When sport and business collide in the 21st century, it can create some eye-watering deals. About an hour after the Nasdaq â the American electronic stock exchange - closed on Thursday, Fifa and Netflix sent out a press release announcing that the American streaming giant had won the rights to broadcast the 2030 and 2034 men's World Cups in the United States. Netflix had beaten current holders Fox-Telemundo to secure the rights - which are reportedly worth up to Â£3.1bn ($4bn). If the streaming service was already a major player in the sports rights landscape, this latest deal threatens to change the game completely. Netflix is no stranger to live sport, having streamed Anthony Joshua's heavyweight boxing clash against Tyson Fury in Cardiff earlier this month. However, buying World Cup rights means the tournament will be fully behind a paywall for the first time in the US. So, what does it mean for the growth of football in the US - and could Netflix become a regular live sports broadcaster of the Premier League and more in the UK? Netflix will show the 2030 and 2034 men's World Cups live in the United States. All 104 matches from each tournament will be broadcast live for English and Spanish subscribers in the country - and by broadcast, Netflix mean \"stream\". Interestingly, the word \"broadcast\" does not appear in the press release. It is instead described as an \"immersive viewing experience\", one Netflix say that can be enjoyed for free in bars, restaurants and community organisations at \"in-person watch parties\". Some 40m viewers watched this summer's men's World Cup final between Spain and Argentina in July live on Fox, a subscription service that showed the majority of the tournament matches on free-to-air TV. Fifa president Gianni Infantino acknowledged Netflix's \"growing position in live sports programming\", saying it would fuel the growth of football in the world's biggest sports market. Netflix had already entered into an agreement to show live coverage of the 2027 and 2031 Women's World Cups in the country. When the Nasdaq opened on Friday, Netflix's share price - which had been down a third since the start of the year - was on an upward trajectory. Before the deal was formally announced, New York mayor and Arsenal fan Zohran Mamdani wrote on social media that \"the people's game shouldn't be behind a paywall\". Democratic congressman Pat Ryan also called\n【Reuters】Netflix wins US rights for 2030 and 2034 World Cup, FIFA confirms Reuters",
+   "verdict": "多來源一致"
+  },
+  {
+   "item_ids": [
+    20,
+    21,
+    23,
+    231,
+    236,
+    252
+   ],
+   "title": "英超兵工廠3比2擊敗曼聯 曼聯落入聖誕節聯賽墊底窘境",
+   "sport": "足球",
+   "region": "global",
+   "date": "2026-12-20",
+   "importance": 3,
+   "is_special": true,
+   "special_reason": "重大爆冷",
+   "taiwan_link": false,
+   "why_matters": "英超傳統豪門曼聯遭遇歷史罕見的聖誕節聯賽墊底危機",
+   "track": true,
+   "status": "final",
+   "key": "E10",
+   "summary": "英格蘭超級足球聯賽榜首兵工廠以3比2險勝曼聯，將領先優勢擴大至6分。曼聯在前16輪聯賽僅獲2勝、苦吞9敗，寫下自1936年以來首次在聖誕節名列頂級聯賽榜底的難堪紀錄。在過去34個英超賽季中，僅有4支聖誕節墊底的球隊最終得以成功保級。",
+   "note": "BBC多篇賽後報導比分與歷史數據一致。",
+   "key_numbers": [
+    "3-2｜兵工廠擊敗曼聯比分",
+    "1936年｜曼聯前次聖誕節聯賽墊底年份"
+   ],
+   "support": "multi",
+   "notable": false,
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
+     "tier": 2
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
+     "tier": 2
+    },
+    {
+     "name": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
+     "tier": 2
+    }
+   ],
+   "best_tier": 2,
+   "context": "【BBC Sport】To play this video you need to enable JavaScript in your browser. This video can not be played Leaders Arsenal beat Manchester United 3-2 to leave them bottom at Christmas Record 13-time winners Manchester United will spend Christmas Day bottom of the Premier League, while Arsenal once again sit top of the tree. As we approach the halfway point of the season, what do the ghosts of Christmas past tell us about their chances of survival and success? Premier League: Leaders Arsenal hang on to win and leave Man Utd bottom Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings Published 5 hours ago Man Utd's nightmare before Christmas With just two wins in their first 16 games, Manchester United are bottom of the English top flight at Christmas for the first time since 1936, when they were relegated to the second tier. Only four times in 34 Premier League seasons has the side bottom on Christmas Day survived, with the most recent being Wolves in 2022-23. It's an astonishing situation for a club the size of Manchester United to be in, who are far more accustomed to being top of the Christmas tree than hanging on the bottom branch. In the 21 seasons under Sir Alex Ferguson, the Red Devils never once spent Christmas Day outside the top five. Even in the more troubled era since his retirement, only once had they been outside the top eight at Christmas before this season, when they were 13th two seasons ago. They have become the fifth side in history to spend Christmas Day both top and bottom of the Premier League. However, the previous four teams have been top just once, compared with the joint-record seven times United have been, emphasising just how bizarre them being bottom of the league is. The one shining light for United fans is that this season is so tight that despite propping up the table, their club are just two points from safety. It's the closest any side bottom of the Premier League at Christmas has been to survival, with the average side being adrift by six points at this stage. The four teams that survived being bottom on Christmas Day were all four or five points from safety, so the Red Devils are in a better situation than they were Looking at the bottom three overall, the most likely outcome is that just one of Crystal Palace , Ipswich and Manchester United will stay up as that has happened half the time, with two teams surviving in 12 of the previous 34 seasons. The three teams bottom at Christmas have never all survived, while\n【BBC Sport】Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas. MATCH REPORT: Premier League - Arsenal 3-2 Manchester United Available to UK users only. Share close panel Share page Copy link About sharing Related topics Football Follow Football\n【BBC Sport】Image source, Getty Images Image caption, Manchester United have lost nine out of their 1",
+   "verdict": "多來源一致"
+  }
+ ],
+ "excluded": [
+  {
+   "item_ids": [
+    182
+   ],
+   "title": "旅日投手孫易磊獲日本火腿大幅加薪 推估年薪達2000萬日圓",
+   "sport": "棒球",
+   "region": "overseas",
+   "date": "2026-12-20",
+   "importance": 2,
+   "is_special": false,
+   "special_reason": "",
+   "taiwan_link": true,
+   "why_matters": "",
+   "track": false,
+   "status": "final",
+   "key": "E7",
+   "summary": "效力日本職棒北海道日本火腿鬥士隊的台灣旅日投手孫易磊獲得球團大幅加薪，推估年薪從原本的600萬日圓調升至2000萬日圓，薪資調幅約達233%，加薪幅度暫居火腿隊全隊第一。但該消息目前僅有單一媒體標題報導，尚缺乏完整合約細節。",
+   "note": "僅單一媒體標題，無詳細內文報導。",
+   "key_numbers": [
+    "2000萬日圓｜孫易磊推估新球季年薪",
+    "233%｜年薪調幅暫居全隊第一"
+   ],
+   "player": "孫易磊（Yi-Lei Sun）",
+   "team": "NPB／北海道日本火腿鬥士",
+   "line": "推估年薪調升至2000萬日圓（增幅約233%）",
+   "support": "headline",
+   "notable": true,
+   "sources": [
+    {
+     "name": "品傳媒",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA0QzNDZ3BxdE5hdTNZYVVLRjBpekxPVHQtdG5RSWdEdVcwSTZ5WU9JcHVKOFJjckVqUkF6UFBqZkNwdlQxelI0elQxMmxtS2s?oc=5",
+     "tier": 4
+    }
+   ],
+   "best_tier": 4,
+   "context": "【品傳媒】孫易磊年薪估2000萬日圓 從600萬調升約233% 增幅暫居火腿第一 品傳媒",
+   "verdict": "僅依可信媒體標題（細節請見原文）",
+   "exclude_reason": "只有標題、資訊不足"
+  }
+ ],
+ "upcoming": [],
+ "degraded": false
+}
