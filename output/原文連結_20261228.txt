@@ -1,0 +1,16 @@
+以下網址可在 Gemini Notebook「新增來源 → 網站」逐一貼上（選用，最多 15 則）：
+https://www.cna.com.tw/news/aspt/202612230269.aspx　# 中央社｜115年運動精英獎揭曉 林郁婷與傅兆玄獲最佳男女運動員
+https://www.cna.com.tw/news/aspt/202612230351.aspx　# 中央社｜TPBL高錦瑋飆分帶領桃園台啤永豐雲豹 37分差痛宰新北國王
+https://www.cna.com.tw/news/aspt/202612240098.aspx　# 中央社｜柔道選手林真豪因對手禁藥檢測未過 遞補名古屋亞運銅牌
+https://www.cna.com.tw/news/aspt/202612230241.aspx　# 中央社｜115年運動精英獎揭曉 林郁婷與傅兆玄獲最佳男女運動員
+https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XYk9XZG50NGpSQmJzVC0tMlc4QUJFWnZGSF9vWHVFX1Vxb0FXN3NLZnQzMVhtZEstdzV6Q29KTmNhaFJkUmdKNXpHeEExOWxJX29rNFVfSFNpZndNdFdUQtIBZkFVX3lxTFBVcmRaRHYtQy1xZHVLX0hZM19NY2hHNEMzaDI2dU84dFhMeEJWdGFoTEpmVzFpbkVMWXlJTnlBNzJfRVRmXzZ6UE5wakNGMzBCUU5yUUMzdXJYaDFqaDQ2SU9MTUFQdw?oc=5　# 自由時報｜TPBL高錦瑋飆分帶領桃園台啤永豐雲豹 37分差痛宰新北國王
+https://news.google.com/rss/articles/CBMingFBVV95cUxNUUk4UThjYzl4Vl9nREVyTjBXa2I2cUVvejJkLXFKTzF3enpFeG1OejhxbzJtWHVMeTVzWlpYNEY2UmFOOEFIMU1lc3Z0bVh2WnRjbnFaempVWU1aNmJ5dXB1VUFtRlJKZ2syeVNua2Y2QzAxbU1vMGNXdFYxdnR0TWlCc0xwVW4wVldjNnVSUnVuZWZ6VHpHeGc4NDRPdw?oc=5　# ESPN｜NBA紐約尼克以4年2.2億美元續約唐斯
+https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOXI3ZFpSOE1CaEJUUllrWVpyam1EY2NVektFaHJsWVVZODVCSmQ4RHItTFdCWGFaeXBtbUNpcE9sODhHLUNVNmx2dWI5OVp1Sy1mUUdOVERZTHJmWWxOQkNmbDNIWXlHcWY1SlNkOF9scE84TGw3bFNNaVlKUHhoOUdzSUhtQmloQjA4bHpYOWQzWXQzZzRhVWZ6WGZ0Y2hMS1dPTTU0VGdaN0U?oc=5　# Reuters｜外媒報導詹姆斯出脫青少年聯賽持股 保住Nike終身合約
+https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss　# BBC Sport｜格里夫斯4比2逆轉勝 創歷史成首位闖進PDC世錦賽16強女性
+https://www.cna.com.tw/news/aspt/202612270035.aspx　# 中央社｜台鋼雄鷹網羅前歐力士投手阿部翔太 披87號球衣全力爭冠
+https://www.cna.com.tw/news/aspt/202612270160.aspx　# 中央社｜TPBL特攻作客大勝戰神 阿巴西貢獻19分9助攻
+https://www.cna.com.tw/news/aspt/202612270137.aspx　# 中央社｜TPBL林俊吉狂轟30分 夢想家擊敗海神奪本季首度連勝
+https://www.cna.com.tw/news/aspt/202612270102.aspx　# 中央社｜爆米花聯盟台電12比1扣倒台壽霸龍 將與合庫爭冠
+https://news.google.com/rss/articles/CBMiX0FVX3lxTE96VlRBM1c5YU1lUmJuOTQ5cVZYOXgxdkFFaGY0RVlzMjdWQVg3TXZlVDRadHpqQzlJRXlWdU1KU2RyWjlGV0RnUVZXbDkxVVgtV3pDSVNaYS1aQ0thV25V?oc=5　# 中央社｜日媒專訪李灝宇、鄭宗哲與鄧愷威 暢談旅美初心與挑戰大聯盟目標
+https://news.google.com/rss/articles/CBMiXkFVX3lxTE03ZkR4Nms2WktWN0NITUZvNHVxU0hZMVF6MG9Bd29tMUJwVmhBT0xfNGozVkpXWWI4cER4SjFDNVc5bGNEQjJsRndhODNpc3ZPeUhUZS1OcnpWYXVmNEHSAUtBVV95cUxPa1R1QWx5R2RWWmJfcVQ1SlBwdzREbm1JMEd3b2x2VXpGeEkxTWxad0VyYlZ0eDJpZzNETm5pZVZ0N0xXWllhczI0M2c?oc=5　# ETtoday｜FAI無人機足球國際公開賽首登台 地主代表隊勇奪亞軍
+https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fZDlQQ2p6a2dObXlCaWp4QXVyYlBWUG54OEZ5N0wzNzB4RnNPaDRHMFZ3U1VfdGVhSVFrYzhYWUpMWnhybWE0SUE0QmxOQW9t0gFPQVVfeXFMT1h4cG9INVRKYS1RWWpEMDVLMEVzM0pGaFpvUGFlT29RN0NyZWZCRUJJRVdXc0thZlFtcmhFc21HX1hQRDh5VkVWZ1hzbFhxVQ?oc=5　# ETtoday｜日職菅野智之回歸讀賣巨人
